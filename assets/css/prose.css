@@ -192,7 +192,13 @@ main pre { position: relative; }
    kalıntısı öznitelikleri kaldırıldı (TDD: inline CSS yasak) */
 main iframe { border: 0; }
 
-main audio { width: 100%; }
+main audio {
+  width: 100%;
+  border-radius: var(--br-zero);
+}
+
+/* Tarayıcı varsayılanı yuvarlak medya kabı — TDD köşe standardı 0px */
+main audio::-webkit-media-controls-enclosure { border-radius: var(--br-zero) !important; }
 
 main pre .btn--copy {
   position: absolute;
