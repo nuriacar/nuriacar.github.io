@@ -63,8 +63,8 @@
   /* ---------- Tipografi skalası ---------- */
   --fs-h2: 1.5rem;
   --fs-h3: 1.25rem;
-  --fs-body: 1.125rem;
-  --fs-label: 1rem;
+  --fs-body: 1rem;
+  --fs-label: 0.75rem;
   --fw-regular: 400;
   --fw-semibold: 600;
   --fw-bold: 700;
