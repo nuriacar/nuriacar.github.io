@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Siber Güvenlik Sözlüğü"
-description: "4.900 maddelik siber güvenlik sözlüğü"
+description: "4.949 maddelik siber güvenlik sözlüğü"
 nav_title: sözlük
 permalink: /sozluk/
 ---
@@ -25,7 +25,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 <div class="card-grid">
 
 <div class="stat">
-<span class="stat__value">4.900</span>
+<span class="stat__value">4.949</span>
 <span class="stat__label">Terim &amp; Deyim</span>
 </div>
 
@@ -35,7 +35,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 </div>
 
 <div class="stat">
-<span class="stat__value">4.900</span>
+<span class="stat__value">4.949</span>
 <span class="stat__label">Açıklama</span>
 </div>
 
@@ -100,7 +100,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="access-complexity"></span>**Access complexity** | Erişim karmaşıklığı | CVSS v2'de bir zafiyeti sömürmenin ne kadar beceri istediğini ölçen bileşen. Düşük karmaşıklık, az beceriyle kullanılabilir demektir. |
 | <span id="access-control"></span>**Access control** | Erişim denetimi | Kimlerin, hangi koşullarla, nelere erişebileceğini belirleyip uygulayan mekanizmaların tümü. Kimlik doğrulama "kim oldun", yetkilendirme "ne yapabilirsin"; denetim ise kapının kendisidir. |
 | <span id="access-control-entry"></span>**Access control entry** | Erişim denetimi girdisi | ACE: erişim denetim listesinin (ACL) tek satırı; bir güvenlik kimliğine (SID) verilen izin ya da red kaydı. Listenin gücü, satırlarının doğruluğu kadardır. |
-| <span id="access-control-list"></span>**Access control list** | Erişim denetim dizelgesi | ACL: bir kaynağa kimin erişebileceğini satır satır listeleyen kural dizisi. Yönlendiricide paket süzgeci, dosya sisteminde izin defteri: aynı fikrin iki yüzü. |
+| <span id="access-control-list"></span>**Access control list** (ACL) | Erişim denetim dizelgesi | ACL: bir kaynağa kimin erişebileceğini satır satır listeleyen kural dizisi. Yönlendiricide paket süzgeci, dosya sisteminde izin defteri: aynı fikrin iki yüzü. |
 | <span id="access-control-matrix"></span>**Access control matrix** | Erişim denetimi matrisi | Öznelerin nesnelere hangi izinlerle bağlandığını hücre hücre gösteren matris: satır özne, sütun nesne, hücre izin. Büyük sistemlerde yer maliyetiyle kâğıt üstünde kalır. |
 | <span id="access-control-mechanism"></span>**Access control mechanism** | Erişim denetimi düzeneği | Erişim denetim ilkesini hayata geçiren teknik araç: liste, matris, sertifika, rol ya da öznitelik kuralı. Düzenek ne kadar basitse istisnası o kadar az olur. |
 | <span id="access-control-method"></span>**Access control method** | Erişim denetimi yöntemi | Erişim denetiminde izlenen yol: isteğe göre (DAC), zorunlu kuralla (MAC), role göre (RBAC), özniteliğe göre (ABAC). Yöntem seçimi, kültür seçimidir. |
@@ -119,7 +119,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="access-list"></span>**Access list** | Erişim listesi | Bir kaynağa erişebilecek kimliklerin listelendiği izin defteri. Listede olmayan giremez; liste kısaldıkça kapı daralır. |
 | <span id="access-management"></span>**Access management** | Erişim yönetimi | Erişimlerin yaşam döngüsünün yönetilmesi: istek, onay, verme, gözden geçirme ve geri alma. Yönetilmeyen erişim çürür; çürüklük saldırganın ekmeğidir. |
 | <span id="access-management-access"></span>**Access management access** | Erişim yönetimi erişimi | Erişim yönetim sistemine ilişkin erişim: erişimi kimin verebildiği sorusu. Anahtarları dağıtanın anahtarı, en çok korunması gerekendir. |
-| <span id="access-matrix"></span>**Access matrix** | Erişim matrisi | Erişim denetim matrisinin kısa adı: özne ve nesnelerin izin tablosu (bkz. Access control matrix). |
+| <span id="access-matrix"></span>**Access matrix** | Erişim matrisi / Yetki Matrisi | Erişim denetim matrisinin kısa adı: özne ve nesnelerin izin tablosu (bkz. Access control matrix). |
 | <span id="access-mechanism"></span>**Access mechanism** | Erişim düzeneği | Kaynağa erişimi sağlayan teknik yol: protokol, arabirim ya da denetim birimi. Belgelenmeyen düzeneği yalnızca saldırgan keşfeder. |
 | <span id="access-method"></span>**Access method** | Erişim yöntemi | Veriye ya da kaynağa erişmekte kullanılan yol. Yöntem değişince risk de değişir; ilke, yeni yöntemle baştan sınamayı gerektirir. |
 | <span id="access-network"></span>**Access network** | Erişim ağı | Aboneyi taşıyıcı ağa bağlayan son kesim. Kablosuz, DSL, fiber: kapıya giden herkes bu basamaktan geçer. |
@@ -211,7 +211,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="address-space-probe-attack"></span>**Address space probe attack** | Adres uzayı yoklama saldırısı | Bellek adres alanını yoklayarak yararlı yapıları arama saldırısı. ASLR'ı aşmanın yolu budur: önce haritayı çalmak, sonra ateş etmek. |
 | <span id="adequate-security"></span>**Adequate security** | Yeterli güvenlik | Riskin kabul edilebilir düzeye indiği güvenlik seviyesi: mükemmel değil, yeterli. Yeterlilik kabul ölçütüyle tanımlanır; ölçüt yoksa ölçüm de yoktur. |
 | <span id="adjacent-channel-interference"></span>**Adjacent channel interference** | Komşu kanal karışması | Komşu frekans kanalının taşmasından oluşan karışma. Kasti yayın bozma ile ayrımı incelik ister: biri arıza, öteki niyettir. |
-| <span id="admin"></span>**Admin** | Yönetici Hesabı | Her ayarı değiştirebilen en yetkili hesap. Günlük işlerini bu hesapla yapma: ele geçirilirse her şey gider. |
+| <span id="admin"></span>**Admin** (Admin Account) | Yönetici Hesabı | Her ayarı değiştirebilen en yetkili hesap. Günlük işlerini bu hesapla yapma: ele geçirilirse her şey gider. |
 | <span id="administration-control-center"></span>**Administration control center** | Yönetim denetim merkezi | Sistemlerin yönetildiği merkez: konsol, izleme, müdahale. Ele geçirilen merkez, kaleyi içeriden açan kapıdır. |
 | <span id="administrative-account"></span>**Administrative account** | Yönetim hesabı | Sistemde en üst yetkilerle donatılmış hesap. Az olmalı, izlenmeli, paylaşılmamalı; yönetici hesabı herkeste ise kimse sorumlu değildir. |
 | <span id="administrative-domain"></span>**Administrative domain** | Yönetsel etki alanı | Tek yönetim otoritesinin kurallarını uyguladığı çevre. Etki alanı sınırı güvenlik sınırıdır; sınırı belirsiz alanın güvenliği de belirsizdir. |
@@ -271,7 +271,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="agility"></span>**Agility** | Çeviklik | Çeviklik: koşul değişince us değiştirebilme yetisi. Güvenlikte çeviklik, duvarı vaktinde yıkıp yeniden kurabilmektir. |
 | <span id="agreement"></span>**Agreement** | Anlaşma | Anlaşma: iki tarafın karşılıklı yükümlülüklerinin yazılı hâli. Sözleşmede olmayan madde, mahkemede olmayan delik gibidir. |
 | <span id="ai-act"></span>**AI Act** | AB Yapay Zekâ Tüzüğü | Avrupa Birliği'nin yapay zekâ sistemlerini riskine göre sınıflandırıp kurala bağlayan yasası. |
-| <span id="ai-ajani"></span>**AI Agent** | Yapay Zekâ Ajanı | Yalnızca cevap vermekle kalmayıp senin adına işlem de yapan yapay zekâ aracı. Dosya siler, e-posta gönderir, sipariş verir; bu yüzden yetkisini dar tut. |
+| <span id="ai-ajani"></span>**AI Agent** | Yapay Zekâ Ajanı / AI Ajanı | Yalnızca cevap vermekle kalmayıp senin adına işlem de yapan yapay zekâ aracı. Dosya siler, e-posta gönderir, sipariş verir; bu yüzden yetkisini dar tut. |
 | <span id="aids"></span>**Aids** | Yardımlar | Kaynak sözlükte "yardımlar" anlamındaki İngilizce sözcük; güvenlik terimi değildir. |
 | <span id="air-gap"></span>**Air Gap** | Fiziksel İzolasyon | Hedef ağı internet'ten ve diğer ağlardan tamamen koparma. En sıkı izolasyon bile USB belleğe ve insider'a dayanamaz; Stuxnet'in dersi. |
 | <span id="air-gap-computer"></span>**Air gap computer** | Bağlantısız bilgisayar | Hiçbir ağa bağlı olmayan, fiziksel olarak yalıtılmış bilgisayar. En sıkı yalıtımın dersi aynıdır: USB bellek ve içeriden biri geçer. |
@@ -325,7 +325,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="android-for-work"></span>**Android for work** | Kurumsal android işletim sistemi | Google'ın iş dünyasına yönelik Android programı: iş profiliyle kişisel veriyi ayırır. |
 | <span id="announcement-traffic-indication-message"></span>**Announcement traffic indication message** | Duyuru trafik gösterge iletisi | ATIM: Wi-Fi'nin tasarruf kipinde "uyan, bana veri var" diye yayınlanan ileti. |
 | <span id="annual-conference-on-digital-forensics-security-and-law"></span>**Annual conference on digital forensics, security and law** | Adli bilişim, güvenlik ve hukuk üzerine yıllık konferans | Adli bilişim, güvenlik ve hukuk üzerine yıllık akademik konferans (ADFSL). |
-| <span id="annualized-loss-expectancy"></span>**Annualized loss expectancy** | Yıllık kayıp beklentisi | ALE: yıllık beklenen kayıp; tek olay değeri ile yıllık olasılığın çarpımı. |
+| <span id="annualized-loss-expectancy"></span>**Annualized loss expectancy** (ALE) | Yıllık kayıp beklentisi | ALE: yıllık beklenen kayıp; tek olay değeri ile yıllık olasılığın çarpımı. |
 | <span id="anomalous-event-response-and-recovery-management"></span>**Anomalous event response and recovery management** | Aykırı olay yanıtı ve kurtarma yönetimi | Aykırı olaya yanıt ve kurtarma yönetimi: saptamadan düzeltmeye uzanan süreç. |
 | <span id="anomaly-based-detection"></span>**Anomaly based detection** | Aykırılık tabanlı saptama | Aykırılık tabanlı saptama: taban çizgisinden sapanı işaretleme. Bilinmeyeni yakalar; bedeli yanlış alarmdır. |
 | <span id="anonymity"></span>**Anonymity** | Adsızlık | Adsızlık: kim olduğunu gizleme. Gizlilik içeriği korur, adsızlık kimliği. |
@@ -358,6 +358,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="antivirus-tools"></span>**Antivirus tools** | Virüsten koruma araçları | Virüsten koruma araçları: tarama, temizlik, kurtarma diskleri. |
 | <span id="aperiodic-templates-test"></span>**Aperiodic templates test** | Dönemsiz kalıplar sınaması | Dönemsiz kalıp sınaması: NIST rastgelelik paketinin üyesi. Örüntü aranır; bulan kaybeder. |
 | <span id="api"></span>**API** (Application Programming Interface) | Uygulama Programlama Arayüzü | Bir yazılımın başka yazılıma açtığı sözleşmeli kapı. Token'la korunur; kimlik doğrulaması doğru da olsa yetki kontrolü yanlışsa her kapı açık demektir. |
+| <span id="api-gateway"></span>**API Gateway** | API Ağ Geçidi | Bütün isteklerin önce uğradığı kapı. Kimlik ve hız denetimi burada yapılır. |
 | <span id="api-key"></span>**API Key** | API Anahtarı | Bir programın başka bir servise kendini tanıttığı gizli değer. Koda yazılırsa kodu gören herkes o servisi senin adına kullanır. |
 | <span id="apipa"></span>**APIPA** (Automatic Private IP Addressing) | Otomatik Özel IP Adresleme | DHCP cevap vermeyince cihazın kendine 169.254.x.x adresi vermesi. Bu adresi görüyorsan sorun DHCP'dedir. |
 | <span id="apk"></span>**APK** (Android Package) | Android Paketi | Resmi mağaza (Play Store) dışından dosya olarak indirilen Android uygulaması. Denetimden geçmez; en yaygın casus yazılım bulaşma yoludur. |
@@ -383,7 +384,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="application-protocol-data-unit"></span>**Application protocol data unit** | Uygulama kuralı veri birimi | APDU: akıllı kart iletişiminin paket biçimi. |
 | <span id="application-server"></span>**Application server** | Uygulama sunucusu | İş mantığını çalıştıran orta katman sunucu. |
 | <span id="application-session"></span>**Application session** | Uygulama oturumu | Kullanıcının girişten çıkışa süren bağlamı. |
-| <span id="application-specific-integrated-circuit"></span>**Application specific integrated circuit** | Uygulamaya özel tümleşik devre | ASIC: tek iş için tasarlanmış çip. |
+| <span id="application-specific-integrated-circuit"></span>**Application specific integrated circuit** (ASIC) | Uygulamaya özel tümleşik devre | ASIC: tek iş için tasarlanmış çip. |
 | <span id="application-translation"></span>**Application translation** | Uygulama çevirisi | Uygulama çevirisi: uygulamayı başka ortama uyarlama. |
 | <span id="application-virtualization"></span>**Application virtualization** | Uygulama sanallaştırma | Uygulamayı işletim sisteminden koparıp paketleme. |
 | <span id="application-proxy-gateway"></span>**Application-proxy gateway** | Uygulama-vekil ağ geçidi | Uygulama-vekil ağ geçidi: içerik denetleyen ara sunucu. |
@@ -535,7 +536,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="attribute-protocol"></span>**Attribute protocol** | Öznitelik kuralı | Öznitelik kuralı: Bluetooth ATT gibi öznitelik alışverişi anlaşması. |
 | <span id="attribute-reference"></span>**Attribute reference** | Öznitelik kaynağı | Öznitelik kaynağı: özniteliğin hangi veriye bağlandığını gösterir. |
 | <span id="attribute-value"></span>**Attribute value** | Öznitelik değeri | Öznitelik değeri: ad-değer çiftinin değer tarafı. |
-| <span id="attribute-based-access-control"></span>**Attribute-based access control** | Öznitelik tabanlı erişim denetimi | ABAC: rollerin yerine ad-değer çiftleriyle erişim kararı verme. |
+| <span id="attribute-based-access-control"></span>**Attribute-based access control** (ABAC) | Öznitelik tabanlı erişim denetimi | ABAC: rollerin yerine ad-değer çiftleriyle erişim kararı verme. |
 | <span id="attribute-based-authorization"></span>**Attribute-based authorization** | Öznitelik tabanlı yetkilendirme | Öznitelik temelli yetkilendirme: ABAC'ın yetki tarafı. |
 | <span id="attribute-value-pair"></span>**Attribute-value pair** | Öznitelik-değer çifti | Öznitelik-değer çifti: yapılandırma ve erişim kararının atomu. |
 | <span id="audience"></span>**Audience** | İzleyici | İzleyici: belgenin ulaştığı okuyucu kitlesi. |
@@ -588,6 +589,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="authentication-authorization-and-accounting"></span>**Authentication, authorization, and accounting** | Kimlik doğrulama, yetkilendirme ve hesap | AAA: kimlik doğrulama, yetkilendirme ve hesap tutma üçlüsü. |
 | <span id="authentication-authorization-and-accounting-key"></span>**Authentication, authorization, and accounting key** | Kimlik doğrulama, yetkilendirme ve hesap anahtarı | AAA anahtarı: kimlik doğrulama sırasında türetilen ve oturum şifrelemesine kök olan anahtar (MSK/EMSK). |
 | <span id="authenticator"></span>**Authenticator** | Kimlik doğrulayıcı | Kimlik doğrulayıcı: kanıt üreten ya da sınavdan geçiren taraf. |
+| <span id="authenticator-app"></span>**Authenticator App** | Doğrulama Uygulaması | Telefonunda kısa süreli giriş kodları üreten uygulama. SMS kodundan daha güvenlidir. |
 | <span id="authenticator-assurance-level"></span>**Authenticator assurance level** | Kimlik doğrulayıcı güvence düzeyi | AAL: NIST 800-63'ün kanıt gücü kademeleri. |
 | <span id="authenticator-output"></span>**Authenticator output** | Kimlik doğrulayıcı çıktısı | Kimlik doğrulayıcı çıktısı: üretilen kanıt. |
 | <span id="authenticator-secret"></span>**Authenticator secret** | Kimlik doğrulayıcı gizliliği | Kimlik doğrulayıcı sırrı: kanıt üretiminde kullanılan gizli değer. |
@@ -761,13 +763,14 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="big-data-for-social-networks"></span>**Big data for social networks** | Toplumsal ağlar için büyük veri | Sosyal ağlarda büyük veri. |
 | <span id="big-data-security"></span>**Big data security** | Büyük veri güvenliği | Hacim ve hızın ötesine geçen veri kümelerinin gizlilik, bütünlük ve erişim denetimi. |
 | <span id="bimi"></span>**BIMI** (Brand Indicators for Message Identification) | Marka Kimlik Göstergeleri | DMARC geçerli maillerde marka logosunun gösterilmesi. DMARC `p=reject` ile birlikte kullanılır. |
-| <span id="binary"></span>**Binary** | Derlenmiş Dosya | Bilgisayarın doğrudan çalıştırdığı, insanın okuyamadığı program dosyası. |
+| <span id="binary"></span>**Binary** (Binary File) | Derlenmiş Dosya | Bilgisayarın doğrudan çalıştırdığı, insanın okuyamadığı program dosyası. |
 | <span id="binary-coded-decimal"></span>**Binary coded decimal** | İkili kodlanmış ondalık | BCD: ondalık basamağın dörtlü ikili küme olarak yazılması. |
 | <span id="binary-data"></span>**Binary data** | İkili veri | 0 ve 1'lerden oluşan veri: metin gibi görünse de bayt bayt çözülmelidir. |
 | <span id="binary-large-object"></span>**Binary large object** | İkili büyük nesne | BLOB: veritabanında ikili büyük nesne. |
 | <span id="binary-sequence"></span>**Binary sequence** | İkili sıra | Bitlerin sıralı dizilisi: rastgelelik testleri bu dizinin düzensizliğini ölçer. |
 | <span id="bind"></span>**Bind** | Bağ | Bağ: DNS'te adın adrese bağlanması. |
 | <span id="binding"></span>**Binding** | Bağlama | Kimliği, anahtarı ya da oturumu bir kaynağa kesin olarak bağlama: bağlanmamış kimlik, sürüklenen kimliktir. |
+| <span id="bcr"></span>**Binding Corporate Rules** (BCRs) | Bağlayıcı Şirket Kuralları | Bir şirketler grubunun, kişisel veriyi yurt dışındaki kendi şirketlerine aktarabilmek için onaylattığı veri koruma kuralları. |
 | <span id="binding-operational-directive"></span>**Binding operational directive** | Bağlayıcı işletimsel yönerge | Bağlayıcı işletimsel yönerge (BOD): CISA'nın zorunlu kıldığı talimat. |
 | <span id="binomial-distribution"></span>**Binomial distribution** | Binom dağılımı | n bağımsız denemede başarı sayısının dağılımı: rastgelelik testlerinin hesap defteri. |
 | <span id="biometric"></span>**Biometric** | Biyometrik | Biyometrik: vücuda özgü ölçülebilir özellik. |
@@ -862,7 +865,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="broadcast-integrity-protocol"></span>**Broadcast integrity protocol** | Yayın bütünlüğü protokolü | Yayınlanan verinin bütünlüğünü kanıtlayan protokol: herkese giden mesaj herkesçe doğrulanabilir olmalı. |
 | <span id="brokered-trust"></span>**Brokered trust** | Aracılı güven | İki tarafın güvenini üçüncü bir aracının taşıması: aracı düşerse iki taraf da yabancıdır. |
 | <span id="browser"></span>**Browser** | Tarayıcı, gözatıcı | Web'i okuyan istemci: aynı zamanda en yaygın saldırı yüzeyidir; sıfır günlerin ilk kapısıdır. |
-| <span id="tarayici-parmak-izi"></span>**Browser Fingerprint** | Tarayıcı Parmak İzi | Ekran boyutu, yazı tipi ve ayarlarından çıkan, çerez olmadan da seni tanıtan iz. |
+| <span id="tarayici-parmak-izi"></span>**Browser Fingerprint** (Browser Fingerprinting) | Tarayıcı Parmak İzi | Ekran boyutu, yazı tipi ve ayarlarından çıkan, çerez olmadan da seni tanıtan iz. |
 | <span id="browser-hijacking"></span>**Browser hijacking** | Tarayıcıyı ele geçirme | Tarayıcının ana sayfasını, arama motorunu ve eklentilerini zorla değiştirme: reklam ve veri toplamanın klasik kapısı. |
 | <span id="browsing"></span>**Browsing** | Tarama | Web'de gezinme: gözetim açısından ziyaret geçmişi de kişisel veridir. |
 | <span id="brute-force"></span>**Brute Force** | Deneme Yanılma | Tüm olası parola kombinasyonlarını otomatik deneyerek parolanı kırmaya çalışma. Kısa parola dakikalar içinde kırılır; 12+ karaktere karşı yüzyıllar gerekir. |
@@ -879,7 +882,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="bug-bounty-hunter"></span>**Bug bounty hunter** | Ödül avcısı | Ödül avcısı: zafiyet bulup ödül toplayan araştırmacı. |
 | <span id="bug-fix"></span>**Bug fix** | Hata düzeltme | Hatayı gideren değişiklik: yama ile gelir, bazen yeni hatayı da yanında getirir. |
 | <span id="bugs-framework"></span>**Bugs framework** | Hata çerçevesi | NIST BuG sınıflandırması: hatayı kök nedenine göre düzenleyen taksonomi. |
-| <span id="build"></span>**Build** | Derleme | Kaynak kodu çalıştırılabilir programa çevirme işlemi ve bunun sonucu. |
+| <span id="build"></span>**Build** (Software Build / Build Pipeline) | Derleme | Kaynak kodu çalıştırılabilir programa çevirme işlemi ve bunun sonucu. |
 | <span id="bulk-encryption"></span>**Bulk encryption** | Toplu şifreleme | Yüksek hacimli trafiğin tek anahtarla hızla şifrelenmesi: genellikle donanım hızlandırıcıyla yapılır. |
 | <span id="bump-in-the-stack"></span>**Bump in the stack** | Yığında tümsek | IPsec'in TCP/IP yığınının içine, uygulamaların haberi olmadan yerleşmesi. |
 | <span id="business-areas"></span>**Business areas** | İş alanları | Kurumun faaliyet gösterdiği alanlar: risk değerlendirmesi her alanın değerine göre sıralanır. |
@@ -1015,6 +1018,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="centre-for-the-protection-of-national-infrastructure"></span>**Centre for the protection of national infrastructure** | Ulusal altyapı koruma merkezi | CPNI: Birleşik Krallık ulusal altyapı koruma merkezi. |
 | <span id="centric-architecture"></span>**Centric architecture** | Merkezli mimari | Tek merkeze yaslanan mimari: ağ merkezli, veri merkezli, tehdit merkezli gibi kullanımları vardır. |
 | <span id="ceo"></span>**CEO / CFO** | Genel Müdür / Mali İşler Direktörü | Şirketin en üst yöneticisi ve para işlerinin başındaki kişi. Dolandırıcılar en çok bu ikisinin adını kullanır. |
+| <span id="cert"></span>**CERT** (Computer Emergency Response Team) | Bilgisayar Acil Müdahale Ekibi | Siber olaylara müdahale eden ve duyuru yayımlayan ekip. Türkiye'de bu işi USOM yürütür. |
 | <span id="cert-computer-emergency-response-team-coordination-center"></span>**Cert (computer emergency response team) coordination center** | Bilgisayar acil durum önleme takımı eşgüdüm merkezi | CERT/CC: Carnegie Mellon'da olay müdahale eşgüdüm merkezi. CERT kavramının doğduğu yerdir. |
 | <span id="certificate-authority-2"></span>**Certificate authority** | Belgelendirme yetkisi | CA: dijital sertifikaları imzalayan güven kökü. Kök çürürse zincirin tamamı çürür. |
 | <span id="certificate-authority-authorization"></span>**Certificate authority authorization** | Belgelendirme yetkilisinin yetkilendirilmesi | CAA DNS kaydı: alan adına hangi CA'nın sertifika verebileceğini söyler. |
@@ -1062,7 +1066,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="certify"></span>**Certify** | Belgelendirmek | Belgelendirmek: ölçütlere uygunluğu kanıtlayıp imzalamak. |
 | <span id="chacha20"></span>**ChaCha20** | — | AES'e alternatif, özellikle telefonlarda hızlı çalışan güçlü şifreleme yöntemi. |
 | <span id="chain"></span>**Chain** | Zincir | Halkaların ardışık bağlısı: güvenliği en zayıf halka değil, en ihmalkâr bakış belirler. |
-| <span id="chain-of-custody"></span>**Chain of custody** | Gözetim zinciri | Zincirleme gözetim: kanıtın kimde, ne zaman olduğunun kesintisiz kaydı. Delilin mahkemede geçerliliği bu zincire bağlıdır. |
+| <span id="chain-of-custody"></span>**Chain of custody** | Gözetim zinciri / Delil Zinciri | Zincirleme gözetim: kanıtın kimde, ne zaman olduğunun kesintisiz kaydı. Delilin mahkemede geçerliliği bu zincire bağlıdır. |
 | <span id="chain-of-evidence"></span>**Chain of evidence** | Kanıt zinciri | Kanıtın toplanmasından sunulmasına izlenen yol: halkası kopmuş kanıt, kapısı kapalı mahkemeyle karşılaşır. |
 | <span id="chain-of-trust"></span>**Chain of trust** | Güven zinciri | Güven zinciri: kökten uca her halkanın bir sonrakini imzalaması. |
 | <span id="chain-based-proof-of-stake-consensus-model"></span>**Chain-based proof of stake consensus model** | Zincire dayalı hisse kanıtı uzlaşı modeli | Hisse kanıtı (PoS) temelli uzlaşma: madencinin elektrik gücü yerine mülkiyet ağırlığıyla konuşur. |
@@ -1101,13 +1105,13 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="chief-executive-officer"></span>**Chief executive officer** | Baş yönetici, icra kurulu başkanı | CEO: baş yönetici. |
 | <span id="chief-financial-officers-council"></span>**Chief financial officers council** | Mali işlerden sorumlu başkanlar konseyi | Mali işler başkanları konseyi. |
 | <span id="chief-information-officer"></span>**Chief information officer** | Bilişim baş yöneticisi | CIO: bilişim baş yöneticisi. |
-| <span id="chief-information-security-officer"></span>**Chief information security officer** | Bilgi güvenliği baş yöneticisi | CISO: bilgi güvenliği baş yöneticisi. Sorumlulğu büyüktür; yetkisi genelde yetmez. |
+| <span id="chief-information-security-officer"></span>**Chief information security officer** (CISO) | Bilgi güvenliği baş yöneticisi | CISO: bilgi güvenliği baş yöneticisi. Sorumlulğu büyüktür; yetkisi genelde yetmez. |
 | <span id="chief-operating-officer"></span>**Chief operating officer** | Baş işletme görevlisi | COO: operasyon baş yöneticisi. |
 | <span id="chief-privacy-officer"></span>**Chief privacy officer** | Baş gizlilik sorumlusu | CPO: kişisel veri koruma baş yöneticisi. KVKK ve GDPR çağının yeni görevi. |
 | <span id="chief-risk-officer"></span>**Chief risk officer** | Baş risk sorumlusu | CRO: risk baş yöneticisi. |
 | <span id="chief-security-officer"></span>**Chief security officer** | Baş güvenlik sorumlusu | CSO: güvenlik baş yöneticisi. |
 | <span id="chief-technology-officer"></span>**Chief technology officer** | Baş teknoloji sorumlusu | CTO: teknoloji baş yöneticisi. |
-| <span id="children-s-online-privacy-protection-act"></span>**Children’s online privacy protection act** | Çocukların çevrimiği gizliliğini koruma yasası | COPPA: ABD'de 13 yaş altı çocukların çevrimiçi gizliliğini koruyan yasa. |
+| <span id="children-s-online-privacy-protection-act"></span>**Children’s online privacy protection act** (COPPA) | Çocukların çevrimiği gizliliğini koruma yasası | COPPA: ABD'de 13 yaş altı çocukların çevrimiçi gizliliğini koruyan yasa. |
 | <span id="chinese-remainder-theorem"></span>**Chinese remainder theorem** | Çin kalan kuramı | Çin kalan teoremi: modüler aritmetiğin temel taşı; RSA'nın hızlandırılmasında (CRT) kullanılır. |
 | <span id="chip-set"></span>**Chip set** | Yonga kümesi | Yonga kümesi: anakartın temel işlevlerini bir arada tutan çiplerin ailesi. |
 | <span id="choreography"></span>**Choreography** | Koreografi | Koreografi: dağıtık sistemde merkezsiz eşgüdüm. |
@@ -1116,7 +1120,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="ci-cd"></span>**CI/CD** (Continuous Integration / Continuous Deployment) | Sürekli Entegrasyon / Sürekli Dağıtım | Sürekli entegrasyon ve sürekli dağıtım. Kodun yazıldığı andan üretime çıkana kadar otomatik test ve dağıtım sürecini yöneten sistem. |
 | <span id="cia"></span>**CIA** (Confidentiality, Integrity, Availability) | Gizlilik, Bütünlük, Erişilebilirlik | Bilgi güvenliğinin üç temel ilkesi. Gizlilik, bütünlük, erişilebilirlik. |
 | <span id="cipher"></span>**Cipher** | Şifre | Şifre: veriyi anlaşılmaz hâle getirme algoritması. |
-| <span id="cipher-block-chaining"></span>**Cipher block chaining** | Şifreli blok zincirleme | CBC: her öbek önceki şifreli öbekle harmanlanır. IV tahmin edilebilirse BEAST ve POODLE doğar. |
+| <span id="cipher-block-chaining"></span>**Cipher block chaining** (CBC) | Şifreli blok zincirleme | CBC: her öbek önceki şifreli öbekle harmanlanır. IV tahmin edilebilirse BEAST ve POODLE doğar. |
 | <span id="cipher-block-chaining-cbc"></span>**Cipher block chaining (cbc)** | Şifreleme öbeği zincirleme | CBC kipi (bkz. Cipher block chaining). |
 | <span id="cipher-feedback"></span>**Cipher feedback** | Şifreli geribildirim | CFB: şifre geri besleme kipi. Akış şifresi gibi çalışır. |
 | <span id="cipher-feedback-mode"></span>**Cipher feedback mode** | Şifreli geribildirim modu | CFB kipi. |
@@ -1136,6 +1140,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="circuit"></span>**Circuit** | Devre | Devre: elektriksel ya da mantıksal ileti yolu; kapalı devre iletişimin atası. |
 | <span id="circuit-switch-fallback"></span>**Circuit switch fallback** | Devre anahtarı geri dönüşü | CSFB: LTE'de ses çağrısı için 2G/3G'e düşme. |
 | <span id="circuit-switched-network"></span>**Circuit switched network** | Devre anahtarlamalı ağ | Konuşma süresince hattın tek kullanıcıya ayrıldığı klasik telefon ağı; paket anahtarlamalı ağın kardeşi ve rakibi. |
+| <span id="cis"></span>**CIS** (Center for Internet Security) | İnternet Güvenliği Merkezi | Sistemlerin güvenli ayarlanması için ücretsiz kontrol listeleri (CIS Benchmarks) yayımlayan kuruluş. |
 | <span id="citadel"></span>**Citadel** | Kale | Kale: botnet yazılımı. Zeus'un torunudur. |
 | <span id="ckms-component"></span>**Ckms component** | Şifreleme anahtarı yönetim sistemi bileşeni | CKMS'i oluşturan parça: modül, arayüz, uygulama ya da aygıt. |
 | <span id="ckms-design"></span>**Ckms design** | Şifreleme anahtarı yönetim sistemi tasarımı | CKMS tasarımı: anahtar hiyerarşisi ve yaşam döngüsünün kâğıt üstünde kurulması. |
@@ -1254,7 +1259,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="commercial-off-the-shelf-product"></span>**Commercial off the shelf product** | Ticari kullanıma hazır ürün | COTS ürün: raf ürünü. Güvenlik denetimi üreticiye değil kullanıcıya kalır. |
 | <span id="commercial-solutions-for-classified"></span>**Commercial solutions for classified** | Gizli bilgiler için ticari çözümler | CSfC: NSA'ın gizli veriler için katmanlı ticari kripto kullanma programı. |
 | <span id="commercially-off-the-shelf"></span>**Commercially off the shelf** | Ticari olarak kullanıma hazır | COTS: raf ürünü (bkz. Commercial off the shelf). |
-| <span id="commit"></span>**Commit** | Kod Kaydı | Kodda yapılan bir değişikliğin Git'e kaydedilmesi. Kayıt geçmişte kalır; içine giren parola sonradan silinse de görülür. |
+| <span id="commit"></span>**Commit** (Git Commit) | Kod Kaydı | Kodda yapılan bir değişikliğin Git'e kaydedilmesi. Kayıt geçmişte kalır; içine giren parola sonradan silinse de görülür. |
 | <span id="commit-chain"></span>**Commit-chain** | Taahhüt-zinciri | İşlem zinciri: blokzincirde işlemlerin sıralandığı zincir. |
 | <span id="committee-draft"></span>**Committee draft** | Komite taslağı | Standardın oylamaya girmeden önceki hâli (CD). |
 | <span id="committee-for-national-security-systems"></span>**Committee for national security systems** | Ulusal güvenlik sistemleri için komite | CNSS. |
@@ -1297,7 +1302,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="common-vulnerability-and-risks"></span>**Common vulnerability and risks** | Ortak güvenlik açıkları ve riskler | Kurumların en sık karşılaştığı açıklar ve riskler listesi. |
 | <span id="common-vulnerability-enumeration"></span>**Common vulnerability enumeration** | Ortak güvenlik açığı numaralandırması | CVE'nin eski adı. |
 | <span id="common-vulnerability-scoring-system"></span>**Common vulnerability scoring system** | Ortak güvenlik açığı derecelendirme sistemi | CVSS: zafiyetlerin 0-10 arasında puanlanması. Temel, geçici ve çevresel metriklerle hesaplanır. |
-| <span id="common-weakness-enumeration"></span>**Common weakness enumeration** | Ortak zayıflık numaralandırma | CWE: yazılım zafiyet türlerinin sınıflandırması. |
+| <span id="common-weakness-enumeration"></span>**Common weakness enumeration** (CWE) | Ortak zayıflık numaralandırma | CWE: yazılım zafiyet türlerinin sınıflandırması. |
 | <span id="common-weakness-scoring-system"></span>**Common weakness scoring system** | Ortak zayıflık derecelendirme sistemi | CWSS: yazılım zafiyetlerinin puanlanması. |
 | <span id="communicate-p-function"></span>**Communicate-p (function)** | İletişim-p (işlev) | NIST CSF iletişim işlevi. |
 | <span id="communicating-group"></span>**Communicating group** | İletişim topluluğu | İletişim grubu: aynı anahtar materyalini paylaşan alıcı kümesi; grup kriptografisinin konusu. |
@@ -1321,7 +1326,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="compact-disc-recordable"></span>**Compact disc-recordable** | Yoğun disk - kaydedilebilir | CD-R. |
 | <span id="compact-flash"></span>**Compact flash** | Yoğun çubuk bellek | CF kart. |
 | <span id="comparison"></span>**Comparison** | Karşılaştırma | İki değeri ya da durumu yan yana koyma: sertifika doğrulamanın ve test değerlendirmesinin kalbi. |
-| <span id="compartmentalization"></span>**Compartmentalization** | Bölümlendirme | Bölümleme: bilgiyi ihtiyaç temelinde ayrı bölmelere koyma; bir bölme düşerse ötekiler ayakta kalır. |
+| <span id="compartmentalization"></span>**Compartmentalization** | Bölümlendirme / Bölümlere Ayırma | Bölümleme: bilgiyi ihtiyaç temelinde ayrı bölmelere koyma; bir bölme düşerse ötekiler ayakta kalır. |
 | <span id="compatible-security-domains"></span>**Compatible security domains** | Uyumlu güvenlik alanları | Güven düzeyleri eşit, aralarında geçişe izin verilen alanlar. |
 | <span id="compensating-controls"></span>**Compensating controls** | Dengeleyici denetimler | Asıl denetimin uygulanamadığı yerde riski karşılamak için konan alternatif denetim. |
 | <span id="compensating-security-control"></span>**Compensating security control** | Dengeleyici güvenlik denetimi | Asıl önlem kurulamadığında riski dengeleyen alternatif güvenlik denetimi. |
@@ -1384,7 +1389,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="computer-security-division"></span>**Computer security division** | Bilgisayar güvenliği bölümü | CSD: NIST bilgisayar güvenliği bölümü. |
 | <span id="computer-security-incident"></span>**Computer security incident** | Bilgisayar güvenlik olayı | Güvenlik ihlaline yol açan ya da açma riski taşıyan gerçekleşmiş olay. |
 | <span id="computer-security-incident-response-capability"></span>**Computer security incident response capability** | Bilgisayar güvenliği olay müdahale yeteneği | CSIRC. |
-| <span id="computer-security-incident-response-team"></span>**Computer security incident response team** | Bilgisayar güvenliği olay müdahale takımı | CSIRT: olay müdahale ekibi. |
+| <span id="computer-security-incident-response-team"></span>**Computer security incident response team** (CSIRT) | Bilgisayar güvenliği olay müdahale takımı | CSIRT: olay müdahale ekibi. |
 | <span id="computer-security-log-management"></span>**Computer security log management** | Bilgisayar güvenlik günlüğü yönetimi | Güvenlik günlüğü yönetimi (NIST SP 800-92). |
 | <span id="computer-security-object"></span>**Computer security object** | Bilgisayar güvenlik nesnesi | Güvenlik işlemlerine konu olan nesne: sertifika, anahtar, ilke parçası. |
 | <span id="computer-security-objects-registry"></span>**Computer security objects registry** | Bilgisayar güvenlik nesneleri kayıt defteri | CSOR. |
@@ -1452,6 +1457,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="consuming-application"></span>**Consuming application** | Tüketim uygulaması | Başka bir uygulamanın ürettiği veriyi işleyen taraf. |
 | <span id="contagion-research-center"></span>**Contagion research center** | Bulaşma araştırma merkezi | Kötü amaçlı yazılım örneklerinin toplandığı ve incelendiği araştırma merkezi. |
 | <span id="container"></span>**Container** | Konteynır / kap / kutu | Konteyner: işletim sistemi düzeyinde izolasyon. |
+| <span id="container-image"></span>**Container Image** | Konteyner İmajı | Konteynerin çalıştırıldığı hazır kalıp. Kaynağını bilmediğin imaj, içindekini bilmediğin kutudur. |
 | <span id="container-network-interface"></span>**Container network interface** | Konteynır ağı arayüzü | CNI: konteyner ağ arayüzü. |
 | <span id="container-runtime"></span>**Container runtime** | Konteyner çalışma zamanı | Konteyneri başlatan ve yöneten yazılım (Docker, containerd). |
 | <span id="container-storage-interface"></span>**Container storage interface** | Konteynır saklama arayüzü | CSI: konteyner depolama arayüzü. |
@@ -1461,7 +1467,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="contamination"></span>**Contamination** | Bulaşma | Verinin izin verilmeyen düzeyle karışması: temiz veriyi kirletir, sınıflandırmayı bozar. |
 | <span id="content-addressable-storage"></span>**Content addressable storage** | İçerik adreslenebilir saklama | CAS: içeriğe göre adreslenen depolama. |
 | <span id="content-consumer"></span>**Content consumer** | İçerik tüketicisi | İçeriği alan ve işleyen taraf. |
-| <span id="content-delivery-network"></span>**Content delivery network** | İçerik dağıtım ağı | CDN: içeriği kullanıcıya yaklaştıran dağıtık ağ. |
+| <span id="content-delivery-network"></span>**Content delivery network** (CDN) | İçerik dağıtım ağı | CDN: içeriği kullanıcıya yaklaştıran dağıtık ağ. |
 | <span id="content-filter"></span>**Content filter** | İçerik filtresi | İçerik süzgeci: kurala göre içeriği geçiren ya da tutan bileşen. |
 | <span id="content-filtering"></span>**Content filtering** | İçerik filtreleme | İçerik süzme: uygunsuz ya da istenmeyen içeriği akıştan ayıklama. |
 | <span id="content-generator"></span>**Content generator** | İçerik üreteci | İçeriği üreten taraf ya da araç. |
@@ -1589,6 +1595,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="cra"></span>**CRA** (Cyber Resilience Act) | AB Siber Dayanıklılık Tüzüğü | AB'de satılan yazılım ve bağlı cihazların güvenli tasarlanmasını ve güncellenmesini zorunlu tutan yasa. |
 | <span id="crack"></span>**Crack** | Kırmak | Şifreyi ya da korumayı aşmak. |
 | <span id="cracked"></span>**Cracked** | Kırık | Koruması aşılmış; kırılmış anahtar artık anahtar değil, süstür. |
+| <span id="cracked-software"></span>**Cracked Software** | Kırılmış Yazılım | Ücretli programın korsan kullanım için değiştirilmiş hali. Zararlı yazılımın en sevdiği taşıyıcıdır. |
 | <span id="cracker"></span>**Cracker** | Kırıcı | Korumaları izinsiz aşan kişi: cracker terimi kötü niyeti anlatır, hacker'ın karşısında durur. |
 | <span id="cradle"></span>**Cradle** | Beşik | Mobil aygıtın şarj ve yönetim istasyonu; senkronizasyon kabloları veri sızdırma kapısı olabilir. |
 | <span id="create-read"></span>**Create, read** | Oluştur, oku | İzin çiftinin okuma-yazma yarısı: CRUD'un ilk iki harfi. |
@@ -1761,10 +1768,12 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="customs-and-border-patrol"></span>**Customs and border patrol** | Gümrük ve sınır devriyesi | CBP: ABD Gümrük ve Sınır Koruma; siber suç ekipleri de taşır. |
 | <span id="cut"></span>**Cut** | Kesmek | Bağlantıyı ya da akışı durdurmak: olay müdahalesinde ilk hamle kesmektir. |
 | <span id="cut-through"></span>**Cut through** | Kestirme | Anahtarlamada hata denetimi beklemeden paketi geçirme: hız kazanır, bozuk paket yayılır. |
+| <span id="cve"></span>**CVE** (Common Vulnerabilities and Exposures) | Ortak Zafiyet Kaydı | Bilinen güvenlik açıklarına verilen ortak numara. CVE-2021-44228 gibi: yıl ve sıra. |
 | <span id="cve-common-vulnerabilities-and-exposures-equivalent"></span>**Cve (common vulnerabilities and exposures) equivalent** | Yaygın güvenlik açıkları ve etkilenmeler eşdeğeri | Başka bir numaralandırma sisteminin CVE'ye karşılığı: eşleme tabloları bunlarla kurulur. |
 | <span id="cve-naming-authorities"></span>**Cve naming authorities** | Yaygın güvenlik açıkları ve etkilenmeler adlandırma yetkilileri | CVE adı verebilen yetkili kurumlar (CNA'lar). |
 | <span id="cve-numbering-authority"></span>**Cve numbering authority** | Yaygın güvenlik açıkları ve etkilenmeler numaralandırma yetkilisi | CNA: CVE numarası verme yetkisi almış kurum; üreticiler ve araştırmacılar dahildir. |
 | <span id="cve-record-metadata"></span>**Cve record metadata** | Yaygın güvenlik açıkları ve etkilenmeler kaydı üstverisi | CVE kaydının üst verisi: durum, açıklama ve başvurular. |
+| <span id="cvss"></span>**CVSS** (Common Vulnerability Scoring System) | Ortak Zafiyet Puanlama Sistemi | Bir açığın ciddiyetini 0 ile 10 arasında puanlayan sistem. 9 ve üstü kritiktir. |
 | <span id="cvss-common-vulnerability-scoring-system-special-interest-gr"></span>**Cvss (common vulnerability scoring system) special interest group** | Yaygın güvenlik açıkları derecelendirme sistemi özel ilgi topluluğu | CVSS SIG. |
 | <span id="cvv"></span>**CVV** (Card Verification Value) | Kart Güvenlik Kodu | Kartın arkasındaki kısa güvenlik kodu. Telefonda, mesajda, kimseye söyleme. |
 | <span id="cyber"></span>**Cyber** | Siber | Bilgisayar ağlarına ilişkin önek; kökeni Yunanca kybernetes (dümenci) sözcüğüdür. |
@@ -2078,11 +2087,11 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="cybernerd"></span>**Cybernerd** | Siber bağımlı | Siber inek. |
 | <span id="cybernetic"></span>**Cybernetic** | Sibernetik | Sibernetik: denetim ve iletişim bilimiyle (cybernetics) ilgili sıfat. |
 | <span id="cybersecurity-and-information-assurance"></span>**Cybersecurity and information assurance** | Siber güvenlik ve bilgi güvencesi | Siber güvenlik ve bilgi güvencesi: savunmanın teknik ve kanıtsal iki yüzü. |
-| <span id="cybersecurity-and-infrastructure-security-agency"></span>**Cybersecurity and infrastructure security agency** | Siber güvenlik ve altyapı güvenliği ajansı | CISA: ABD siber güvenlik kurumu. |
+| <span id="cybersecurity-and-infrastructure-security-agency"></span>**Cybersecurity and infrastructure security agency** (CISA) | Siber güvenlik ve altyapı güvenliği ajansı | CISA: ABD siber güvenlik kurumu. |
 | <span id="cybersecurity-control"></span>**Cybersecurity control** | Siber güvenlik denetimi | Riski azaltan somut siber güvenlik önlemi. |
 | <span id="cybersecurity-expertise"></span>**Cybersecurity expertise** | Siber güvenlik uzmanlığı | Siber güvenlik alanında derinleşmiş bilgi ve beceri. |
 | <span id="cybersecurity-for-smart-manufacturing-systems"></span>**Cybersecurity for smart manufacturing systems** | Akıllı üretim sistemleri için siber güvenlik | Akıllı üretim sistemlerinde siber güvenlik. |
-| <span id="cybersecurity-framework"></span>**Cybersecurity framework** | Siber güvenlik çerçevesi | CSF: NIST'in Kimde-Ne-Korunuyor-Kapansın kavisli çerçevesi (Identify, Protect, Detect, Respond, Recover). |
+| <span id="cybersecurity-framework"></span>**Cybersecurity framework** (CSF) | Siber güvenlik çerçevesi | CSF: NIST'in Kimde-Ne-Korunuyor-Kapansın kavisli çerçevesi (Identify, Protect, Detect, Respond, Recover). |
 | <span id="cybersecurity-framework-category"></span>**Cybersecurity framework category** | Siber güvenlik çerçevesi kategorisi | CSF kategorisi. |
 | <span id="cybersecurity-framework-core"></span>**Cybersecurity framework core** | Siber güvenlik çerçevesi çekirdeği | CSF çekirdeği. |
 | <span id="cybersecurity-framework-function"></span>**Cybersecurity framework function** | Siber güvenlik çerçevesi işlevi | CSF işlevi. |
@@ -2146,7 +2155,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="data-anomaly-detection"></span>**Data anomaly detection** | Veri aykırılığı saptaması | Veride beklenen desenin dışına çıkanın işaretlenmesi. |
 | <span id="data-appropriateness"></span>**Data appropriateness** | Veri uygunluğu | Verinin amaca uygunluğu: uygun olmayan veri, çok veridir. |
 | <span id="data-asset"></span>**Data asset** | Veri varlığı | Envantere giren, değeri olan veri kümesi. |
-| <span id="data-at-rest"></span>**Data at rest** | Beklemedeki veriler / Bellekteki veri | Durgun veri: diskte depolanmış veri. |
+| <span id="data-at-rest"></span>**Data at rest** | Beklemedeki veriler / Bellekteki veri / Durağan Veri | Durgun veri: diskte depolanmış veri. |
 | <span id="data-availability"></span>**Data availability** | Veri kullanılabilirliği | Verinin ihtiyaç anında ulaşılabilir olması: üçlü direkten üçüncüsü. |
 | <span id="data-block"></span>**Data block** | Veri bloğu | Tek birim olarak işlenen veri parçası. |
 | <span id="veri-ihlali"></span>**Data Breach** | Veri İhlali | Kişisel verilerin yetkisiz kişilerin eline geçmesi. KVKK kapsamında kurum, ihlali en kısa sürede ilgili kişilere ve Kurul'a bildirmek zorundadır. |
@@ -2170,7 +2179,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="data-custodian"></span>**Data custodian** | Veri sorumlusu | Veri sorumlusu: teknik korumayı yürüten kişi. |
 | <span id="data-diode"></span>**Data diode** | Veri diyodu | Veri diyodu: tek yönlü veri aktarım aygıtı. |
 | <span id="data-discrepancy"></span>**Data discrepancy** | Veri uyumsuzluğu | İki kaynağın aynı veri için farklı söylemesi: ya biri yanlıştır ya da biri güncel değildir. |
-| <span id="imha"></span>**Data Disposal** | İmha | Kişisel verinin silinmesi, yok edilmesi veya anonim hale getirilmesi. |
+| <span id="imha"></span>**Data Disposal** (Retention Period) | İmha | Kişisel verinin silinmesi, yok edilmesi veya anonim hale getirilmesi. |
 | <span id="data-dump"></span>**Data dump** | Veri dökümü | Belleğin ya da diskin ham çıktısı: adli incelemenin ham maddesi. |
 | <span id="data-element"></span>**Data element** | Veri öğesi | Verinin en küçük anlamlı birimi. |
 | <span id="data-encryption"></span>**Data encryption** | Veri şifreleme | Veriyi yetkisiz gözden gizleme. |
@@ -2227,7 +2236,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="data-server"></span>**Data server** | Veri sunucusu | Veriye hizmet veren sunucu: veritabanı ve dosya sunucularının genel adı. |
 | <span id="data-spill"></span>**Data spill** | Veri sızıntısı | Veri taşması: sınıflandırılmış verinin yetkisiz sisteme sızmış olması. |
 | <span id="data-spillage"></span>**Data spillage** | Veri sızıntısı | Veri taşması. |
-| <span id="data-subjects"></span>**Data subjects** | Veri konuları | Verisi işlenen kişiler: KVKK’daki “ilgili kişi” kavramı. |
+| <span id="data-subjects"></span>**Data subjects** | Veri konuları / İlgili Kişi | Verisi işlenen kişiler: KVKK’daki “ilgili kişi” kavramı. |
 | <span id="data-tag"></span>**Data tag** | Veri etiketi | Verinin sınıfını ve kurallarını taşıyan işaret: DLP etikete bakar. |
 | <span id="data-terminal-equipment"></span>**Data terminal equipment** | Veri uçbirimi donatısı | DTE: veri zincirinin bilgisayar tarafındaki ucu. |
 | <span id="data-theft"></span>**Data theft** | Veri hırsızlığı | Veriyi çalma eylemi: ihlal haberlerinin arkasındaki fiil. |
@@ -2255,7 +2264,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="deactivated-state"></span>**Deactivated state** | Etkinsizleştirilmiş durum | Kapatılmış ama tamamen silinmemiş hesabın ya da aygıtın durumu. |
 | <span id="dead-peer-detection"></span>**Dead peer detection** | Ölü uç algılama | VPN tünelinin öbür ucunun ayakta olup olmadığını yoklama. |
 | <span id="deauthentication"></span>**Deauthentication** (Deauth) | — | Wi-Fi cihazını ağdan zorla koparan 802.11 yönetim çerçevesi. Saldırgan sahte deauth yağdırıp kurbanı yeniden bağlanmaya zorlar; amaç, WPA 4-way handshake'i yakalayıp şifreyi çevrimdışı kırmaktır. |
-| <span id="debug"></span>**Debug** | Hata Ayıklama | Yazılımdaki hatayı bulma işi. Canlı sistemde açık kalan hata ayıklama modu, iç bilgileri dışarı gösterir. |
+| <span id="debug"></span>**Debug** (Debug Mode) | Hata Ayıklama | Yazılımdaki hatayı bulma işi. Canlı sistemde açık kalan hata ayıklama modu, iç bilgileri dışarı gösterir. |
 | <span id="decentralization"></span>**Decentralization** | Merkeziyetsizleşme | Merkeziyetsizleşme: kontrolün tek noktadan dağıtık düğümlere geçmesi. |
 | <span id="decentralized-autonomic-data"></span>**Decentralized autonomic data** | Merkeziyetsiz otomatik veri | Otonom dağıtık veri. |
 | <span id="decentralized-autonomous-organization"></span>**Decentralized autonomous organization** | Merkeziyetsiz özerk örgüt | DAO: blokzincirle yönetilen otonom örgüt. |
@@ -2326,7 +2335,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="demilitarize"></span>**Demilitarize** | Askersizleştirme | Silahları çekip tampon bölge kurmak; ağ deyişinde DMZ benzetmesinin fiil hâli. |
 | <span id="demilitarized-zone"></span>**Demilitarized zone** | Tampon bölge (DMZ) | DMZ: iç ve dış ağ arasındaki tampon bölge; buradaki sunucular düşmanla burun buruna çalışır. |
 | <span id="denial-of-authorization-to-operate"></span>**Denial of authorization to operate** | İşletim yetkisinin reddedilmesi | Sistemin güvenlik ölçütlerini geçemediği için işletmesine izin verilmemesi. |
-| <span id="denial-of-service"></span>**Denial of service** | Hizmet reddi | Kaynağı tüketip hizmeti kesme: saldırının en ucuz ve en sık görülen hâli. |
+| <span id="denial-of-service"></span>**Denial of service** (DoS) | Hizmet reddi | Kaynağı tüketip hizmeti kesme: saldırının en ucuz ve en sık görülen hâli. |
 | <span id="denial-of-service-attack"></span>**Denial of service attack** | Hizmet reddi saldırısı | DoS saldırısı (bkz. Denial of service). |
 | <span id="deny-by-default"></span>**Deny by default** | Varsayılan olarak reddet | Beyaz liste yaklaşımının temel kuralı: açıkça izin verilmeyen her şey kapalıdır. |
 | <span id="denylist"></span>**Denylist** | Reddetme listesi | Kara liste: engelleneceklerin listesi; yeni kötüye karşı her zaman bir adım geridir. |
@@ -2336,10 +2345,10 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="department-of-defense-information-networks"></span>**Department of defense information networks** | Savunma bakanlığı bilgi ağları | DoDIN. |
 | <span id="department-of-defense-instruction"></span>**Department of defense instruction** | Savunma bakanlığı talimatı | DoD talimatı: yönergenin uygulama düzeyindeki ayrıntısı. |
 | <span id="department-of-defense-manual"></span>**Department of defense manual** | Savunma bakanlığı el kitabı | DoD kılavuzu. |
-| <span id="dependency"></span>**Dependency** | Bağımlılık | Yazılımın çalışmak için kullandığı hazır paket. O paketin kullandığı paketlere dolaylı (transitive) bağımlılık denir. |
+| <span id="dependency"></span>**Dependency** (Transitive Dependency) | Bağımlılık | Yazılımın çalışmak için kullandığı hazır paket. O paketin kullandığı paketlere dolaylı (transitive) bağımlılık denir. |
 | <span id="dependency-confusion"></span>**Dependency Confusion** | Bağımlılık Karışıklığı | Public ve private package isim çakışması sömürüsü. Saldırgan public registry'de aynı isimle yüksek sürüm yayınlar, build'iniz kötü amaçlı kodu çeker. |
-| <span id="deploy"></span>**Deploy** | Canlıya Alma | Yazılımın yeni sürümünü kullanıcıların eriştiği sunucuya koyma. |
-| <span id="kapora"></span>**Deposit** | Kapora | Alışveriş veya kira için önden verilen para. Görmediğin ürün ya da ev için gönderme. |
+| <span id="deploy"></span>**Deploy** (Deployment) | Canlıya Alma | Yazılımın yeni sürümünü kullanıcıların eriştiği sunucuya koyma. |
+| <span id="kapora"></span>**Deposit** (Upfront Deposit) | Kapora | Alışveriş veya kira için önden verilen para. Görmediğin ürün ya da ev için gönderme. |
 | <span id="deprecated"></span>**Deprecated** | Kullanımdan kaldırılmış | Artık önerilmeyen ama hâlâ çalışan: emeklilik haberi verilmiş özellik. |
 | <span id="deprecated-identifier-name"></span>**Deprecated identifier name** | Kullanımdan kaldırılan tanımlayıcı adı | Kullanımdan kalkmış tanımlayıcı: eski kayıtları bağlamak için tutulur. |
 | <span id="depth"></span>**Depth** | Derinlik | Katman sayısının çokluğu: savunmanın derinliği, saldırganın sabrının sınırıdır. |
@@ -2443,7 +2452,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="digital-preservation"></span>**Digital preservation** | Sayısal koruma | Sayısal içeriğin uzun ömürlü saklanması: format eskir, kaybolan veri geri gelmez. |
 | <span id="digital-rights-management"></span>**Digital rights management** | Sayısal hakların yönetimi | DRM: telif hakkının teknolojiyle korunması; yanlış ayarlanınca alıcının da hakkını kısıtlar. |
 | <span id="digital-signal-processor"></span>**Digital signal processor** | Sayısal sinyal işlemcisi | DSP: ses ve sinyal işleyen işlemci; telefon modemden radar gürültüsüne kadar her yerde. |
-| <span id="digital-signature"></span>**Digital signature** | Sayısal imza | Sayısal imza: bütünlük ve inkâr edilemezlik kanıtı; el yazısının matematiksel karşılığı. |
+| <span id="digital-signature"></span>**Digital signature** | Sayısal imza / Dijital İmza | Sayısal imza: bütünlük ve inkâr edilemezlik kanıtı; el yazısının matematiksel karşılığı. |
 | <span id="digital-signature-algorithm"></span>**Digital signature algorithm** | Sayısal imza algoritması | DSA: ABD'nin ilk standart imza algoritması. |
 | <span id="digital-signature-standard"></span>**Digital signature standard** | Sayısal imza standardı | DSS: ABD'nin sayısal imza standardı ailesi. |
 | <span id="digital-subscriber-line"></span>**Digital subscriber line** | Sayısal abone hattı | DSL: telefon hattı üzerinden geniş bant. |
@@ -2485,7 +2494,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="discrete-fourier-transform-test"></span>**Discrete Fourier transform test** | Ayrık fourier dönüşüm testi | Ayrık Fourier dönüşümü testi. |
 | <span id="discrete-logarithm-cryptography"></span>**Discrete logarithm cryptography** | Ayrık logaritma kriptografisi | Ayrık logaritma kriptografisi: DH ve DSA'nın matematik temeli. |
 | <span id="discrete-process"></span>**Discrete process** | Ayrık süreç | Adımları kuantalı, sürekli olmayan süreç. |
-| <span id="discretionary-access-control"></span>**Discretionary access control** | İsteğe bağlı erişim denetimi | DAC: sahibin belirlediği erişim denetimi. |
+| <span id="discretionary-access-control"></span>**Discretionary access control** (DAC) | İsteğe bağlı erişim denetimi | DAC: sahibin belirlediği erişim denetimi. |
 | <span id="discretionary-access-control-list"></span>**Discretionary access control list** | İsteğe bağlı erişim denetim listesi | DACL. |
 | <span id="discussion"></span>**Discussion** | Tartışma | NIST denetim metinlerinde ölçütün nasıl anlaşılacağını açıklayan bölüm. |
 | <span id="disinfect"></span>**Disinfect** | Virüsten arındırma | Zararlıyı temizlemek: karantina ve arındırma birlikte yürür. |
@@ -2544,7 +2553,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="dnssec-aware-recursive-name-server"></span>**Dnssec aware recursive name server** | Alan adı sistemi güvenlik eklentileriyle uyumlu özyinelemeli ad sunucusu | İmza doğrulaması yapan özyinelemeli çözümleyici. |
 | <span id="dnssec-aware-resolver"></span>**Dnssec aware resolver** | Alan adı sistemi güvenlik eklentileriyle uyumlu çözümleyici | DNSSEC doğrulaması yapabilen çözümleyici. |
 | <span id="docker"></span>**Docker** | — | Uygulamayı bağımlılıklarıyla birlikte paketleyen herhangi bir ortamda çalıştırılabilen konteyner platformu. Güvenliği iyi yapılandırılmazsa saldırgan yüzeyi oluşturur. |
-| <span id="document-type-definition"></span>**Document type definition** | Belge türü tanımı | DTD: XML belgesinin yapı kurallarını tanımlayan eski şema; XXE enjeksiyonunun kapısıdır. |
+| <span id="document-type-definition"></span>**Document type definition** (DTD) | Belge türü tanımı | DTD: XML belgesinin yapı kurallarını tanımlayan eski şema; XXE enjeksiyonunun kapısıdır. |
 | <span id="doh-dot"></span>**DoH / DoT** (DNS over HTTPS / DNS over TLS) | — | DNS sorgularını şifreleyen yöntemler: DoT ayrı portta (853/TCP) TLS tüneli, DoH mevcut HTTPS akışının içinde (443). Kurumsal görünürlüğü azaltırlar: hangi istemci neyi sordu, artık pcap'te görünmez. |
 | <span id="dom"></span>**DOM** (Document Object Model) | Belge Nesne Modeli | Web sayfasının tarayıcıdaki ağaç şeklindeki yapısı. JavaScript sayfayı buradan değiştirir. |
 | <span id="alan-adi"></span>**Domain** | Alan Adı | İnternette bir sitenin adresi (turkiye.gov.tr gibi). Sahte adresler oltalamanın en sık yoludur; giriş yapmadan önce adresi harf harf kontrol et. |
@@ -2567,6 +2576,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="domain-services"></span>**Domain services** | Etki alanı hizmetleri | Kimlik doğrulama, dosya paylaşımı ve grup ilkesi gibi etki alanı hizmetleri. |
 | <span id="domain-shadowing"></span>**Domain shadowing** | Etki alanı gölgeleme | Ele geçirilen kayıt hesabından gizli alt alan adları üretme: meşru alanın gölgesinde C2. |
 | <span id="dora"></span>**DORA** | — | DHCP'nin dört adımlı süreci: Discover, Offer, Request, ACK. Sıra her zaman aynıdır; döngüde eksik adım ya sunucu yokluğunu ya da sahte (rogue) DHCP şüphesini işaret eder. |
+| <span id="dora-act"></span>**DORA** (Digital Operational Resilience Act) | Dijital Operasyonel Dayanıklılık Tüzüğü | AB'de banka, sigorta gibi finans kuruluşlarının siber dayanıklılığını düzenleyen tüzük. |
 | <span id="dormant-code"></span>**Dormant code** | Hareketsiz kod | Uyuyan kod: tetik bekleyen zararlı bölümü. |
 | <span id="double-spend-attack"></span>**Double spend (attack)** | Çift harcama (saldırı) | Çift harcama saldırısı: aynı parayı iki kez harcatma; genellikle %51 gücüyle yapılır. |
 | <span id="double-spend-problem"></span>**Double spend (problem)** | Çift harcama (sorun) | Çift harcama sorunu: sayısal paranın kopyalanabilirlik sorunu; blokzincirin çözdüğü şeydir. |
@@ -2584,7 +2594,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="drive-by"></span>**Drive-by Download** | Sürpriz İndirme | Kullanıcı farkında olmadan tarayıcı açığı üzerinden cihazına zararlı inmesi; tıklamak bile gerekmez, ziyaret yeter. One-click'in bile altındaki katmandır. |
 | <span id="driver-execution-environment"></span>**Driver execution environment** | Sürücü yürütme ortamı | DXE: UEFI sürücü evresi. |
 | <span id="dto"></span>**DTO** (Data Transfer Object) | Veri Taşıma Nesnesi | Katmanlar arasında yalnız belirli alanları taşıyan dar nesne. Form verisi doğrudan modele değil DTO'ya bağlanırsa saldırgan `is_admin` gibi fazladan alan enjekte edemez. |
-| <span id="dual-authorization"></span>**Dual authorization** | Çift yetkilendirme | Kritik işlemin iki ayrı kişinin onayını istemesi: tek kişi tek başına zarar veremez. |
+| <span id="dual-authorization"></span>**Dual authorization** (Two-Person Approval) | Çift yetkilendirme / Çift Onay | Kritik işlemin iki ayrı kişinin onayını istemesi: tek kişi tek başına zarar veremez. |
 | <span id="dual-control"></span>**Dual control** | Çift kontrol | Çift denetim: iki kişinin onayı. |
 | <span id="dual-stack-network-device"></span>**Dual stack network device** | Çift yığın ağ aygıtı | Çift yığın (IPv4+IPv6) aygıt. |
 | <span id="dual-tone-multi-frequency"></span>**Dual tone multi frequency** (DTMF) | Çift tonlu çoklu frekans | DTMF. |
@@ -2592,7 +2602,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="dual-stack"></span>**Dual-Stack** | Çift Yığın | Bir cihazın/ağın aynı anda IPv4 ve IPv6 çalıştırması. Modern işletim sistemlerinin tamamı dual-stack'tir; bu yüzden analizde iki aileyi birden bilmek zorunludur. |
 | <span id="due-diligence"></span>**Due diligence** | Özen yükümlülüğü | Özen yükümlülüğü: ortaklık ya da alım öncesi riskleri araştırma sorumluluğu; yapılmayan özen, kabul edilmiş risk demektir. |
 | <span id="duid"></span>**DUID / IAID** (DHCP Unique Identifier / Identity Association Identifier) | DHCP Benzersiz Kimliği / Kimlik İlişkilendirme Numarası | DHCPv6'da cihazı ve ağ arayüzünü tanıtan iki kimlik. IPv4'teki MAC adresinin yerini tutarlar. |
-| <span id="dump"></span>**Dump** | Döküm | Belleğin veya veritabanının tamamının dosyaya aktarılmış kopyası. |
+| <span id="dump"></span>**Dump** (RAM Dump / Data Dump) | Döküm | Belleğin veya veritabanının tamamının dosyaya aktarılmış kopyası. |
 | <span id="dumpster-diving"></span>**Dumpster Diving** | Çöp Karıştırma | Çöpe atılan belge, disk veya notlardan bilgi toplama. Evrakları yok etmeden atma. |
 | <span id="duplicate-digital-evidence"></span>**Duplicate digital evidence** | Yinelenen sayısal kanıt | Çoğaltılmış dijital delil: özeti aslına eşitse aynı değeri taşır. |
 | <span id="duplicate-disk"></span>**Duplicate disk** | Yinelenen disk | Disk kopyası: adli inceleme asla asıl disk üzerinden yapılmaz. |
@@ -2624,22 +2634,26 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="ecb"></span>**ECB** (Electronic Codebook) | Elektronik Kod Kitabı | Aynı veriyi hep aynı şifreye çeviren blok şifreleme kipi. Desenleri ele verdiği için kullanılmamalı. |
 | <span id="ech"></span>**ECH** (Encrypted Client Hello) | Şifreli İstemci Selamı | TLS bağlantısının ilk mesajını şifreleyip gittiğin sitenin adını gizleyen eklenti. |
 | <span id="ecn"></span>**ECN** (Explicit Congestion Notification) | Açık Tıkanıklık Bildirimi | Yönlendiricinin paketi düşürmek yerine "yol doluyor" diye işaretlemesi. |
+| <span id="eea"></span>**EEA** (European Economic Area) | Avrupa Ekonomik Alanı | AB ülkeleri ile İzlanda, Lihtenştayn ve Norveç. GDPR hepsinde geçerlidir. |
 | <span id="eft"></span>**EFT** (Elektronik Fon Transferi) | Havale | Bankadan bankaya para gönderme. Kart ödemesinden farkı, itiraz edip geri almanın zor olmasıdır. |
 | <span id="ehlo"></span>**EHLO** (Extended HELO) | Genişletilmiş Selam | SMTP'de istemcinin sunucuya ilk sözü. Sunucu cevabında STARTTLS gibi yeteneklerini sıralar. |
 | <span id="eids"></span>**EİDS** | Elektronik İlan Doğrulama Sistemi | İlanı verenin buna yetkili olduğunu e-Devlet üzerinden doğrulayan sistem. |
 | <span id="elk"></span>**ELK** (Elasticsearch, Logstash, Kibana) | — | Kayıtları toplayan, arayan ve grafiğe döken üç açık kodlu aracın adı. |
 | <span id="elliptic-curve-diffie-hellman"></span>**(Elliptic curve) diffie-hellman** | (Eliptik eğri) diffie-hellman / Eliptik eğri diffie hellman | ECDH: eliptik eğri üstünde DH; küçük anahtarla eş güvenlik, TLS’in standardı. |
+| <span id="email-header"></span>**Email Header / Security Headers** | E-posta Başlığı / Güvenlik Başlıkları | E-postanın ya da web cevabının normalde görmediğin üst kısmı. E-postada mesajın gerçekten nereden geldiğini, webde tarayıcının nasıl davranacağını söyler. |
 | <span id="embedding"></span>**Embedding** | Vektör Gösterimi | Metnin anlamını sayılara çeviren gösterim. RAG sistemleri ilgili belgeyi bununla bulur. |
 | <span id="enisa"></span>**ENISA / EUVD** | AB Siber Güvenlik Ajansı / Avrupa Zafiyet Veritabanı | Avrupa Birliği'nin siber güvenlik kurumu ve onun işlettiği güvenlik açığı veritabanı. |
+| <span id="entra-id"></span>**Entra ID** (eski adı Azure AD) | — | Microsoft'un bulut kimlik servisi: Microsoft 365'e girişler ve yetkiler buradan yönetilir. Ele geçirilirse kurumun postası da dosyaları da gider. |
 | <span id="environment-variable"></span>**Environment Variable** | Ortam Değişkeni | Ayarların ve anahtarların koda yazılmadan programa verildiği değer. Genellikle `.env` dosyasında durur; o dosya depoya gönderilmez. |
 | <span id="epdk"></span>**EPDK** | Enerji Piyasası Düzenleme Kurumu | Elektrik, doğal gaz ve akaryakıt piyasasını denetleyen kurum. |
 | <span id="epsv"></span>**EPSV** (Extended Passive Mode) | Genişletilmiş Pasif Mod | FTP'nin pasif modunun IPv6 ile de çalışan yenisi. |
+| <span id="escaping"></span>**Escaping** (Output Encoding) | Kaçış | Kullanıcıdan gelen özel karakterleri etkisiz hale getirip kod gibi çalışmalarını önleme. Çıktıya yazarken yapılanına output encoding denir. |
 | <span id="esim"></span>**eSIM** | Gömülü SIM | Telefonun içine yerleşik, yazılımla yüklenen SIM. Çıkarılamaz ama hattın başkasının cihazına taşınması riski sürer. |
 | <span id="esu"></span>**ESU** (Extended Security Updates) | Uzatılmış Güvenlik Güncellemeleri | Desteği biten Windows'a bir süre daha güvenlik yaması veren program. |
 | <span id="etc-shadow"></span>**/etc/passwd ve /etc/shadow** | — | Unix'in kullanıcı listesi ve salt'lı parola hash deposu. passwd herkesçe okunur, shadow yalnız root'un; ikisini birden isteyen, kimlik dökümü peşindedir. |
 | <span id="e-business"></span>**E-business** | E-iş | Elektronik ortamda yürütülen ticari işlemler bütünü. |
 | <span id="e-commerce"></span>**E-commerce** | E-ticaret | Elektronik ticaret: ödeme güvenliği ve dolandırıcılık denetiminin ana sahnesi. |
-| <span id="e-government"></span>**E-government** | E-devlet | Kamu hizmetlerinin elektronik ortama taşınması; e-imza ve kimlik doğrulamanın en geniş kullanım alanı. |
+| <span id="e-government"></span>**E-government** (e-Devlet) | E-devlet | Kamu hizmetlerinin elektronik ortama taşınması; e-imza ve kimlik doğrulamanın en geniş kullanım alanı. |
 | <span id="eactivism"></span>**Eactivism** | Siber eylemcilik | Elektronik araçlarla yürütülen aktivizm: e-posta kampanyasından hacktivizme uzanır. |
 | <span id="eap"></span>**EAP** (Extensible Authentication Protocol) | Genişletilebilir Kimlik Doğrulama Protokolü | Kurumsal ağlarda (802.1X) kimlik doğrulamanın taşıyıcı çerçevesi. WPA-Enterprise'ın motorudur; Wi-Fi el sıkışmasında EAPOL paketleriyle taşınır. |
 | <span id="eap-extensible-authentication-protocol-flexible-authenticati"></span>**Eap (extensible authentication protocol) flexible authentication via secure tunneling** | Genişletilebilir kimlik doğrulama kuralı güvenli tünelleme yoluyla esnek kimlik doğrulama | EAP-FAST: tünel içinde kimlik doğrulama; LEAP’in güvenli hale getirilmiş ardılı. |
@@ -2696,7 +2710,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="elevation-of-privilege"></span>**Elevation of Privilege** | Yetki Yükseltme | Sıradan bir kullanıcının daha yüksek yetkiler elde etmesi. STRIDE tehdit kategorilerinden biri. |
 | <span id="elliptic-curve"></span>**Elliptic curve** | Eliptik eğri | Eliptik eğri: az bit ile büyük güç; modern kriptonun sevdiği matematik. |
 | <span id="elliptic-curve-cryptography"></span>**Elliptic curve cryptography** | Eliptik eğri kriptografi | ECC: az anahtar boyutuyla eş güven. |
-| <span id="elliptic-curve-digital-signature-algorithm"></span>**Elliptic curve digital signature algorithm** | Eliptik eğri sayısal imza algoritması | ECDSA: eliptik eğri imzası; Bitcoin ve TLS’in imza atı. |
+| <span id="elliptic-curve-digital-signature-algorithm"></span>**Elliptic curve digital signature algorithm** (ECDSA) | Eliptik eğri sayısal imza algoritması | ECDSA: eliptik eğri imzası; Bitcoin ve TLS’in imza atı. |
 | <span id="email-malware-distribution"></span>**Email malware distribution** | E-posta kötücül yazılım dağıtımı | Bulaşmanın hâlâ bir numaralı kapısı: ek dosya, bağlantı, makro. |
 | <span id="email-tyranny"></span>**Email tyranny** | E-posta zorbalığı | Gelen kutusunun insanı yönetmesi: inbox zero fetişinin kaynağı. |
 | <span id="emanation-security"></span>**Emanation security** | Yayılma güvenliği | TEMPEST: elektromanyetik sızıntıdan korunma; ekranın çiti monitörün kendisidir. |
@@ -2721,7 +2735,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="enclave"></span>**Enclave** | Enklav (kapatılmış güvenlik bölgesi) | Enklav: kapalı güvenli ağ bölümü; içindekiler dışarıdan yalıtılmış yaşar. |
 | <span id="enclave-boundary"></span>**Enclave boundary** | Enklav sınırı | Enklav sınırı: korumalı bölgenin çevresi; denetim noktaları bu çizgide durur. |
 | <span id="enclave-page-cache"></span>**Enclave page cache** | Enklav sayfa önbelleği | EPC: Intel SGX'in enklav sayfalarını tutan korumalı bellek. |
-| <span id="encode"></span>**Encode** | Kodlamak | Kodla: biçimi değiştir; şifrelemekle karıştırma. |
+| <span id="encode"></span>**Encode** (Encoding) | Kodlamak | Kodla: biçimi değiştir; şifrelemekle karıştırma. |
 | <span id="encoded-message"></span>**Encoded message** | Kodlanmış ileti | Kodlanmış ileti: biçim değiştirmiş ama gizlenmemiş ileti. |
 | <span id="encrypt"></span>**Encrypt** | Şifreleme | Şifrele. |
 | <span id="encrypted-data"></span>**Encrypted data** | Şifrelenmiş veri | Anahtarsız okunamayan veri; anahtarın saklandığı yer asıl savaştır. |
@@ -2899,7 +2913,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="extensible-hypertext-markup-language"></span>**Extensible hypertext markup language** | Genişletilebilir bağlantılı metin biçimlendirme dili | XHTML: HTML’in XML disiplinine sokulmuş hâli; katı sözdizimi ister. |
 | <span id="extensible-markup-language"></span>**Extensible markup language** | Genişletilebilir biçimlendirme dili | XML: veri tanımlama dili; SOAP ve SVG’nin taşıyıcısı, XXE’nin de ava sahası. |
 | <span id="extensible-stylesheet-language-transformation"></span>**Extensible stylesheet language transformation** | Genişletilebilir biçem sayfası dil dönüşümü | XSLT: XML’i başka biçime çeviren dönüşüm dili; yanlış yazılırsa bilgi ifşası olur. |
-| <span id="extension"></span>**Extension** | Uzantı | Yazılıma sonradan eklenen işlev; her eklenti ayrı bir saldırı yüzeyi parçası. |
+| <span id="extension"></span>**Extension** (Plugin / Browser Extension) | Uzantı | Yazılıma sonradan eklenen işlev; her eklenti ayrı bir saldırı yüzeyi parçası. |
 | <span id="extension-header"></span>**Extension Header** | Genişletilmiş Başlık | IPv6'da ek protokol bilgisini taşıyan zincirleme başlık yapısı (Fragment, Hop-by-Hop, Routing, ESP/AH — IPsec şifreleme başlıkları). Ana başlık 40 byte sabit kalır; her halka bir sonrakini "Next Header" alanıyla işaret eder. |
 | <span id="extension-identifier"></span>**Extension identifier** | Uzantı tanımlayıcısı | Eklentinin benzersiz tanımlayıcısı; güncelleme ve izin yönetimi buna bağlanır. |
 | <span id="exterior-border-gateway-protocol"></span>**Exterior border gateway protocol** | Dış sınır ağgeçidi kuralı | eBGP: özerk sistemler arası BGP oturumu. |
@@ -2935,11 +2949,12 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="facilitator"></span>**Facilitator** | Kolaylaştırıcı | Yönlendirici. |
 | <span id="facilitator-guide"></span>**Facilitator guide** | Kolaylaştırıcı kılavuzu | Yönlendirici kılavuzu. |
 | <span id="facility"></span>**Facility** | Tesis | Tesis: fiziksel güvenliğin adresi; kapı, kilit, kamera ve muhafızın sorumluluk alanı. |
-| <span id="teyit"></span>**Fact-Checking** | Teyit | Bir bilginin doğruluğunu birden çok güvenilir kaynaktan kontrol etme. |
-| <span id="fabrika-ayarlari"></span>**Factory Reset** | Fabrika Ayarlarına Sıfırlama | Cihazı ilk alındığı haline döndürme. İçindeki her şeyi siler; önce yedek al. |
+| <span id="teyit"></span>**Fact-Checking** (Fact-Checkers) | Teyit | Bir bilginin doğruluğunu birden çok güvenilir kaynaktan kontrol etme. |
+| <span id="fabrika-ayarlari"></span>**Factory Reset** | Fabrika Ayarlarına Sıfırlama / Fabrika Ayarları | Cihazı ilk alındığı haline döndürme. İçindeki her şeyi siler; önce yedek al. |
 | <span id="fact-reference"></span>**Fact reference** | Gerçek başvurusu | Olgı başvurusu. |
 | <span id="fail-fast"></span>**Fail-Fast** | Hemen Dur | Eksik veya hatalı ayarla çalışmaya devam etmek yerine en başta hata verip durma. |
 | <span id="fail-safe"></span>**Fail safe** | Aksaklığa karşı korumalı | Güvenli başarısızlık: hata durumunda güvenli tarafa düşme. |
+| <span id="fail-safe-defaults"></span>**Fail-Safe Defaults** | Güvenli Varsayılan | Hata olunca kapıyı kapalı tutma ilkesi: izin açıkça verilmediyse cevap hayırdır. |
 | <span id="fail-secure"></span>**Fail secure** | Aksaklığa karşı güvenli | Güvenli kilit: hata durumunda kapalı kalma. |
 | <span id="fail-soft"></span>**Fail soft** | Kademeli aksama | Yumuşak başarısızlık: işlev azalarak sürme. |
 | <span id="fail-to-known-state"></span>**Fail to known state** | Bilinen duruma düşme | Hata anında sistemin bilinen ve güvenli bir duruma geçmesi. |
@@ -2976,6 +2991,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="fault-tolerant"></span>**Fault tolerant** | Bozulmaya dayanıklı | Hataya katlanan: arıza bir parçada kalır, sistem ayakta kalır. |
 | <span id="fault-tree-analysis"></span>**Fault tree analysis** | Hata ağacı analizi | Olası hataları mantık diyagramıyla izleme; FMECA’nın ters yönü. |
 | <span id="faulty-operation"></span>**Faulty operation** | Hatalı işlem | Yanlış kurulum ya da kullanımdan doğan arıza; insan faktörünün izi. |
+| <span id="fca-esma"></span>**FCA / ESMA** (Financial Conduct Authority / European Securities and Markets Authority) | — | İzinli finans kuruluşlarının listesini tutan Birleşik Krallık ve AB kurumları. Sana yatırım öneren firma o listede yoksa uzak dur. |
 | <span id="fear-of-missing-out"></span>**Fear of missing out** | Sanal ortamdaki gelişmeleri kaçırma korkusu | Kaçırma korkusu (FOMO). |
 | <span id="feature-extraction-function"></span>**Feature extraction function** | Özellik çıkarma işlevi | Öznitelik çıkarma fonksiyonu. |
 | <span id="feature-phone"></span>**Feature phone** | Özellikli telefon | Özellikli telefon: akıllı olmayan ama az çok internete giren telefon; unutulmuş bir saldırı yüzeyi. |
@@ -3120,6 +3136,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="frequency-offset"></span>**Frequency offset** | Frekans başsaçılımı | Frekans başsaçılımı: taşınan frekansın istenen değerden kayması. |
 | <span id="frequency-stability"></span>**Frequency stability** | Frekans kararlılığı | Zaman içinde frekansı tutma yeteneği; senkronizasyonun şartı. |
 | <span id="front-channel-communication"></span>**Front channel communication** | Ön kanal iletişimi | Tarayıcı üzerinden görünen haberleşme; OAuth akışının görünür yüzü. |
+| <span id="ftc"></span>**FTC** (Federal Trade Commission) | ABD Federal Ticaret Komisyonu | ABD'nin tüketiciyi koruyan kurumu. Dolandırıcılık buraya da bildirilir. |
 | <span id="ftp"></span>**FTP** (File Transfer Protocol) | Dosya Transfer Protokolü | Dosya transfer protokolü; komut (21) ve veri (ayrı bağlantı) kanallarını ayırır. USER/PASS dahil her şey düz metindir; modern karşılıkları SFTP (SSH) ve FTPS (TLS)'dir. |
 | <span id="full-disk-encryption"></span>**Full disk encryption** | Tam disk şifreleme | Tam disk şifreleme (BitLocker, LUKS): kayıp cihazın ilk panzehiri. |
 | <span id="full-duplex"></span>**Full duplex** | Tam çift yönlü | Aynı anda iki yönde konuşabilen kanal. |
@@ -3147,7 +3164,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 
 | Terim/Deyim | Karşılık | Açıklama |
 |---|---|---|
-| <span id="galois-counter-mode"></span>**Galois counter mode** | Galois sayacı modu | GCM: kimlik doğrulamalı şifreleme kipi. |
+| <span id="galois-counter-mode"></span>**Galois counter mode** (GCM) | Galois sayacı modu | GCM: kimlik doğrulamalı şifreleme kipi. |
 | <span id="galois-message-authentication-code"></span>**Galois message authentication code** | Galois mesaj kimlik doğrulama kodu | GMAC. |
 | <span id="galois-counter-mode-protocol"></span>**Galois/counter mode protocol** | Galois sayacı modu kuralı | GCMP. |
 | <span id="gaslighting"></span>**Gaslighting** | Gerçekliği Sorgulatma | Birine gördüğünden ve hatırladığından şüphe ettirerek onu yönlendirme. |
@@ -3188,8 +3205,8 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="global-name-server"></span>**Global name server** | Küresel ad sunucusu | Tüm ağa hizmet veren ad sunucusu; kök ve TLD bu kavramın üst katı. |
 | <span id="global-navigation-satellite-system"></span>**Global navigation satellite system** | Küresel yolbulma uydu sistemi | GNSS: tüm uydu konumlama sistemlerinin ortak adı (GPS, Galileo, GLONASS, BeiDou); sahteciliği ortak sorundur. |
 | <span id="global-performance-metric"></span>**Global performance metric** | Küresel başarım ölçümü | Ağın bütününe bakılan başarım ölçüsü; nokta ölçümün karşıtı. |
-| <span id="global-positioning-system"></span>**Global positioning system** | Küresel konumlandırma sistemi | GPS: ABD’nin uydu konumlama sistemi; spoofing ve jamming test laboratuvarı. |
-| <span id="global-system-for-mobile-communications"></span>**Global system for mobile communications** | Mobil iletişim için küresel sistem | GSM: 2G’nin global standardı; SIM kart ve A5 şifreleme bu dünyadan. |
+| <span id="global-positioning-system"></span>**Global positioning system** (GPS) | Küresel konumlandırma sistemi | GPS: ABD’nin uydu konumlama sistemi; spoofing ve jamming test laboratuvarı. |
+| <span id="global-system-for-mobile-communications"></span>**Global system for mobile communications** (GSM) | Mobil iletişim için küresel sistem | GSM: 2G’nin global standardı; SIM kart ve A5 şifreleme bu dünyadan. |
 | <span id="global-unique-identification-number"></span>**Global unique identification number** | Küresel benzersiz kimlik numarası | GUID: evrensel eşsiz kimlik; çarpışma olasılığı ihmal edilebilir derecede küçük. |
 | <span id="global-virtual-private-network"></span>**Global virtual private network** | Küresel sanal özel ağ | Küresel ölçekte kurulu VPN; sınır aşan kurumların omurgası. |
 | <span id="globally-unique-identifier"></span>**Globally unique identifier** | Küresel olarak benzersiz tanımlayıcı | GUID: eşsiz kimlik üretim standardı; Microsoft’un UUID yorumu. |
@@ -3206,7 +3223,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="gpg"></span>**GPG** (GNU Privacy Guard) | — | PGP'nin ücretsiz ve açık kaynaklı uygulaması. Dosya ve e-posta şifreler, imzalar. |
 | <span id="gpl"></span>**GPL** (GNU General Public License) | GNU Genel Kamu Lisansı | Kodunu kullanıp dağıtırsan kendi kodunu da aynı koşullarla açmanı isteyen açık kaynak lisansı. |
 | <span id="gprs-general-packet-radio-service-tunnelling-protocol-locati"></span>**Gprs (general packet radio service tunnelling protocol) location information** | Genel paket radyo hizmeti tünelleme kuralı - konum bilgisi | GTP konum bilgisi: operatörün aboneyi hangi bazdan takip ettiğinin kaydı. |
-| <span id="gps-izleme"></span>**GPS izleme** | — | Konum verisinin cihazdan alınarak üçüncü taraflarca kullanılması. Uygulama izinlerini kontrol et. |
+| <span id="gps-izleme"></span>**GPS izleme** (GPS Tracking) | — | Konum verisinin cihazdan alınarak üçüncü taraflarca kullanılması. Uygulama izinlerini kontrol et. |
 | <span id="gpu"></span>**GPU** (Graphics Processing Unit) | Grafik İşlem Birimi | Ekran kartının işlemcisi. Aynı anda çok hesap yaptığı için parola kırmada da kullanılır. |
 | <span id="graded-label"></span>**Graded label** | Dereceli etiket | Gizlilik düzeyini kademeleriyle gösteren etiket; CUI dünyasının dili. |
 | <span id="graduated-security"></span>**Graduated security** | Dereceli güvenlik | Bilginin düzeyine göre korumanın da kademelenmesi; tek ölçü herkese zulümdür. |
@@ -3215,9 +3232,11 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="gray-box-testing"></span>**Gray box testing** | Gri kutu testi | Gri kutu testi: kısmi bilgiyle yapılan test; siyah ile beyazın arasında. |
 | <span id="gray-market"></span>**Gray market** | Gri pazar | Gri pazar: üretici yetkisi dışından satış; kaynak zinciri ve garanti şüphelidir. |
 | <span id="grayware"></span>**Grayware** | Gri Yazılım | Ne tam zararlı ne tam meşru: adware, spyware benzeri, sınırda gezen yazılım. "Kurulumda kabul ettim" denerek hayatına izinli başlar. |
+| <span id="grc"></span>**GRC** (Governance, Risk and Compliance) | Yönetişim, Risk ve Uyum | Kurumun kuralları, riskleri ve yasal yükümlülükleri birlikte yönetmesi. |
 | <span id="greyhat-hacker"></span>**Greyhat hacker** | Niyeti belirsiz siber saldırgan | Gri şapkalı: kural sınırında gezen hacker. |
 | <span id="greylist"></span>**Greylist** | Gri liste | Gri liste: duraksatıp sınayan süzgeç. |
 | <span id="grid-network"></span>**Grid network** | Izgara ağ | Düğümlerin kafes biçiminde bağlandığı topoloji: yedeklilik yüksektir, yol çoktur. |
+| <span id="grooming"></span>**Grooming** | Çocuğu İstismara Hazırlama | Bir yetişkinin internette çocuğun güvenini kazanıp onu istismara hazırlaması. "Bunu ailene söyleme" cümlesi en büyük alarmdır. |
 | <span id="group-authenticator"></span>**Group authenticator** | Toplu kimlik doğrulayıcı | Grupça paylaşılan kimlik kanıtı; bireysel sorumluluğu bulanıklaştırır. |
 | <span id="group-communication-system-enablers"></span>**Group communication system enablers** | Topluluk iletişim sistemi etkinleştiricileri | GCSE: LTE Broadcast’in grup iletişim altyapısı. |
 | <span id="group-domain-of-interpretation"></span>**Group domain of interpretation** | Topluluk yorum alanı | GDOI: birden çok alıcıya tek anahtarla dağıtım yapan grup IPsec; video akışlarının kriptosu. |
@@ -3229,6 +3248,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="group-security"></span>**Group security** | Topluluk güvenliği | Grup güvenliği: üyelikle gelen koruma ve izleme; rolün güvenlik karşılığı. |
 | <span id="group-temporal-key"></span>**Group temporal key** | Topluluk geçici anahtarı | GTK: Wi-Fi’ın grup geçici anahtarı; broadcast ve multicast trafiği bunla şifrelenir. |
 | <span id="group-traffic-encryption-key"></span>**Group traffic encryption key** | Topluluk trafik şifreleme anahtarı | GTEK: multicast trafiğinin şifreleme anahtarı (GDOI dünyasında). |
+| <span id="gsma"></span>**GSMA** (GSM Association) | GSM Birliği | Dünyadaki mobil operatörlerin birliği. Telefonların IMEI kayıtlarının ortak veritabanını da o tutar. |
 | <span id="gssapi"></span>**GSSAPI** (Generic Security Service API) | Genel Güvenlik Hizmeti Arayüzü | Uygulamaların Kerberos gibi kimlik doğrulama yöntemlerini tek kapıdan kullanmasını sağlayan arayüz. |
 | <span id="guardrail"></span>**Guardrail / Guardrails** | Koruma Kuralı | Yapay zekâ modelinin girdisini ve çıktısını denetleyip tehlikeli olanı durduran katman. Yardımcıdır, tek başına yetmez. |
 | <span id="guard-system"></span>**Guard system** | Koruma sistemi | İki güvenlik düzeyi arasında duran süzücü; içerik denetler, geçişe karar verir. |
@@ -3274,7 +3294,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="hardware-device"></span>**Hardware device** | Donanım aygıtı | Ağa ya da sisteme bağlanan her fiziksel cihaz; firmware’i ile birlikte risk üretir. |
 | <span id="hardware-driver"></span>**Hardware driver** | Donanım sürücüsü | İşletim sistemiyle donanım arasındaki tercüman; çekirdek hakkı ister, ele geçirilirse çekirdek düşer. |
 | <span id="donanim-anahtari"></span>**Hardware Security Key** | Donanım Anahtarı | USB belleğe benzeyen fiziksel giriş anahtarı (YubiKey gibi). Sahte sitede çalışmaz, oltalamaya karşı en güçlü korumalardandır. |
-| <span id="hardware-security-module"></span>**Hardware security module** | Donanım güvenlik birimi | HSM: anahtar saklayan güvenli donanım. |
+| <span id="hardware-security-module"></span>**Hardware security module** (HSM) | Donanım güvenlik birimi | HSM: anahtar saklayan güvenli donanım. |
 | <span id="hardware-virtual-private-network"></span>**Hardware virtual private network** | Donanımsal sanal özel ağ | Donanım VPN'i. |
 | <span id="hardware-virtualisation"></span>**Hardware virtualisation** | Donanım sanallaştırma | Fiziksel kaynakların bölünüp paylaştırılması; hypervisor’un işi. |
 | <span id="donanim-cuzdani"></span>**Hardware Wallet** | Donanım Cüzdanı | Kripto para anahtarlarını internetten ayrı saklayan küçük cihaz. |
@@ -3292,7 +3312,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="hash-function"></span>**Hash function** | Özet fonksiyonu | Özet fonksiyonu: girdiyi sabit uzunluklu eşsiz izine çeviren tek yönlü matematik. |
 | <span id="hash-output"></span>**Hash output** | Özet çıktısı | Özet çıktısı: fonksiyonun ürettiği iz; aynı girdi her zaman aynı izi verir. |
 | <span id="hash-rate"></span>**Hash rate** | Özet hızı | Özet hızı: madencilik gücü. |
-| <span id="hashtag"></span>**Hashtag / Trend Topic** | Konu Etiketi / Gündem Başlığı | Aynı konudaki gönderileri bir araya toplayan # işaretli sözcük ve o an en çok konuşulanların listesi. Sahte hesaplarla şişirilebilir. |
+| <span id="hashtag"></span>**Hashtag / Trend Topic** (Trending Topic) | Konu Etiketi / Gündem Başlığı | Aynı konudaki gönderileri bir araya toplayan # işaretli sözcük ve o an en çok konuşulanların listesi. Sahte hesaplarla şişirilebilir. |
 | <span id="hash-total"></span>**Hash total** | Özet toplamı | Özet toplamı: kayıtların toplanıp tek sağlamada birleştirilmesi. |
 | <span id="hash-value"></span>**Hash value** | Özet değeri | Özet değeri. |
 | <span id="hash-value-result"></span>**Hash value/result** | Özet değeri / sonuç | Özet değeri: fonksiyonun döndürdüğü sonuç; kanıt mühürlerinin taşıyıcısı. |
@@ -3303,7 +3323,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="hdd"></span>**HDD / SSD** (Hard Disk Drive / Solid State Drive) | Sabit Disk / Katı Hal Diski | Verinin durduğu iki disk türü. SSD'de silinen dosyayı geri getirmek çoğu zaman daha zordur. |
 | <span id="header"></span>**Header** | Başlık | Üst bilgi: protokolün zarfı; gönderen, alıcı ve kural burada yazar. |
 | <span id="heap"></span>**Heap** | Yığın | Yığın belleği: çalışma anında ayrılan bellek; yönetimi hataya açık, taşması sanattır. |
-| <span id="hibrit-harp"></span>**Hibrit Harp** | Melez Savaş | Tank yerine dezenformasyon, siber saldırı ve algı manipülasyonuyla yürütülen savaş. Seni savaş alanında değil, zihninde vurur. |
+| <span id="hibrit-harp"></span>**Hibrit Harp** (Hybrid Warfare) | Melez Savaş | Tank yerine dezenformasyon, siber saldırı ve algı manipülasyonuyla yürütülen savaş. Seni savaş alanında değil, zihninde vurur. |
 | <span id="hid"></span>**HID** (Human Interface Device) | İnsan Arabirim Aygıtı | Klavye ve fare gibi insan arayüzü aygıt sınıfı. BadUSB'nin rolüdür: takılır, kendini klavye tanıtır ve yazmaya başlar — bilgisayar "dur" diyemez. |
 | <span id="hidden-field-equation"></span>**Hidden field equation** | Gizli alan denklemi | HFE: çok değişkenli denklem üstüne kurulu post-quantum adayı. |
 | <span id="hidden-medium-field-equation"></span>**Hidden medium field equation** | Gizli orta alan denklemi | HFE’nin orta boy değişkenli kardeşi. |
@@ -3407,6 +3427,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 |---|---|---|
 | <span id="iban"></span>**IBAN** (International Bank Account Number) | Uluslararası Banka Hesap Numarası | Hesabına para gönderilmesini sağlayan numara. Hesabını veya IBAN'ını başkasına kullandırma, suça karışabilirsin. |
 | <span id="ic3"></span>**IC3** (Internet Crime Complaint Center) | İnternet Suçları Şikâyet Merkezi | FBI'ın İnternet suçları şikayet merkezi. Her yıl kayıp rakamlarını yayımlar. |
+| <span id="ico"></span>**ICO** (Information Commissioner's Office) | Birleşik Krallık Veri Koruma Kurumu | Birleşik Krallık'ın KVKK'sı sayılabilecek kurum. |
 | <span id="idor"></span>**IDOR** (Insecure Direct Object Reference) | Güvensiz Doğrudan Nesne Erişimi | Adresteki numarayı değiştirince başkasının verisini görebilme hatası. Sunucu "bu kayıt senin mi?" diye sormamıştır. |
 | <span id="ifcn"></span>**IFCN / EFCSN** | Uluslararası Doğruluk Kontrolü Ağı / Avrupa Doğruluk Kontrolü Standartları Ağı | Doğrulama kuruluşlarının uyduğu ilkeleri belirleyen iki ağ. |
 | <span id="imds"></span>**IMDS** (Instance Metadata Service) | Bulut Sunucu Bilgi Servisi | Bulut sunucunun kendi kimlik bilgilerini öğrendiği iç adres. SSRF saldırılarının gözde hedefidir. |
@@ -3474,7 +3495,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="identity-verification"></span>**Identity verification** | Kimlik doğrulama | İddia edilen kimliğin kanıtla sınanması. |
 | <span id="identity-web-services-framework"></span>**Identity web services framework** | Kimlik bilgiağı hizmetleri çerçevesi | ID-WSF: Liberty Alliance'ın kimlik servisi çerçevesi; SAML öncesi dönemin öncü standardı. |
 | <span id="ids-ips"></span>**IDS/IPS** (Intrusion Detection/Prevention System) | Saldırı Tespit/Önleme Sistemi | Saldırı tespit/önleme sistemi. Ağ trafiğini izleyerek saldırıları tespit eden (IDS) ve engelleyen (IPS) güvenlik sistemleri. |
-| <span id="image"></span>**Image** | Görüntü | Görüntü ya da disk kalıbı; bağlam hangisi olduğunu söyler. |
+| <span id="image"></span>**Image** | Görüntü / İmaj | Görüntü ya da disk kalıbı; bağlam hangisi olduğunu söyler. |
 | <span id="image-authentication"></span>**Image authentication** | Görüntü doğrulama | Görüntünün değiştirilmediğinin kanıtlanması; deepfake çağında sınava girdi. |
 | <span id="image-capturing-device"></span>**Image capturing device** | Görüntü yakalama aygıtı | Kamera ve tarayıcı gibi görüntü alan donanım. |
 | <span id="imaging"></span>**Imaging** | Görüntüleme | Disk kalıbı çıkarma işlemi; adli bilişimin ilk fiziksel hamlesi. |
@@ -3494,6 +3515,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="imsi-catcher"></span>**IMSI Catcher** | Sahte Baz İstasyonu | Telefonunu taklit bir baz istasyonuna çekip konumunu ve konuşmanı dinleyen cihaz. Sinyalin gittiği yer gerçek operatör olmayabilir. |
 | <span id="algi-operasyonu"></span>**Influence Operation** | Algı Operasyonu | İnsanların bir konudaki düşüncesini planlı ve gizli biçimde yönlendirme çalışması. |
 | <span id="infostealer"></span>**Infostealer** | Bilgi Hırsızı | Kayıtlı parolalarını ve tarayıcı oturumlarını toplayıp saldırgana gönderen zararlı yazılım. İşini çoğu zaman dakikalar içinde bitirir. |
+| <span id="inhope"></span>**INHOPE** | — | İnternetteki çocuk istismarı içeriğini bildirmek için kurulmuş uluslararası ihbar hatları ağı. |
 | <span id="in-line-network-device"></span>**In line network device** | Hat içi ağ aygıtı | Trafik yolunun üstünde duran aygıt: süzgeç, vekil ya da IPS; "hizada" olmanın bedeli yavaşlamadır. |
 | <span id="inadvertent-disclosure"></span>**Inadvertent disclosure** | Yanlışlıkla açıklama | Kaza sonucu ifşa: yanlış alıcıya gönderilmiş e-posta en klasik örneği. |
 | <span id="incentive-mechanism"></span>**Incentive mechanism** | Özendirme düzeneği | Güvenlik kültürünü ödülle besleyen mekanizma; ceza tek başına yalan söyletir. |
@@ -3529,7 +3551,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="individually-identifiable-health-information"></span>**Individually identifiable health information** | Kişisel olarak tanımlanabilir sağlık bilgisi | IIHI: HIPAA’nın korumaya and içtiği veri; en hassas kategori. |
 | <span id="industrial-automation-and-control-system"></span>**Industrial automation and control system** | Endüstriyel otomasyon ve kontrol sistemi | IACS: otomasyon ve denetimin endüstriyel bütünü; IEC 62443 bu dünyanın yasası. |
 | <span id="industrial-automation-open-networking-association"></span>**Industrial automation open networking association** | Endüstriyel otomasyon açık ağ derneği | IAONA: endüstriyel otomasyonda açık ağları yaygınlaştırmayı amaçlayan dernek. |
-| <span id="industrial-control-system"></span>**Industrial control system** | Endüstriyel denetim dizgesi | ICS: endüstriyel denetim sistemi. |
+| <span id="industrial-control-system"></span>**Industrial control system** (ICS) | Endüstriyel denetim dizgesi | ICS: endüstriyel denetim sistemi. |
 | <span id="industrial-control-system-joint-working-group"></span>**Industrial control system joint working group** | Endüstriyel kontrol sistemi ortak çalışma topluluğu | ICSJWG: CISA’nın ICS dünyası çalışma grubu; bilgi paylaşımın endüstriyel kolu. |
 | <span id="industrial-control-systems-cyber-emergency-response-team"></span>**Industrial control systems cyber emergency response team** | Endüstriyel kontrol sistemleri siber acil müdahale takımı | ICS-CERT: endüstriyel sistemler için CERT; bugün CISA’nın içinde yaşıyor. |
 | <span id="industrial-data-mining"></span>**Industrial data mining** | Endüstriyel veri madenciliği | Üretim verisinden verim ve anormallik çıkarma. |
@@ -3606,14 +3628,14 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="information-sharing-architecture"></span>**Information sharing architecture** | Bilgi paylaşım mimarisi | Paylaşımın biçimini ve kurallarını tanımlayan yapı. |
 | <span id="information-system-resilience"></span>**Information system resilience** | Bilgi sistemi dayanıklılığı | Sistemin sarsıntıdan sonra işlevine dönme yetisi; dayanıklılığın sistem düzeyi. |
 | <span id="information-systems-security-operations"></span>**Information systems security operations** | Bilgi dizgeleri güvenlik işlemleri | ISSO: sistem güvenlik görevlisi; her kritik sistemin bir tane ister. |
-| <span id="information-technology"></span>**Information technology** | Bilgi teknolojisi | BT: veriyi işleyen teknolojinin bütünü; güvenliğin ana cephesi. |
+| <span id="information-technology"></span>**Information technology** (IT) | Bilgi teknolojisi / BT | BT: veriyi işleyen teknolojinin bütünü; güvenliğin ana cephesi. |
 | <span id="information-technology-security-certification-and-accreditat"></span>**Information technology security certification and accreditation process** | Bilgi teknolojileri güvenlik belgelendirme ve yetkilendirme süreci | NISCAP: sivil kurumlar için eski yetkilendirme süreci; DITSCAP’ın sivil kardeşi. |
 | <span id="bilgi-savasi"></span>**Information Warfare** | Bilgi Savaşı | Bilgiyi silah gibi kullanma sanatı: dezenformasyon, siber saldırı ve algı operasyonlarının toplamı. Hibrit harbin en görünür cephesidir; hedef makine değil zihindir. |
 | <span id="infosec-registered-assessors-program"></span>**Infosec registered assessors program** | Bilgi güvenliği kayıtlı değerlendiriciler programı | IRAP: Avustralya’nın güvenlik değerlendiricilerini yetkilendiren programı. |
 | <span id="infrared"></span>**Infrared** | Kızılötesi | Görünmez ışık: kısa menzilli veri aktarımı ve uzaktan kumanda kanalı. |
 | <span id="infrared-device"></span>**Infrared device** | Kızılötesi aygıt | Kızılötesiyle haberleşen aygıt; IrDA döneminin mirası. |
-| <span id="infrastructure-as-a-service"></span>**Infrastructure as a service** | Hizmet olarak altyapı | IaaS: bulutun ham hâli; sanal makine, disk ve ağ kiralarsın, gerişi sende. |
-| <span id="infrastructure-as-code"></span>**Infrastructure as code** | Kod olarak altyapı | IaC: altyapıyı kodla tanımlama; Terraform ve Ansible bu okuldan. |
+| <span id="infrastructure-as-a-service"></span>**Infrastructure as a service** (IaaS) | Hizmet olarak altyapı | IaaS: bulutun ham hâli; sanal makine, disk ve ağ kiralarsın, gerişi sende. |
+| <span id="infrastructure-as-code"></span>**Infrastructure as code** (IaC) | Kod olarak altyapı | IaC: altyapıyı kodla tanımlama; Terraform ve Ansible bu okuldan. |
 | <span id="ingress-filtering"></span>**Ingress filtering** | Giriş süzme | Giriş süzmesi: sahte IP'leri içeri sokmama. |
 | <span id="initial-counter-block"></span>**Initial counter block** | İlk sayaç bloğu | CTR kipinin ilk sayacı; tekrar edilirse iki akış XOR’lanıp düşer. |
 | <span id="input-validation"></span>**Input Validation** | Girdi Doğrulama | Kullanıcıdan gelen veriyi kullanmadan önce beklenen biçimde mi diye kontrol etmek. |
@@ -3675,7 +3697,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="international-electrotechnical-commission"></span>**International electrotechnical commission** | Uluslararası elektroteknik kurulu | IEC: elektroteknik standardizasyonun uluslararası kurulu; 62443 OT güvenliğinin kitabı. |
 | <span id="international-federation-for-information-processing"></span>**International federation for information processing** | Uluslararası bilgi işlem federasyonu | IFIP: bilgi işlem federasyonu; TC11 bilgi güvenliği teknik komitesi buradadır. |
 | <span id="international-mobile-equipment-identifier"></span>**International mobile equipment identifier** | Uluslararası taşınabilir donanım tanımlayıcısı | IMEI tanımlayıcı: donanımın kimliği; Type Allocation Code ve seri numarasından oluşur. |
-| <span id="international-mobile-equipment-identity"></span>**International mobile equipment identity** | Uluslararası taşınabilir donanım kimliği | IMEI: telefon donanımının eşsiz kimliği; çalıntı listelerinin anahtarı. |
+| <span id="international-mobile-equipment-identity"></span>**International mobile equipment identity** (IMEI) | Uluslararası taşınabilir donanım kimliği | IMEI: telefon donanımının eşsiz kimliği; çalıntı listelerinin anahtarı. |
 | <span id="international-mobile-subscriber-identity"></span>**International mobile subscriber identity** | Uluslararası mobil abone kimliği | IMSI: SIM kartın kalıcı abone kimliği; GUTI bunu gizlemek için var. |
 | <span id="international-organization-for-standardization"></span>**International organization for standardization** | Uluslararası standartlaştırma örgütü | ISO: uluslararası standardizasyon örgütü; 27000 ailesi onun ürünü. |
 | <span id="international-telecommunication-union"></span>**International telecommunication union** | Uluslararası telekomünikasyon birliği | ITU: BM’in telekom birliği; X.509 onun klasiği. |
@@ -3706,7 +3728,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="internet-protocol-telephony"></span>**Internet protocol telephony** | İnternet protokol telefonu | IP telefonu: sesi paketlere sarıp ağdan geçiren telefon; gecikme düşmanıdır. |
 | <span id="internet-security-association-key-management-protocol-aggres"></span>**Internet security association key management protocol aggressive mode** | İnternet güvenliği birliği anahtar yönetim kuralı etkin modu | ISAKMP agresif kip: hızlı ama kimliği açıkta bırakan el sıkışma. |
 | <span id="internet-security-association-key-management-protocol-main-m"></span>**Internet security association key management protocol main mode** | İnternet güvenliği birliği anahtar yönetim kuralı ana modu | ISAKMP ana kip: kimliği koruyan altı adımlı yavaş el sıkışma. |
-| <span id="internet-service-provider"></span>**Internet service provider** | İnternet servis sağlayıcısı | İSS: internet servis sağlayıcı; evine kapıyı açan kurum. |
+| <span id="internet-service-provider"></span>**Internet service provider** (ISP) | İnternet servis sağlayıcısı | İSS: internet servis sağlayıcı; evine kapıyı açan kurum. |
 | <span id="internet-standard"></span>**Internet standard** | İnternet standardı | IETF’in olgunlaştırıp onayladığı belge (STD). |
 | <span id="internet-troll"></span>**Internet troll** | İnternet kışkırtıcısı | İnternet trolü: kışkırtarak beslenen kişi; cevapsızlık tek ilaç. |
 | <span id="internet-trolling"></span>**Internet trolling** | İnternette kışkırtma | Trolleme: kışkırtıcı paylaşımla rahatsız etme. |
@@ -3721,7 +3743,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="intrusion-detection-message-exchange-format"></span>**Intrusion detection message exchange format** | İzinsiz giriş tespit mesajı değişim formatı | IDMEF: IDS uyarılarının ortak dili; XML tabanlı, RFC 4765’ten. |
 | <span id="intrusion-prevention-system"></span>**Intrusion prevention system** | Saldırı önleme dizgesi | IPS: hattın üstünde durup kötü paketi düşüren aktif savunucu. |
 | <span id="intrusion-tolerance"></span>**Intrusion tolerance** | Saldırıya dayanıklılık | Saldırı yiyen sistemin işlevini sürdürmesi; dayanıklılığın askeri kardeşi. |
-| <span id="envanter"></span>**Inventory** | Envanter | Elindeki verinin, cihazın veya yazılımın eksiksiz listesi. Neyin olduğunu bilmeden koruyamazsın. |
+| <span id="envanter"></span>**Inventory** (Asset Inventory / Data Inventory) | Envanter | Elindeki verinin, cihazın veya yazılımın eksiksiz listesi. Neyin olduğunu bilmeden koruyamazsın. |
 | <span id="investigate"></span>**Investigate** | Soruşturmak | Soruştur: olayın izini belgele, kanıtla ve sonuçlandır. |
 | <span id="investigation"></span>**Investigation** | Soruşturma | Olayın yasal ya da yönetsel incelemesi. |
 | <span id="io-graph"></span>**IO Graph** | Giriş/Çıkış Grafiği | Trafik miktarını zaman ekseninde çizen Wireshark grafiği; her satıra display filter bağlanabilir. Ani spike DDoS/veri sızdırma, düzenli küçük tepeler C2 beacon'ı işaret eder. |
@@ -3803,7 +3825,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="key-pair"></span>**Key pair** | Anahtar çifti | Biri açık biri özel: ikisi birlikte doğar, biri düşerse çift düşer. |
 | <span id="key-process-variable"></span>**Key process variable** | Anahtar süreç değişkeni | ICS’te süreci ayarlayan kritik değer: sıcaklık, basınç gibi. |
 | <span id="key-resource"></span>**Key resource** | Anahtar kaynağı | Görevin sürmesi için zorunlu kaynak. |
-| <span id="key-rotation"></span>**Key Rotation** | Rotasyon | Parola ve anahtarları belirli aralıkla ya da sızıntıdan sonra yenileme. |
+| <span id="key-rotation"></span>**Key Rotation** (Rotation) | Rotasyon | Parola ve anahtarları belirli aralıkla ya da sızıntıdan sonra yenileme. |
 | <span id="key-space"></span>**Key space** | Anahtar seçenek kümesi | Anahtar uzayı: denenebilecek tüm anahtarların kümesi; boyutu gücün ölçüsüdür. |
 | <span id="key-variable"></span>**Key variable** | Anahtar değişken | Kripto akışında anahtarın aldığı değer; aynı değer iki kez kullanılmaz. |
 | <span id="keyed-hash-message-authentication-code"></span>**Keyed hash message authentication code** | Anahtarlı özet ileti kimlik doğrulama kodu | HMAC. |
@@ -3863,10 +3885,12 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="legacy-contact"></span>**Legacy Contact** | Dijital Varis | Sen öldüğünde hesabına erişebilmesi için önceden seçtiğin kişi. |
 | <span id="legal-advice-and-advocacy"></span>**Legal advice and advocacy** | Hukuki danışmanlık ve avukatlık | Hukuki danışma ve savunma: olayın hukuki boyutunu yöneten destek. |
 | <span id="legion"></span>**Legion** | Legion (tarama aracı) | Legion: yarı otomatik sızma aracı; zayıf noktayı bulur, sömürmeye çalışır. |
+| <span id="legitimate-interest"></span>**Legitimate Interest / Legitimate Interests** | Meşru Menfaat | Kurumun gerçek bir ihtiyacı varsa ve senin hakların ağır basmıyorsa, veriyi rızan olmadan işlemesine izin veren hukuki sebep. |
 | <span id="level-of-concern"></span>**Level of concern** | Kaygı düzeyi | Verinin ne kadar hassas sayıldığı; koruma buna göre ölçeklenir. |
-| <span id="kutuphane"></span>**Library** | Kütüphane | Başkasının yazdığı, programına ekleyip kullandığın hazır kod. Açığı varsa sende de vardır. |
+| <span id="kutuphane"></span>**Library** (Third-Party Library / Software Library) | Kütüphane | Başkasının yazdığı, programına ekleyip kullandığın hazır kod. Açığı varsa sende de vardır. |
 | <span id="lightweight-directory-access-protocol"></span>**Lightweight directory access protocol** | Basit dizin erişim kuralı | LDAP. |
 | <span id="likelihood-of-occurrence"></span>**Likelihood of occurrence** | Gerçekleşme olasılığı | Riskin gerçekleşme olasılığı; etkiyle çarpılınca risk büyüklüğü çıkar. |
+| <span id="linddun"></span>**LINDDUN** (Linking, Identifying, Non-repudiation, Detecting, Data Disclosure, Unawareness, Non-compliance) | — | Mahremiyet tehditlerine odaklanan tehdit modelleme yöntemi. STRIDE'ın mahremiyet kardeşi. |
 | <span id="link-jacking"></span>**Link jacking** | Bağlantı korsanlığı | Link jacking: içerik bağlantısını gasp edip trafik çalma; telif tartışmalarının klasik oyunu. |
 | <span id="link-jacking-cyber-attack"></span>**Link jacking cyber attack** | Bağlantı korsanlığıyla siber saldırı | Bağlantı çalma saldırısı. |
 | <span id="link-state"></span>**Link state** | Bağlantı durumu | Yönlendirme protokollerinin komşuluk topolojisi; OSPF dünyasıdır. |
@@ -3893,7 +3917,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="logical-unit-number"></span>**Logical unit number** | Mantıksal birim numarası | LUN: depolama dünyasının bölünmüş adresi; masking bunu saklar. |
 | <span id="login"></span>**Login** | Oturum açma | Kimliğin kanıtlandığı kapı; her denemesi kayda geçmelidir. |
 | <span id="long-haul-networks"></span>**Long haul networks** | Uzun mesafeli ağlar | Şehirler arası omurga bağlantıları. |
-| <span id="lookalike-domain"></span>**Lookalike** | Benzer Alan Adı | Gerçeğine çok benzeyen sahte site adresi: bir harfi değişik, bir tire fazla. |
+| <span id="lookalike-domain"></span>**Lookalike** (Lookalike Domain) | Benzer Alan Adı | Gerçeğine çok benzeyen sahte site adresi: bir harfi değişik, bir tire fazla. |
 | <span id="loopback-address"></span>**Loopback address** | Geri döngü adresi | Geri döngü adresi: makinenin kendisi; ağ yollarını denemek için kendine sorarsın. |
 | <span id="lotl"></span>**LotL** (Living off the Land) | — | Sistemde halihazırda var olan yasal araçları (PowerShell, WMI, BitLocker vb.) kullanarak yapılan dosyasız saldırı. Zararlı yazılım indirmeden, sadece sistemin kendi araçlarıyla saldırma tekniği. |
 | <span id="low-impact"></span>**Low impact** | Düşük etki | FIPS 199’a göre sınırlı zarar düzeyi. |
@@ -3909,7 +3933,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | Terim/Deyim | Karşılık | Açıklama |
 |---|---|---|
 | <span id="mac-media-access-control"></span>**Mac (media access control)** | Ortam erişim denetimi | MAC (media access control): ortam erişim denetimi; alt katmanın kimliği. |
-| <span id="mac-adresi"></span>**MAC Adresi** | — | Cihazına özgü sabit ağ kimlik numarası. Modemde MAC filtreleme açarsan parola bilinse bile tanımsız cihaz ağa giremez. |
+| <span id="mac-adresi"></span>**MAC Adresi** (MAC Address) | — | Cihazına özgü sabit ağ kimlik numarası. Modemde MAC filtreleme açarsan parola bilinse bile tanımsız cihaz ağa giremez. |
 | <span id="machine-learning-and-evolution"></span>**Machine learning and evolution** | Makine öğrenimi ve evrim | Modelin veriyle gelişmesi; adversarial ML riskini de beraberinde getirir. |
 | <span id="macro-virus"></span>**Macro virus** | Makro virüsü | Makro virüsü: belge makrolarına bulaşan virüs; Word’ün karanlık çağı. |
 | <span id="magic-bytes"></span>**Magic Bytes** | İmza Baytları | Dosya türünü ele veren imza baytları: `PK` ZIP, `PNG` PNG gibisi. Uzantı yalan söyler, magic bytes söylemez; forensikte indirilen dosyanın gerçek kimliği buradan kanıtlanır. |
@@ -3968,7 +3992,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="mfa"></span>**MFA** (Multi-Factor Authentication) | Çok Faktörlü Doğrulama | Çok faktörlü doğrulama. İkiden fazla doğrulama yöntemi kullanarak kimlik doğrulama. 2FA'nın daha kapsamlı halidir. |
 | <span id="mic"></span>**MIC** (Message Integrity Code) | İleti Bütünlük Kodu | Mesajın yolda değişmediğini gösteren kısa kod. WPA2 el sıkışmasında parolanın doğru olup olmadığı bununla anlaşılır. |
 | <span id="mikro-segmentasyon"></span>**Microsegmentation** | Mikro-segmentasyon | Ağı çok küçük parçalara bölüp her geçişi ayrı ayrı denetleme. Saldırgan bir parçaya girse bile ötekine kolayca geçemez. |
-| <span id="mime"></span>**MIME** (Multipurpose Internet Mail Extensions) | Çok Amaçlı İnternet Posta Uzantıları | E-postada metin dışı içeriği (ek, resim, html) tanımlayan standart; Content-Type ve ayraç (boundary) ile gövde bölünür. Ekler base64 ile MIME zarfına sarılır — zarf açılınca malware çıkabilir. |
+| <span id="mime"></span>**MIME** (Multipurpose Internet Mail Extensions / MIME Type) | Çok Amaçlı İnternet Posta Uzantıları | E-postada metin dışı içeriği (ek, resim, html) tanımlayan standart; Content-Type ve ayraç (boundary) ile gövde bölünür. Ekler base64 ile MIME zarfına sarılır — zarf açılınca malware çıkabilir. |
 | <span id="mimikatz"></span>**mimikatz** | — | Windows kimlik bilgisi hasadının efsanesi: Windows'un kimlik sürecinden (LSASS) parola hash'i, bilet ve düz metin çıkarır. Pass-the-hash dünyası onunla yayıldı. |
 | <span id="mimo"></span>**MIMO / OFDMA** (Multiple Input Multiple Output / Orthogonal Frequency-Division Multiple Access) | Çoklu Giriş Çoklu Çıkış / Dik Frekans Bölmeli Çoklu Erişim | Wi-Fi'ı hızlandıran iki teknik: MIMO birden çok antenle aynı anda veri taşır, OFDMA kanalı birçok cihaza bölüştürür. |
 | <span id="mining"></span>**Mining** | Madencilik | Blokzincirde işlem doğrulama karşılığı ödül kazanma. |
@@ -4013,7 +4037,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="multiplexing"></span>**Multiplexing** | Çoğullama | Birden çok sinyalin tek ortamda yolculuğu. |
 | <span id="multisig"></span>**Multisig** | Çoklu imza | Birkaç anahtarın onayıyla harcama; tek anahtar çalınsa da para güvendedir. |
 | <span id="multisignature"></span>**Multisignature** | Çoklu imza | Çoklu imzalı hesap. |
-| <span id="multi-stage"></span>**Multi-Stage** | Çok Aşamalı Derleme | Docker imajını iki adımda hazırlama: derleme araçları ilk adımda kalır, son imaja yalnızca gereken girer. |
+| <span id="multi-stage"></span>**Multi-Stage** (Multi-Stage Build) | Çok Aşamalı Derleme | Docker imajını iki adımda hazırlama: derleme araçları ilk adımda kalır, son imaja yalnızca gereken girer. |
 | <span id="mvt"></span>**MVT** | Mobil Doğrulama Aracı | Uluslararası Af Örgütü'nün geliştirdiği, telefon yedekinden Pegasus ve benzeri casus yazılım izi arayan açık kaynak araç. Güvenilir bir uzmana çalıştır. |
 | <span id="mx-ns"></span>**MX / NS** (Mail Exchange / Name Server) | Posta Sunucusu / Ad Sunucusu Kaydı | İki DNS kaydı: MX, alan adının e-postasını hangi sunucunun aldığını; NS, alan adının cevaplarını hangi sunucunun verdiğini söyler. |
 
@@ -4025,6 +4049,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | Terim/Deyim | Karşılık | Açıklama |
 |---|---|---|
 | <span id="nacl"></span>**NACL** (Network Access Control List) | Ağ Erişim Kontrol Listesi | Bulutta bir alt ağa giren ve çıkan trafiğe konan izin ve yasak listesi. |
+| <span id="nacls"></span>**NACLs** (Network Access Control Lists) | Ağ Erişim Kontrol Listeleri | NACL'nin çoğulu: bulutta alt ağın kapısındaki izin ve yasak kuralları. |
 | <span id="nak"></span>**NAK** (Negative Acknowledgment) | Olumsuz Onay | "Hayır, olmadı" cevabı. DHCP'de sunucunun istenen adresi vermediğini gösterir. |
 | <span id="name"></span>**Name** | Ad | Varlığın çağrıldığı etiket; çözümleme sisteminin ham malzemesi. |
 | <span id="name-based-virtual-hosting"></span>**Name based virtual hosting** | Ad temelli sanal barındırma | Tek IP’de birden çok site; Host başlığına göre ayrım yapılır. |
@@ -4035,9 +4060,10 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="national-cyber-security"></span>**National cyber security** | Ulusal siber güvenlik | Devletin siber risk yönetiminin bütünü. |
 | <span id="national-cyber-security-incident-response-center"></span>**National cyber security incident response center** | Ulusal siber olay müdahale merkezi | US-CERT: ABD’nin ulusal CERT’i; bugün CISA bünyesinde yaşıyor. |
 | <span id="natural-disaster"></span>**Natural disaster** | Doğal afet | Deprem, sel, yangın; iş sürekliliğinin çevre sınavı. |
+| <span id="ncmec-ceop"></span>**NCMEC / CEOP** (National Center for Missing & Exploited Children / Child Exploitation and Online Protection) | — | Çocuklara yönelik çevrim içi istismarın bildirildiği ABD ve Birleşik Krallık kurumları. |
 | <span id="nda"></span>**NDA** (Non-Disclosure Agreement) | Gizlilik Sözleşmesi | Öğrendiğini başkasına anlatmayacağına dair imza. Ödül programlarında açığı yayımlamanın önündeki engel de olabilir. |
 | <span id="ndp-slaac"></span>**NDP / SLAAC** (Neighbor Discovery Protocol / Stateless Address Autoconfiguration) | Komşu Keşif Protokolü / Durumsuz Adres Yapılandırma | IPv6'nın ARP ve DHCP karşılıkları: NDP komşu keşfi yapar, SLAAC cihaza adresini otomatik atar. IPv6'da DHCP olmasa da adres alınır; filtreleme yaparken unutulmamalıdır. |
-| <span id="near-field-communication"></span>**Near field communication** | Yakın alan iletişimi | NFC: yakın alan iletişimi; temassız ödeme ve kapı açmanın radyosu. |
+| <span id="near-field-communication"></span>**Near field communication** (NFC) | Yakın alan iletişimi | NFC: yakın alan iletişimi; temassız ödeme ve kapı açmanın radyosu. |
 | <span id="need-to-know"></span>**Need to know** | Bilinmesi gereken | Bilme gereği: yalnızca görev için gereken bilgi. |
 | <span id="netcat"></span>**netcat** (nc) | — | TCP/UDP bağlantısı açan-dinleyen "İsviçre çakısı" socket aracı. Reverse shell'in hamalıdır: dinler, hedefe kopyalanır, eve bağlanır. |
 | <span id="netintelligence"></span>**Netintelligence** | Ağ zekâsı | Ağ zekâsı: trafikten anlam çıkarma ürünü. |
@@ -4111,6 +4137,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="observability"></span>**Observability** | Gözlemlenebilirlik | Kayıt ve ölçümlere bakarak sistemin içinde ne olduğunu anlayabilme. |
 | <span id="ocsp"></span>**OCSP** (Online Certificate Status Protocol) | Çevrimiçi Sertifika Durum Protokolü | Sertifikanın iptal edilip edilmediğini CA'ya soran protokol; yanıt good/revoked/unknown'dır. Sunucunun yanıtı kendisi taşıdığı OCSP zımbalama (stapling) modu yaygındır. |
 | <span id="octet"></span>**Octet** | Sekizli | Sekizli: sekiz bitlik birim; bir IP adresi dört sekizliden oluşur. |
+| <span id="odihr"></span>**ODIHR** (Office for Democratic Institutions and Human Rights) | Demokratik Kurumlar ve İnsan Hakları Ofisi | AGİT'in seçimleri gözlemleyen ofisi. |
 | <span id="ofac"></span>**OFAC** (Office of Foreign Assets Control) | Yabancı Varlıklar Kontrol Ofisi | ABD Hazinesi'nin yaptırım dairesi. Yaptırım listesindeki bir gruba fidye ödemek suç olabilir. |
 | <span id="off-hook-audio-protection"></span>**Off hook audio protection** | Açıkken ses koruması | Ahize kaldırılmışken çevredeki konuşmayı dinlemeyi engelleme; askıya almayı hatırlat. |
 | <span id="offensive-countermeasure"></span>**Offensive countermeasure** | Saldırgan karşı önlem | Karşı tarafı bozacak, yavaşlatacak ya da ifşa edecek misilleme önlemi; hukukla beraberce. |
@@ -4124,7 +4151,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="one-time-password"></span>**One time password** | Tek kullanımlık parola | OTP: bir kez kullanılan parola. |
 | <span id="one-way-encryption"></span>**One way encryption** | Tek yönlü şifreleme | Geri döndürülemeyen dönüşüm; özetlemenin eski söylenişi. |
 | <span id="one-way-function"></span>**One way function** | Tek yönlü işlev | Geri çevrilmesi kolay olmayan fonksiyon; kriptonun temel taşı. |
-| <span id="one-click"></span>**One-Click Attack** | One-Click Saldırı | Kullanıcının tek bir tıklamasıyla tetiklenen bulaşma; sahte belge, drive-by indirme. Zero-click'ın bir tık gerisinde duran (daha kolay, daha yaygın) kardeşi. |
+| <span id="one-click"></span>**One-Click Attack** (One-Click) | Tek Tıklama Saldırısı | Kullanıcının tek bir tıklamasıyla tetiklenen bulaşma; sahte belge, drive-by indirme. Zero-click'ın bir tık gerisinde duran (daha kolay, daha yaygın) kardeşi. |
 | <span id="onion"></span>**.onion** | Tor Adresi | Yalnızca Tor Browser ile açılan site adresi. |
 | <span id="online-services"></span>**Online services** | Çevrimiçi hizmetler | Ağ üzerinden sunulan hizmetler; bankacılıktan devlet dairesine kadar her yer. |
 | <span id="open-relay"></span>**Open Relay** | Açık Aktarıcı | Kimlik doğrulamasız herkese e-posta gönderdiren SMTP sunucusu. Spammer'ların cennetidir; IP karalistelerine düşmenin bir numaralı sebebi. |
@@ -4136,7 +4163,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="operational-exercise"></span>**Operational exercise** | Operasyonel tatbikat | Sahada gerçek araçlarla oynanan egzersiz. |
 | <span id="operations-technology"></span>**Operations technology** | Operasyon teknolojisi | OT: üretim ve fiziksel süreci yöneten teknoloji; gizlilikten çok emniyet konuşur. |
 | <span id="opsec"></span>**OpSec** (Operational Security) | Operasyonel Güvenlik | Zararsız görünen küçük bilgilerin birleşip seni ele vermesini önleme alışkanlığı. |
-| <span id="origin"></span>**Origin** | Kaynak Adres | Bir sitenin protokol, alan adı ve porttan oluşan kimliği. CORS buna bakar. Bulutta ise CDN'in arkasındaki asıl sunucuya denir. |
+| <span id="origin"></span>**Origin** (Origin Server / Origin IP / Origin Header) | Kaynak Adres | Bir sitenin protokol, alan adı ve porttan oluşan kimliği. CORS buna bakar. Bulutta ise CDN'in arkasındaki asıl sunucuya denir. |
 | <span id="orm"></span>**ORM** (Object-Relational Mapping) | Nesne İlişkisel Eşleme | Yazılımcının veritabanıyla SQL yazmadan, kod nesneleriyle konuşmasını sağlayan araç. |
 | <span id="osce"></span>**OSCE** (Organization for Security and Co-operation in Europe) | Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) | Seçimleri de gözlemleyen uluslararası kuruluş. |
 | <span id="osi-open-systems-interconnection-layers"></span>**Osi (open systems interconnection) layers** | Açık sistemler ara bağlantısı katmanları | Fiziksel, veri bağlantısı, ağ, taşıma, oturum, sunum, uygulama: yedi katman. |
@@ -4161,6 +4188,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 |---|---|---|
 | <span id="pac"></span>**PAC** (Privilege Attribute Certificate) | Yetki Öznitelik Sertifikası | Kerberos biletinin içindeki yetki ve grup listesi. Sahte biletlerde doğrulanmazsa Silver Ticket sessizce geçer. |
 | <span id="paket-yoneticisi"></span>**Package Manager** | Paket Yöneticisi | Hazır kod paketlerini indirip güncelleyen araç (npm, pip gibi). |
+| <span id="package-registry"></span>**Package Registry / Container Registry** | Paket Deposu | Yazılım paketlerinin veya konteyner imajlarının yayımlandığı ve indirildiği depo (ör. npm, PyPI). |
 | <span id="packer"></span>**Packer** (Paketleyici) | — | Zararlıyı sıkıştırıp saran, imzadan kaçıran ambalaj (UPX en bilineni). Analisti yavaşlatır ama durdurmaz: imza değişir, davranış değişmez. |
 | <span id="packet-drop-attack"></span>**Packet drop attack** | Paket düşürme saldırısı | Seçici ya da toplu paket kaybı yaratma; tıkanıklık sanılır, sabotajdır. |
 | <span id="packet-filtering-firewall"></span>**Packet filtering firewall** | Paket filtreleme güvenlik duvarı | Paket süzgeçli güvenlik duvarı. |
@@ -4208,7 +4236,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="pen-test"></span>**Pen test** | Sızma testi | İzinle yapılan sahte saldırı (bkz. Pentest). |
 | <span id="pen-testing"></span>**Pen testing** | Sızma testi | Sızma testi yapma. |
 | <span id="penetration"></span>**Penetration** | Sızma | Sınırın aşılarak içeri girilmesi. |
-| <span id="penetration-testing"></span>**Penetration testing** | Sızma testi | İzinle yapılan sahte saldırı (bkz. Pentest). |
+| <span id="penetration-testing"></span>**Penetration testing** (Penetration Test) | Sızma testi | İzinle yapılan sahte saldırı (bkz. Pentest). |
 | <span id="sizma-testi"></span>**Pentest** | Sızma Testi | Sistemin zafiyetlerini bulmak için etik hackerlara yaptırılan sahte saldırı. Hangi açığın gerçekten sömürülebilir olduğunu kanıtlar. |
 | <span id="pepper"></span>**Pepper** | Biber | Parola özetine eklenen, veritabanının dışında tutulan gizli değer. Veritabanı çalınsa da işe yarar. |
 | <span id="perimeter-firewall"></span>**Perimeter firewall** | Sınır güvenlik duvarı | Kurumun dış sınırındaki duvar; ilk temas noktası. |
@@ -4219,7 +4247,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="permissioned-ledger"></span>**Permissioned ledger** | İzinli kayıt defteri | İzinli defter: katılımın onaylı olduğu blokzincir; üyeler belli, kurallar yazılı. |
 | <span id="permissive-identity"></span>**Permissive identity** | Her şeye açık kimlik | Geniş izinli kimlik: özgürlükçü uç; disiplinli uçtan uzak. |
 | <span id="permutation"></span>**Permutation** | Permütasyon | Ögelerin sıralı dizilişleri; şifrelerin karıştırma taşları. |
-| <span id="kalicilik"></span>**Persistence** | Kalıcılık | Saldırganın yeniden başlatmalara rağmen sistemde kalması: Registry Run Keys, cron, servis, başlangıç klasörü. "Girdi ama kalamadı" ile "yerleşti" arasındaki farktır. |
+| <span id="kalicilik"></span>**Persistence** (Persistence Mechanism) | Kalıcılık | Saldırganın yeniden başlatmalara rağmen sistemde kalması: Registry Run Keys, cron, servis, başlangıç klasörü. "Girdi ama kalamadı" ile "yerleşti" arasındaki farktır. |
 | <span id="personal-firewall"></span>**Personal firewall** | Kişisel güvenlik duvarı | Uç noktadaki masaüstü duvarı; kurumsal değil kişisel savunma. |
 | <span id="personal-identifiable-information"></span>**Personal identifiable information** | Kişisel tanımlanabilir bilgiler | PII: kişisel bilgi; kimliği tek ya da birleşimle açan veri. |
 | <span id="pfs"></span>**PFS** (Perfect Forward Secrecy) | Kusursuz İleri Gizlilik | Oturum anahtarlarının uzun ömürlü private key'den türememesi; ECDHE ile her oturuma özel anahtar doğar. Sunucu anahtarı çalınsa bile geçmiş trafiğin şifresi çözülemez. |
@@ -4230,6 +4258,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="phishing-training"></span>**Phishing training** | Oltalama eğitimi | Kullanıcıya sahteciliği tanıtan eğitim; simülasyon testleriyle ölçülür. |
 | <span id="phreaking"></span>**Phreaking** | İzinsiz telefon ağına girme | Phreaking: telefon şebekesini sömürme; Captain Crunch’un 2600 Hz düdüğü efsanedir. |
 | <span id="physical-security"></span>**Physical security** | Fiziksel güvenlik | Kilitten muhafıza; en güçlü siber önlem fişi çekilmiş makinedir. |
+| <span id="picerl"></span>**PICERL** (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned) | — | SANS'ın altı adımlı olay müdahale modeli: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. |
 | <span id="pickle"></span>**Pickle** | — | Python'un nesneleri dosyaya çeviren biçimi. Tanımadığın bir pickle dosyasını açmak, içindeki kodu çalıştırmaktır. |
 | <span id="piconet"></span>**Piconet** | Maviağ / yakın ağ | Piconet: bir efendi yedi köle; Bluetooth’un küçük krallığı. |
 | <span id="pid"></span>**PID / PPID** (Process ID / Parent Process ID) | Süreç Numarası / Üst Süreç Numarası | Çalışan programın numarası ve onu başlatan programınki. Word'ün PowerShell başlattığını PPID söyler. |
@@ -4245,19 +4274,20 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="pkce"></span>**PKCE** (Proof Key for Code Exchange) | Kod Değişimi için Kanıt Anahtarı | Mobil ve tek sayfa uygulamalarında OAuth 2.0 güvenliğini artıran protokol. Her yetki isteği için dinamik secret üretir; 2024'ten beri zorunlu. |
 | <span id="plaintext"></span>**Plaintext** | Düz metin | Şifrelenmemiş veri; ağda düz metin, dinleyene hediye edilmiş mektuptur. |
 | <span id="plan-of-action-and-milestones"></span>**Plan of action and milestones** | İş planı ve ana aşamalar | POA&M: bulguların kim-ne zaman takvimi; ciddiyetin sınamasıdır takvim tutmak. |
-| <span id="platform-as-a-service"></span>**Platform as a service** | Hizmet olarak ortam | PaaS: platformun kiralanması; kod yazarsın, gerişi bulutun işi. |
+| <span id="platform-as-a-service"></span>**Platform as a service** (PaaS) | Hizmet olarak ortam | PaaS: platformun kiralanması; kod yazarsın, gerişi bulutun işi. |
 | <span id="platform-security"></span>**Platform security** | Platform güvenliği | Üstündeki her şeyin güvenliğine temel olan katmanın güvenliği. |
 | <span id="pmkid"></span>**PMKID** (Pairwise Master Key Identifier) | İkili Ana Anahtar Kimliği | Erişim noktasının ilk mesajında yer alabilen değer. Saldırgan bununla kimse bağlanmadan parolayı çevrimdışı denemeye başlar. |
 | <span id="pmk"></span>**PMK / PTK** (Pairwise Master Key / Pairwise Transient Key) | İkili Ana Anahtar / İkili Geçici Anahtar | Wi-Fi'da paroladan türeyen ana anahtar (PMK) ve her bağlantıda ondan üretilen geçici anahtar (PTK). |
 | <span id="pmtu"></span>**PMTU** (Path Maximum Transmission Unit) | Yol Azami İletim Birimi | Paketin parçalanmadan yolun sonuna kadar gidebileceği en büyük boy. ICMP'yi tümden engellersen bu keşif bozulur, bağlantı asılı kalır. |
 | <span id="pmtud"></span>**PMTUD** (Path MTU Discovery) | Yol MTU Keşfi | Yol üzerindeki en küçük MTU'yu bulma mekanizması: DF işaretli paket gönderilir, daralan router ICMP "Fragmentation Needed" ile MTU'yu bildirir. ICMP filtrelenirse bağlantı kara deliğe düşer. |
-| <span id="point-of-sale"></span>**Point of sale** | Satış noktası | POS: satış noktası; kartın okunduğu ve RAM scraper’ın avlandığı yer. |
+| <span id="point-of-sale"></span>**Point of sale** (POS) | Satış noktası | POS: satış noktası; kartın okunduğu ve RAM scraper’ın avlandığı yer. |
 | <span id="point-of-sale-intrusions"></span>**Point of sale intrusions** | Satış noktası izinsiz girişleri | POS sızmaları: ödeme terminaline yerleşip kart verisi kazıma; Target vakasının dönüş noktası. |
 | <span id="point-to-point-protocol"></span>**Point to point protocol** | Noktadan noktaya kuralı | PPP: noktadan noktaya bağlantının klasiği; PAP ve CHAP bu dünyada doğdu. |
 | <span id="point-to-point-tunneling-protocol"></span>**Point to point tunneling protocol** | Noktadan noktaya tünelleme kuralı | PPTP: Microsoft’un eski VPN tüneli; MS-CHAPv2 kırılınca tarih oldu. |
-| <span id="policy"></span>**Policy** | Politika | Kimin neyi yapabileceğini belirleyen yazılı veya otomatik kural. |
+| <span id="policy"></span>**Policy** (Access Policy / Security Policy) | Politika | Kimin neyi yapabileceğini belirleyen yazılı veya otomatik kural. |
 | <span id="policy-management"></span>**Policy management** | Politika yönetimi | Politikaların yazımı, dağıtımı ve denetimi. |
-| <span id="musahit"></span>**Poll Watcher** | Müşahit | Seçimde oy verme ve sayımı parti veya aday adına izleyen kişi. Sayımı izler, itiraz eder, tutanağın örneğini ister. |
+| <span id="musahit"></span>**Poll Watcher** (Election Observer) | Müşahit | Seçimde oy verme ve sayımı parti veya aday adına izleyen kişi. Sayımı izler, itiraz eder, tutanağın örneğini ister. |
+| <span id="poll-worker"></span>**Poll Worker** | Sandık Görevlisi | Sandık başında oy verme işini yürüten görevli. |
 | <span id="polyinstantiation"></span>**Polyinstantiation** | Çoklu örnekleme | Aynı verinin farklı güvenlik düzeylerinde ayrı kopyalarla yaşatılması. |
 | <span id="polymorphic-metamorphic"></span>**Polymorphic / Metamorphic Code** | Çok Biçimli / Kendini Yeniden Yazan Kod | İmzadan kaçan şekil değiştiren kodlar: polymorphic her kopyada şifreleyici anahtarını değiştirir; metamorphic kendini baştan yazar. AV imzası sabit kalır, kod kalmaz. |
 | <span id="polymorphic-code"></span>**Polymorphic code** | Çok biçimli kod | Her kopyasında biçim değiştiren kod; imza avını güçleştirir. |
@@ -4292,7 +4322,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="pretexting"></span>**Pretexting** (Bahane Kurma) | — | Önce bir hikaye uydurup sonra güvenini kazanarak bilgi çalma sosyal mühendislik yöntemi. |
 | <span id="pretty-good-privacy-pgp"></span>**Pretty good privacy (pgp)** | Oldukça iyi gizlilik | PGP: e-posta şifreleme (bkz. PGP maddesi). |
 | <span id="privacy"></span>**Privacy** | Gizlilik | Kişinin verisi üzerindeki hâkimiyeti; güvenliğin insani yüzü. |
-| <span id="aydinlatma-metni"></span>**Privacy Notice** | Aydınlatma Metni | Bir kurumun hangi verini neden topladığını, kime verdiğini ve haklarını sana baştan açıkça söylemesi. KVKK'ya göre zorunludur; onayını istemekle aynı şey değildir. |
+| <span id="aydinlatma-metni"></span>**Privacy Notice** | Aydınlatma Metni / Aydınlatma Yükümlülüğü | Bir kurumun hangi verini neden topladığını, kime verdiğini ve haklarını sana baştan açıkça söylemesi. KVKK'ya göre zorunludur; onayını istemekle aynı şey değildir. |
 | <span id="privacy-policy"></span>**Privacy policy** | Gizlilik politikası | Verinin nasıl toplandığını anlatan belge; okunması için yazılır, okunmaz. |
 | <span id="private-addressing"></span>**Private addressing** | Özel adresleme | RFC 1918 aralıklarıyla iç adresleme; dışarıdan erişilemez. |
 | <span id="private-blockchain"></span>**Private blockchain** | Özel öbekzinciri | Özel blokzincir: izinli katılım; konsorsiyum dünyasının tercihi. |
@@ -4308,12 +4338,13 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="process-hollowing"></span>**Process hollowing** | Kod değiştirme saldırısı | Süreç oyuklama: yasal süreç kılıfına girme. |
 | <span id="surec-agaci"></span>**Process Tree** | Süreç Ağacı | Süreçlerin ebeveyn-çocuk zinciri. "Zararlı süreci kim çağırdı?" sorusunun cevabıdır; word.exe'nin powershell doğurması klasik skandaldır. |
 | <span id="product"></span>**Product** | Ürün | Satılan çözüm; güvenlik ürünü de tedarik zinciri riski taşır. |
-| <span id="production"></span>**Production / Staging** | Canlı Ortam / Deneme Ortamı | Production kullanıcıların eriştiği gerçek sistemdir, staging onun yayından önceki deneme kopyası. |
+| <span id="production"></span>**Production / Staging** (Production Environment) | Canlı Ortam / Deneme Ortamı | Production kullanıcıların eriştiği gerçek sistemdir, staging onun yayından önceki deneme kopyası. |
 | <span id="profile"></span>**Profile** | Profil | Ayar ve izinlerin kalıbı; CSF’te kurumun öncelikli kesiti. |
 | <span id="profilleme"></span>**Profilleme** (Profiling) | — | Dijital izlerinden senin psikoloji, alışkanlık ve tercihler hakkında profil çıkarma. Sonra bu profille sana hedefli reklam, sahte haber veya oltalama gösterilir. |
 | <span id="program-infector"></span>**Program infector** | Program bulaştırıcısı | Program bulaştıran virüs. |
 | <span id="program-policy"></span>**Program policy** | Program ilkesi | Üst düzey program politikası: güvenlik programının anayasası. |
 | <span id="promiscuous-mode"></span>**Promiscuous Mode** | Karışık Dinleme Modu | Ağ kartının yalnız kendisine gelenleri değil, medyada dolaşan tüm paketleri yakaladığı mod. Anahtarlı (switch) ağda tek port yalnız kendi trafiğini görür; her şey için port mirroring (SPAN) gerekir. |
+| <span id="prompt"></span>**Prompt** | İstem | Yapay zekâ modeline yazdığın soru veya talimat. |
 | <span id="prompt-injection"></span>**Prompt Injection** | İstem Enjeksiyonu | LLM'e komut enjekte etme. SQL injection'un AI eşdeğeri. Indirect prompt injection en tehlikelisi — veriye gizlenmiş talimatlar. |
 | <span id="proof-of-concept"></span>**Proof of concept** | Kavram kanıtlama | Kavram kanıtı: PoC. |
 | <span id="proprietary-information"></span>**Proprietary information** | Özel bilgi | Ticarî sır ve mülkiyet bilgisi; sızarsı kaybedilen rekabet avantajıdır. |
@@ -4323,10 +4354,11 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="protective-marking"></span>**Protective marking** | Koruyucu işaretleme | Belge ve ortamın hassasiyetini gösteren damga; görmeyen sorumludur. |
 | <span id="protective-security-circular"></span>**Protective security circular** | Güvenlik dairesi | Kısa, dairesel biçimde yayımlanan güvenlik duyurusu. |
 | <span id="protective-security-policy-framework"></span>**Protective security policy framework** | Koruyucu güvenlik ilkesi çerçevesi | PSPF: koruyucu güvenlik politikası çerçevesi; Avustralya’nın disiplinli modeli. |
-| <span id="protocol"></span>**Protocol** | Kural | Protokol: tarafların anlaşma dili; ne, ne zaman, hangi biçimde sorularının cevabı. |
+| <span id="protocol"></span>**Protocol** | Kural / Protokol | Protokol: tarafların anlaşma dili; ne, ne zaman, hangi biçimde sorularının cevabı. |
 | <span id="protocol-hierarchy"></span>**Protocol Hierarchy** | — | pcap'teki protokolleri yüzdesiyle özetleyen istatistik (%85 TCP, %60 HTTP gibi). "Bu pcap'te ne var?" sorusunun ilk cevabıdır; tshark karşılığı `-z io,phs`'dir. |
 | <span id="protocol-stacks-osi"></span>**Protocol stacks (osi)** | Protokol yığınları | Katmanların üst üste dizilişi; OSI modelinin yaşayan hâli. |
 | <span id="provenance"></span>**Provenance** | Köken Bilgisi | Bir paketin veya verinin nereden geldiğini ve nasıl üretildiğini gösteren kayıt. |
+| <span id="proxy"></span>**Proxy** | Vekil Sunucu | İstekleri senin adına ileten aracı. Ara katmandaki kişi şifresiz trafiği görebilir. |
 | <span id="proxy-server"></span>**Proxy server** | Vekil sunucu | İstemci adına dışarıya giden ara sunucu; denetim ya da anonimlik için. |
 | <span id="pseudonymization"></span>**Pseudonymization** | Takma Adlı Hale Getirme | Adı bir kodla değiştirmek. Kodun kime ait olduğu ayrı yerde durur, yani veri hâlâ kişiseldir. |
 | <span id="pseudo-random-numerator-generator"></span>**Pseudo random numerator generator** | Varsayımsal rastgele sayı oluşturucu | PRNG: tohumdan ürettiği için sonunda yinelenir; gerçek rastgelelik entropi kaynağı ister. |
@@ -4356,8 +4388,8 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | Terim/Deyim | Karşılık | Açıklama |
 |---|---|---|
 | <span id="qos"></span>**QoS** (Quality of Service) | Hizmet Kalitesi | Ağda hangi trafiğin öne geçeceğini belirleme. Görüntülü konuşma dosya indirmeyi beklemesin diye vardır. |
-| <span id="qr"></span>**QR Code** (Quick Response) | Karekod | Kamerayla okutulan kare kod. İçinde çoğu zaman bir link vardır; nereye gittiğini görmeden açma. |
-| <span id="nicel"></span>**Quantitative / Qualitative Analysis** | Nicel / Nitel Analiz | Riski sayı ve parayla ölçmek (nicel) veya düşük, orta, yüksek diye derecelendirmek (nitel). |
+| <span id="qr"></span>**QR Code** (Quick Response) | Karekod / QR Kod | Kamerayla okutulan kare kod. İçinde çoğu zaman bir link vardır; nereye gittiğini görmeden açma. |
+| <span id="nicel"></span>**Quantitative / Qualitative Analysis** | Nicel / Nitel Analiz / Nicel Analiz / Nitel Analiz | Riski sayı ve parayla ölçmek (nicel) veya düşük, orta, yüksek diye derecelendirmek (nitel). |
 | <span id="quantum-secure-communication"></span>**Quantum secure communication** | Nicemsel güvenli iletişim | QKD: kuantum anahtar dağıtımı; dinlemeyi fizik yasalarıyla imkânsız kılar. |
 | <span id="quantum-security"></span>**Quantum security** | Nicemsel güvenlik | Nicem bilgisayarlara karşı kripto; post-quantum cryptography’nin diğer adı. |
 | <span id="quantum-security-coalition"></span>**Quantum security coalition** | Nicemsel güvenlik ortakyönetimi | Kuantum güvenlik koalisyonu: geçiş hazırlığında birleşen kuruluşlar. |
@@ -4367,6 +4399,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="quarantine"></span>**Quarantine** | Karantina | Şüpheli dosyayı veya e-postayı zarar veremeyeceği yere ayırma. DMARC'ta spam klasörüne gönderme anlamındadır. |
 | <span id="quick-access-zone"></span>**Quick access zone** | Hızlı erişim bölgesi | Sık kullanılanların konduğu bölüm; kolaylık erişim demeti getirir. |
 | <span id="quick-scan"></span>**Quick scan** | Hızlı tarama | Yüzeysel ilk tarama: hızlı başlar, derinliği yoktur. |
+| <span id="quick-share"></span>**Quick Share** | — | Android'in AirDrop'u: yakındaki cihazlara kablosuz dosya gönderir. "Herkes" ayarında bırakma, tanımadığın kişi de dosya yollayabilir. |
 | <span id="quid-pro-quo"></span>**Quid Pro Quo** | Bir Şey İçin Bir Şey | Saldırganın bir hizmet veya fayda sunup karşılığında bilgi istemesi. Sosyal mühendislik saldırı türüdür. |
 | <span id="quishing"></span>**Quishing** | Karekod Oltalaması | Sahte linkin karekodun içine gizlendiği oltalama. |
 
@@ -4409,7 +4442,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="reflexive-access-lists"></span>**Reflexive access lists** | Yansımalı erişim listeleri | Çıkan trafiğe göre dönüşe izin veren dinamik ACL; stateful duvarın atası. |
 | <span id="reflexive-acls"></span>**Reflexive acls** | Yansımalı erişim listeleri | Yansımalı ACL. |
 | <span id="refresh-token"></span>**Refresh Token** | Yenileme Jetonu | Kısa ömürlü erişim jetonu bitince yenisini almaya yarayan, daha uzun ömürlü jeton. |
-| <span id="region"></span>**Region** | Bulut Bölgesi | Bulut sağlayıcısının sunucularının bulunduğu coğrafi yer. Verinin hangi ülkede durduğunu belirler. |
+| <span id="region"></span>**Region** (Cloud Region / AWS Region) | Bulut Bölgesi | Bulut sağlayıcısının sunucularının bulunduğu coğrafi yer. Verinin hangi ülkede durduğunu belirler. |
 | <span id="register"></span>**Register** | Yazmaç | İşlemcinin en hızlı hafızası; yan kanal ölçümlerinin favori kaynağı. |
 | <span id="registry"></span>**Registry** | Windows Kayıt Defteri | Windows'un yapılandırma veritabanı. Kalıcılığın klasik adresidir (Run Keys); Poweliks gibi fileless zararlılar kodu bile burada saklar. |
 | <span id="regression-analysis"></span>**Regression analysis** | Bağlanım çözümleme | Regresyon çözümlemesi: değişkenler arası ilişkiyi modele dökme; tahminin istatistik temeli. |
@@ -4420,17 +4453,17 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="reliable-cybersecurity-control"></span>**Reliable cybersecurity control** | Güvenilir siber güvenlik denetimi | Güvenilir siber denetim. |
 | <span id="remote-access"></span>**Remote access** | Uzaktan erişim | Mesafeden bağlanma; kapı rahatlığı, riski artırır. |
 | <span id="remote-access-dial-in-user-service"></span>**Remote access dial in user service** | Çevirmeli kullanıcı uzaktan erişim hizmeti | RADIUS: AAA’nın klasiği. |
-| <span id="remote-desktop-protocol"></span>**Remote desktop protocol** | Uzak masaüstü kuralı | RDP: Windows’un uzak masaüstü protokolü; 3389 açık kalırsa saldırganın kapısı olur. |
+| <span id="remote-desktop-protocol"></span>**Remote desktop protocol** (RDP) | Uzak masaüstü kuralı | RDP: Windows’un uzak masaüstü protokolü; 3389 açık kalırsa saldırganın kapısı olur. |
 | <span id="remote-diagnostics-maintenance"></span>**Remote diagnostics / maintenance** | Uzaktan teşhis / bakım | Uzaktan tanılama ve bakım: yol gerekmez ama kimlik doğrulama şart. |
 | <span id="remote-wipe"></span>**Remote Wipe** | Uzaktan Silme | Kaybolan cihazın içini internet üzerinden silme. Önceden açılmış olması gerekir. |
 | <span id="remote-work"></span>**Remote work** | Uzaktan çalışma | Evden bağlanan kurum; ev ağı da kurum ağı kadar korunmalıdır. |
 | <span id="removable-media"></span>**Removable media** | Çıkarılabilir ortam | Taşınabilir ortam: USB ve harici disk; en hızlı bulaşma, en kolay kayıp. |
 | <span id="replay-attacks"></span>**Replay attacks** | Yineleme saldırıları | Yakalanan oturum verisini yeniden gönderme; nonce ve zaman damgası panzehiri. |
 | <span id="repository"></span>**Repository / Repo** | Kod Deposu | Bir projenin kodunun ve geçmişinin tutulduğu yer. Herkese açıksa içindeki her şey görülür. |
-| <span id="representational-state-transfer"></span>**Representational state transfer** | Temsili durum aktarımı | REST: HTTP üstünde mimari stil; CRUD operasyonlarının web yüzü. |
+| <span id="representational-state-transfer"></span>**Representational state transfer** (REST) | Temsili durum aktarımı | REST: HTTP üstünde mimari stil; CRUD operasyonlarının web yüzü. |
 | <span id="reproducible-build"></span>**Reproducible Build / Reproducible** | Yeniden Üretilebilir Derleme | Aynı koddan her seferinde birebir aynı dosyanın çıkması. Böylece araya bir şey eklenmediği kanıtlanır. |
 | <span id="repudiation"></span>**Repudiation** | İnkar | Bir eylemin izlerini temizleyip sonradan inkar edilebilmesi. STRIDE tehdit kategorilerinden biri. |
-| <span id="request-for-comment"></span>**Request for comment** | Yorum isteği | RFC: internetin ortak aklının yazılı hâli; yorum isteği olarak doğar, standart olarak yaşar. |
+| <span id="request-for-comment"></span>**Request for comment** (RFC) | Yorum isteği | RFC: internetin ortak aklının yazılı hâli; yorum isteği olarak doğar, standart olarak yaşar. |
 | <span id="residual-risk"></span>**Residual risk** | Artık risk | Önlemlerden sonra kalan; kabul ya da daha fazla önlem kararı ister. |
 | <span id="resilience"></span>**Resilience** | Dayanıklılık | Düşüp kalkabilme; çökmemek değil, toparlanmaktır. |
 | <span id="resource-exhaustion"></span>**Resource exhaustion** | Kaynak tükenmesi | Bellek, işlem ve bağlantının bitmesi; DoS’un mekaniği. |
@@ -4438,13 +4471,15 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="response-plan"></span>**Response plan** | Yanıt planı | Kimin ne yapacağının önceden yazılışı. |
 | <span id="responsibility-assignment-matrix"></span>**Responsibility assignment matrix** | Sorumluluk atama matrisi | RACI: kim yapar, kim onaylar sorusunun tablosu. |
 | <span id="restore"></span>**Restore** | Geri yükleme | Yedekten dönüş eylemi; test edilmemiş geri yükleme umuttur. |
-| <span id="uzaklastirma"></span>**Restraining Order** | Uzaklaştırma Kararı | Şiddet uygulayan veya tehdit eden kişinin sana yaklaşmasını ve ulaşmasını yasaklayan karar. 6284 sayılı Kanun kapsamında istenir. |
+| <span id="uzaklastirma"></span>**Restraining Order** (Protective Order) | Uzaklaştırma Kararı | Şiddet uygulayan veya tehdit eden kişinin sana yaklaşmasını ve ulaşmasını yasaklayan karar. 6284 sayılı Kanun kapsamında istenir. |
+| <span id="result-sheet"></span>**Result Sheet** | Sonuç Tutanağı | Bir sandığın sonucunu yazan imzalı tutanak. Fotoğrafını çekmek, sonradan değişirse elindeki kanıttır. |
 | <span id="retransmission"></span>**Retransmission** | Yeniden İletim | ACK gelmeyen TCP segmentinin yeniden gönderilmesi. Wireshark "Bad TCP" kırmızısında boy gösterir; tıkanıklık, kablosuz sorun ya da saldırı olabilir. Spurious olanı, gecikmiş ACK'in yarattığı yanılsamadır. |
 | <span id="reverse-address-resolution-protocol"></span>**Reverse address resolution protocol** | Tersine adres çözümleme kuralı | RARP. |
 | <span id="tersine-muhendislik"></span>**Reverse Engineering** | Tersine Mühendislik | Derlenmiş koddan geriye doğru anlam çıkarma: makine kodu sökümü (disassembly), string avı, davranış analizi. Zararlı analistinin ana mesleğidir; packer ve obfuscation tam da bunun için vardır. |
 | <span id="ters-gorsel-arama"></span>**Reverse Image Search** | Ters Görsel Arama | Bir fotoğrafın İnternette başka nerede geçtiğini bulmak. Sahte profil ve eski haber fotoğrafını yakalamanın en kolay yolu. |
 | <span id="reverse-lookup"></span>**Reverse lookup** | Tersine arama | Ters sorgu. |
 | <span id="reverse-shell"></span>**Reverse Shell** (Ters Kabuk) | — | Hedef makinenin saldırganın dinleyicisine geri bağlanıp kabuk vermesi. Firewall'lar dışarıyı kapatır ama kurbanın dışarıya çıkmasına karışamaz — kendisi gelir. |
+| <span id="right-to-be-forgotten"></span>**Right to Be Forgotten / Right to Erasure** | Unutulma Hakkı / Silinme Hakkı | Kişisel verinin silinmesini isteme hakkın. Arama motorundan bazı sonuçların kaldırılmasını istemeyi de kapsar. |
 | <span id="ring-buffer"></span>**Ring Buffer** (Halka Tampon) | — | Yakalamanın N dosya arasında döngüsel yazılıp en eskinin otomatik silinmesi. Disk sınırlıyken "son X saat her zaman elimde" sağlar; uzun süreli olay müdahalesi ve APT avının standardıdır. |
 | <span id="risk"></span>**Risk** | Risk / çekince | Bir olayın olasılığı ve etkisinin birleşimi. Belirsizlik durumunda kayıp veya hasar oluşma ihtimali. |
 | <span id="risk-analysis"></span>**Risk analysis** | Risk çözümlemesi | Riskin parçalarına ayrılıp anlaşılması. |
@@ -4463,9 +4498,9 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="robot-gatekeeper"></span>**Robot gatekeeper** | Robot bekçi | Robot kapıcısı: insan yerine görevin başına konan otomatik denetleyici. |
 | <span id="rogue-dhcp"></span>**Rogue DHCP** (Sahte DHCP) | — | Ağa izinsiz giren DHCP sunucusu; kurbanlara kendi gateway ve DNS'ini dağıtır. Adam ortada (MITM) olur; tek paket bile şifreli olmak zorunda değildir. |
 | <span id="rogueware"></span>**Rogueware** | Hileli yazılım | Sahte güvenlik yazılımı: para alıp hiçbir şey temizlemez; korku endüstrisinden beslenir. |
-| <span id="iam-rolu"></span>**Role** | Yetki Rolü | Kişiye değil göreve verilen yetki takımı: yönetici, editör, izleyici gibi. |
-| <span id="root"></span>**Root** | Kök | Root: Unix dünyasının tanrısı; ele geçene her şey açılır. |
-| <span id="root-cause-analysis"></span>**Root cause analysis** | Kök neden çözümlemesi | Belirtiyle nedeni ayırt etme; 5 Neden gibi yöntemlerle. |
+| <span id="iam-rolu"></span>**Role** (IAM Role) | Yetki Rolü | Kişiye değil göreve verilen yetki takımı: yönetici, editör, izleyici gibi. |
+| <span id="root"></span>**Root** (Root Access / Root User / Rooting) | Kök | Root: Unix dünyasının tanrısı; ele geçene her şey açılır. |
+| <span id="root-cause-analysis"></span>**Root cause analysis** | Kök neden çözümlemesi / Kök Neden Analizi | Belirtiyle nedeni ayırt etme; 5 Neden gibi yöntemlerle. |
 | <span id="kok-dns"></span>**Root DNS** | Kök DNS | DNS hiyerarşisinin tepesi; TLD'lere yol soran 13 kök sunucu kümesi. Tehdit değil ama hedeftir: DDoS'una düşse internetin isimleri çözülmez. |
 | <span id="rootkit"></span>**Rootkit** | Kök korsan yazılımı | İşletim sisteminin en derinine yerleşip antivirüsten gizlenen kötü amaçlı yazılım. Tespiti çok zordur; genelde devlet düzeyi casus yazılımlarla birlikte gelir. |
 | <span id="router-2"></span>**Router** | Yönlendirici | Yöneltici: paketleri adresine göre ileten aygıt; yanlış konuşursa trafik şaşar. |
@@ -4481,6 +4516,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="rts-cts"></span>**RTS / CTS** (Request to Send / Clear to Send) | Gönderme İsteği / Göndermeye Hazır | Wi-Fi'da "konuşabilir miyim?" ve "konuş" çerçeveleri. Birbirini duymayan cihazların çakışmasını azaltır. |
 | <span id="rtt"></span>**RTT** (Round-Trip Time) | Gidiş-Dönüş Süresi | Paketin gidip cevabın dönmesi için geçen süre. Ağ sağlığının nabzıdır; C2 beacon analizi ve performans ölçümünün temel metriğidir. |
 | <span id="rua"></span>**rua** | — | DMARC kaydında günlük raporların gönderileceği e-posta adresi. |
+| <span id="rufadaa"></span>**RUFADAA** (Revised Uniform Fiduciary Access to Digital Assets Act) | — | Ölümünden sonra dijital hesaplarına kimin erişebileceğini düzenleyen, ABD eyaletlerinin çoğunun benimsediği örnek yasa. |
 | <span id="rule-set-based-access-control"></span>**Rule set based access control** | Kural kümesine dayalı erişim kontrolü | RSBAC: Linux için kural seti temelli erişim denetimi çerçevesi. |
 | <span id="runtime"></span>**Runtime** | Çalışma Anı | Programın çalıştığı an. O sırada yapılan denetim, koda bakarak görülmeyeni yakalar. |
 
@@ -4498,7 +4534,8 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="guvenli-mod"></span>**Safe Mode** | Güvenli Mod | Cihazın yalnızca temel programlarla açılması. Sorun çıkaran uygulamayı bulup silmeye yarar. |
 | <span id="safety"></span>**Safety** | Güvenlik | Emniyet. |
 | <span id="safety-check"></span>**Safety check** | Güvenlik denetimi | Emniyet denetimi. |
-| <span id="guvenli-kelime"></span>**Safe Word** | Güven Kelimesi | Ailenle önceden kararlaştırdığın gizli sözcük. Tanıdık bir ses acil para isterse önce bunu sor; ses taklit edilebilir. |
+| <span id="safety-check-iphone"></span>**Safety Check** (iPhone) | Güvenlik Denetimi | iPhone'da kimlerin sana erişimi olduğunu gösterip hızla kesmeni sağlayan özellik. |
+| <span id="guvenli-kelime"></span>**Safe Word** | Güven Kelimesi / Güvenli Kelime | Ailenle önceden kararlaştırdığın gizli sözcük. Tanıdık bir ses acil para isterse önce bunu sor; ses taklit edilebilir. |
 | <span id="salt"></span>**Salt** (Tuz) | — | Parola hash'ine eklenen, her kullanıcı için benzersiz rastgele değer. Aynı parola farklı tuzlarla farklı hash üretir; böylece rainbow table saldırıları engellenir. |
 | <span id="sam"></span>**SAM** (Security Account Manager) | Güvenlik Hesap Yöneticisi | Windows'un yerel hesap ve parola hash deposu. Credential dumping'in birincil hedefidir; /etc/shadow'nun Windows karşılığıdır. |
 | <span id="samesite"></span>**SameSite** | — | Çerezin yalnız kendi sitesiyle gitmesini sağlayan öznitelik. CSRF'in panzehiridir: başka siteden gelen istek çerezi taşıyamaz. |
@@ -4507,6 +4544,8 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="sandbox"></span>**Sandbox** (Kum Havuzu) | Korumalı alan / yalıtılmış ortam | Şüpheli bir dosyayı güvenli, izole ortamda çalıştırma yöntemi. Dosya zararlı olsa bile gerçek sistemine sıçrayamaz. |
 | <span id="sandboxing"></span>**Sandboxing** | Kum kutusuna alma | Kum kutusuna alma: izole ortamda çalıştırma. |
 | <span id="sanitization"></span>**Sanitization** | Temizleme | Temizleme: veriyi geri gelmez yapma. |
+| <span id="sanitize"></span>**Sanitize** | Zararlı İçeriği Temizleme | Kullanıcıdan gelen içerikten tehlikeli kısımları ayıklama. |
+| <span id="sans"></span>**SANS** (SANS Institute) | — | Güvenlik eğitimi veren ABD merkezli kurum. Altı adımlı olay müdahale modeliyle bilinir. |
 | <span id="sasl"></span>**SASL** (Simple Authentication and Security Layer) | Basit Kimlik Doğrulama ve Güvenlik Katmanı | Protokole mekanizma temelli kimlik doğrulama ekleyen çerçeve. LDAP'daki en yaygın mekanizması GSSAPI, yani Kerberos biletidir. |
 | <span id="sast"></span>**SAST** (Static Application Security Testing) | Statik Uygulama Güvenlik Testi | Kaynak kodu çalıştırmadan analiz eden güvenlik testi. Kodu tarar ve bilinen güvenlik açığı kalıpları arar. |
 | <span id="sbom"></span>**SBOM** (Software Bill of Materials) | Yazılım Bileşen Listesi | Yazılımın "içindekiler etiketi". Hangi dependency, hangi sürüm, hangi license. Log4Shell gibi bir zafiyette hangi sistemlerde olduğu bilinir. |
@@ -4518,7 +4557,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="scanning-attack"></span>**Scanning attack** | Tarama saldırısı | Keşif amaçlı yoğun yoklama; loglarda kalabalık bırakır. |
 | <span id="scareware"></span>**Scareware** | Korkutma Yazılımı | Sahte uyarılarla kullanıcıyı korkutup gereksiz yazılım sat almaya ikna eden saldırı yöntemi. |
 | <span id="scavenging"></span>**Scavenging** | Kayıt temizleme | Artık toplama: çöpten bilgi çıkarma. |
-| <span id="scope"></span>**Scope** | Yetki Kapsamı | Bir anahtarın veya uygulamanın neye izinli olduğunu gösteren sınır. Ne kadar darsa o kadar iyi. |
+| <span id="scope"></span>**Scope** (OAuth Scope / Token Scope) | Yetki Kapsamı | Bir anahtarın veya uygulamanın neye izinli olduğunu gösteren sınır. Ne kadar darsa o kadar iyi. |
 | <span id="scoping-guidance"></span>**Scoping guidance** | Kapsam belirleme kılavuzu | Kapsam belirleme kılavuzu: standart uygulamasının çerçevesini çizen belge. |
 | <span id="screenlogger"></span>**Screenlogger** (Ekran Kaydedici) | — | Tuşları değil ekranı kaydeden keylogger kardeşi; fare tıklamasında anlık görüntü alır. Sanal klavye panzehir sanılır — o da görüntülenir. |
 | <span id="script-kiddie"></span>**Script Kiddie** | Hazırcı siber saldırgan | Aracı çalıştıran ama ne yaptığını bilmeyen amatör saldırgan; imzası sqlmap/nikto User-Agent'ı ve hazır exploit'tir. Tehdidi az, gürültüsü çoktur — ve en çok yakalanan odur. |
@@ -4526,13 +4565,14 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="sdl"></span>**SDL** (Security Development Lifecycle) | Güvenli Geliştirme Yaşam Döngüsü | Güvenli yazılım geliştirme yaşam döngüsü. Microsoft tarafından geliştirilen, güvenliği yazılım sürecine entegre eden çerçeve. |
 | <span id="sdlc"></span>**SDLC** (Software Development Life Cycle) | Yazılım Geliştirme Yaşam Döngüsü | Yazılım geliştirme yaşam döngüsü. Yazılımın gereksinimden bakıma kadar geçtiği tüm aşamalar. |
 | <span id="sdp"></span>**SDP** (Session Description Protocol) | Oturum Tanım Protokolü | SIP INVITE'ın içindeki oturum tarifnamesi: medya portları, codec, yön. SDP'yi okuyan analist sesin nereden akacağını bilir. |
+| <span id="sdp-perimeter"></span>**SDP** (Software-Defined Perimeter) | Yazılım Tanımlı Çevre | Sistemleri herkesten gizleyip yalnızca yetkili kişiye açan erişim yöntemi. |
 | <span id="second-extended-file-system"></span>**Second extended file system** | İkinci genişletilmiş dosya sistemi | ext2: Linux’un ikinci kuşak dosya sistemi; günlüksüz ama basit. |
 | <span id="secret"></span>**Secret** | Gizli Değer | Program sırları: parola, API anahtarı, jeton. Koda değil kasaya (vault) konur. |
 | <span id="secret-area"></span>**Secret area** | Gizli alan | Erişimi yasak sayılan alan. |
 | <span id="secret-key"></span>**Secret key** | Gizli anahtar | Simetrik kriptonun sırrı: iki taraf bilir, üçüncü bilmek zorundadır. |
 | <span id="secret-key-symmetric-cryptographic-algorithm"></span>**Secret key symmetric cryptographic algorithm** | Gizli anahtar simetrik şifreleme algoritması | Gizli anahtarlı simetrik algoritma. |
-| <span id="secret-management"></span>**Secret Management** | Gizli Anahtar Yönetimi | API anahtarları, parolalar ve şifreleme anahtarlarının koda gömülmeden, güvenli biçimde saklanması ve yönetilmesi. Vault, KMS gibi araçlarla yapılır. |
-| <span id="secret-scanning"></span>**Secret Scanning** | Sır Taraması | Kodun içinde unutulmuş parola ve anahtarları arama. |
+| <span id="secret-management"></span>**Secret Management** (Secrets Management) | Gizli Anahtar Yönetimi | API anahtarları, parolalar ve şifreleme anahtarlarının koda gömülmeden, güvenli biçimde saklanması ve yönetilmesi. Vault, KMS gibi araçlarla yapılır. |
+| <span id="secret-scanning"></span>**Secret Scanning** (Secret Scanner) | Sır Taraması | Kodun içinde unutulmuş parola ve anahtarları arama. |
 | <span id="secret-seed"></span>**Secret seed** | Gizli tohum | Üretecin başlangıç değeri; tohum düşerse her şey düşer. |
 | <span id="secure-bootstrapping"></span>**Secure bootstrapping** | Güvenli önyükleme | Zincirin ilk halkasından itibaren her adımın kanıtlanması. |
 | <span id="secure-communication-protocol"></span>**Secure communication protocol** | Güvenli iletişim kuralı | Güvenli iletişim protokolü. |
@@ -4555,7 +4595,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="security-and-privacy-management"></span>**Security and privacy management** | Güvenlik ve gizlilik yönetimi | İki disiplinin tek programda yönetilmesi. |
 | <span id="security-architecture"></span>**Security architecture** | Güvenlik mimarisi | Korumaların yapısal tasarımı; duvar değil iskelet. |
 | <span id="security-as-a-service"></span>**Security as a service** | Hizmet olarak güvenlik | SECaaS: güvenliğin bulut modeliyle sunulması; antivirüsün SaaS’i. |
-| <span id="security-assertion-markup-language"></span>**Security assertion markup language** | Güvenlik onayı işaretleme dili | SAML: kimlik onay dili. |
+| <span id="security-assertion-markup-language"></span>**Security assertion markup language** (SAML) | Güvenlik onayı işaretleme dili | SAML: kimlik onay dili. |
 | <span id="security-assessment"></span>**Security assessment** | Güvenlik değerlendirmesi | Denetimlerin gözden geçirilip karar önerilmesi. |
 | <span id="security-assessment-report"></span>**Security assessment report** | Güvenlik değerlendirme raporu | SAR: denetim değerlendirmesinin resmî raporu; bulgu, kanıt ve öneri içerir. |
 | <span id="security-association"></span>**Security association** | Güvenlik birliği | SA: iki ucun paylaştığı şifreleme sözleşmesi; SPI numarasıyla eşleşir. |
@@ -4568,7 +4608,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="security-awareness-training"></span>**Security awareness training** | Güvenlik farkındalığı eğitimi | Güvenlik farkındalık eğitimi: insanı hedef alan eğitim; çünkü saldırgan da öyle yapar. |
 | <span id="security-banner"></span>**Security banner** | Güvenlik ana başlığı | Güvenlik başlığı: girişte görünen uyarı ekranı; "kabul et" yazan hukuki kalkan. |
 | <span id="security-bug"></span>**Security bug** | Güvenlik hatası | Güvenliği bozan yazılım kusuru; imza yeterli sebep değildir. |
-| <span id="security-by-obscurity"></span>**Security by Obscurity** | Gizleyerek Koruma | Güvenliği, sistemin nasıl çalıştığının bilinmemesine dayandırma. Öğrenildiği gün koruma biter. |
+| <span id="security-by-obscurity"></span>**Security by Obscurity** (Security Through Obscurity) | Gizleyerek Koruma | Güvenliği, sistemin nasıl çalıştığının bilinmemesine dayandırma. Öğrenildiği gün koruma biter. |
 | <span id="security-categorization"></span>**Security categorization** | Güvenlik sınıflandırması | Sistemin etki düzeyine göre etiketlenmesi (FIPS 199). |
 | <span id="security-category"></span>**Security category** | Güvenlik sınıfı | Güvenlik kategorisi: sınıflandırmanın tek gözü. |
 | <span id="security-concept-operations"></span>**Security concept operations** | Güvenlik kavramı işlemleri | Güvenlik kavram operasyonları: CONOPS’ın güvenlik kesiti. |
@@ -4654,6 +4694,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="service-mesh"></span>**Service Mesh** | Servis Ağı | Servislerin birbiriyle şifreli ve kimlik doğrulayarak konuşmasını sağlayan ara katman. |
 | <span id="service-provider"></span>**Service provider** | Hizmet sağlayıcı | Hizmeti sunan taraf; güvenlik sorumluluğu sözleşmede paylaşılır. |
 | <span id="session"></span>**Session** | Oturum | Kimlik doğrulamadan sonra açılan süre; açıldığı kadar korunmalıdır. |
+| <span id="session-cookie"></span>**Session Cookie / Session Token / Session ID** | Oturum Çerezi / Jetonu / Numarası | Giriş yaptıktan sonra sitenin seni tanımak için kullandığı değer. Çalan kişi parolanı bilmeden hesabına girer. |
 | <span id="session-fixation"></span>**Session Fixation** | Oturum Sabitleme | Saldırganın bildiği oturum numarasını kurbana kullandırıp o giriş yapınca hesaba ortak olması. |
 | <span id="session-hijacking"></span>**Session Hijacking** | Oturum Çalma | Ele geçirilen oturum çerezi/token ile parolasız kimliğe bürünme. Düz HTTP'de cookie görünür; HttpOnly (çerezi betikten gizleyen bayrak) ve TLS panzehirin parçasıdır. |
 | <span id="session-hijacking-attack"></span>**Session hijacking attack** | Oturum ele geçirme saldırısı | Oturum ele geçirme. |
@@ -4661,6 +4702,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="severity"></span>**Severity** | Önem Derecesi | Bir açığın ne kadar tehlikeli olduğunu gösteren düzey: düşük, orta, yüksek, kritik. |
 | <span id="sextortion"></span>**Sextortion** | Cinsel İçerikli Şantaj | Mahrem görüntüyü yaymakla tehdit edip para veya yeni görüntü istemek. Görüntü sahte de olabilir. Ödeme yapma, kanıtı sakla, yardım iste. |
 | <span id="sftp"></span>**SFTP** (SSH File Transfer Protocol) | SSH Dosya Aktarım Protokolü | Dosyayı SSH bağlantısının içinden şifreli taşır. Adı benzese de FTP'nin şifreli hali değildir; o FTPS'tir. |
+| <span id="sha"></span>**SHA** (Secure Hash Algorithm) | Güvenli Özet Algoritması | Veriden sabit uzunlukta özet üreten algoritma ailesi. SHA-256 güvenlidir, SHA-1 artık değildir. Parola saklamak için ikisi de uygun değildir. |
 | <span id="sha-256"></span>**SHA-256** (Secure Hash Algorithm) | Güvenli Özet Algoritması | Dosya ve veriden üretilen 64 haneli parmak izi (hash). Aynı içerik aynı özeti verir; tek bit değişse özet tamamen değişir. IOC'lerin ve bütünlük kontrolünün standardıdır. |
 | <span id="shadowban"></span>**Shadowban** | Gizli Kısıtlama | Platformun gönderilerini sana haber vermeden daha az kişiye göstermesi. |
 | <span id="shadow-it"></span>**Shadow IT** | Gölge BT | Çalışanların BT departmanından habersiz kullandığı yazılım, hizmet ve cihazlar. Güvenlik riskleri taşır. |
@@ -4669,11 +4711,11 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="shared"></span>**Shared** | Ortak | Paylaşılan. |
 | <span id="shared-facility"></span>**Shared facility** | Ortak tesis | Birden çok kurumun barındığı bina; fiziksel güvenlik müşterektir. |
 | <span id="shared-responsibility"></span>**Shared Responsibility Model** | Sorumluluk Paylaşımı | Bulut sağlayıcı ve müşteri arasındaki sorumluluk paylaşımı. Sağlayıcı bulutun altyapısını, müşteri üzerindekileri korur. |
-| <span id="shell"></span>**Shell** | Kabuk | Komut okuyan yorumlayıcı; saldırganın en sevdiği konsol. |
+| <span id="shell"></span>**Shell** (Command Shell / Shell Command) | Kabuk | Komut okuyan yorumlayıcı; saldırganın en sevdiği konsol. |
 | <span id="shift-left"></span>**Shift-Left** | Sola Kaydırma | Güvenliği sürecin en başına, yani tasarım ve geliştirme aşamasına çekme felsefesi. Hata ne kadar erken yakalanırsa düzeltme o kadar ucuz olur. |
 | <span id="omuz-sorfu"></span>**shoulder surfing** | Omuz sörfü | Omzundan bakarak parola veya PIN çalma. Herkese açık alanlarda dikkat et. |
 | <span id="siber-casusluk"></span>**Siber Casusluk** (Cyber Espionage) | — | Devlet veya devlet destekli aktörlerin bilgi çalma kampanyası. APT28/APT29 gibi ekipler yıllarca içeride yaşar; hedef veridir, şov değil. |
-| <span id="sideload"></span>**Sideload** | Mağaza Dışı Yükleme | Uygulamayı resmî mağaza yerine başka yerden kurma. Casus yazılımın en sık girdiği yollardan biri. |
+| <span id="sideload"></span>**Sideload** (Sideloading) | Mağaza Dışı Yükleme | Uygulamayı resmî mağaza yerine başka yerden kurma. Casus yazılımın en sık girdiği yollardan biri. |
 | <span id="siem"></span>**SIEM** (Security Information and Event Management) | Güvenlik Bilgi ve Olay Yönetimi | Güvenlik bilgi ve olay yönetimi. Sistem loglarını merkezi olarak toplayan ve analiz eden sistem. |
 | <span id="signals-analysis"></span>**Signals analysis** | Sinyal çözümleme | Yakalanan sinyalin niteliğini ve kaynağını çıkarma (SIGINT). |
 | <span id="signature"></span>**Signature** | İmza | Bütünlük ve inkâr edilemezlik kanıtı; el yazısının matematiksel karşılığı. |
@@ -4686,6 +4728,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="sip-rtp"></span>**SIP / RTP** (Session Initiation Protocol / Real-time Transport Protocol) | Oturum Başlatma / Gerçek Zamanlı Aktarım Protokolü | VoIP'nin iki yakası: SIP çağrıyı kurar (sinyalleme), RTP sesi ve görüntüyü taşır (medya). Şifrelenmezse dinleme ve vishing altyapısı olur; SRTP ile korunur. |
 | <span id="durumsal-farkindalik"></span>**Situational Awareness** | Durumsal Farkındalık | Sistemin o anki halini bilmek: hangi süreç, hangi bağlantı, hangi kullanıcı normal? İhlalde sorulacak ilk soru "normal neydi?" sorusudur. |
 | <span id="sla"></span>**SLA** (Service Level Agreement) | Hizmet Seviyesi Anlaşması | Bir işin ne kadar sürede yapılacağına dair yazılı söz. "Kritik yama 48 saatte" gibi. |
+| <span id="sle-aro"></span>**SLE / ARO** (Single Loss Expectancy / Annualized Rate of Occurrence) | SKB / YMGS / YKB | Riski paraya çevirme hesabı: tek olayın maliyeti (SLE, solo kayıp beklentisi) ile yılda kaç kez olduğu (ARO, yıllık meydana gelme sıklığı) çarpılınca yıllık kayıp (ALE) çıkar. |
 | <span id="slopsquatting"></span>**Slopsquatting** | Uydurma Paket Tuzağı | Yapay zekânın uydurduğu paket adını önceden kapıp o adla zararlı paket yayınlamak. Kurmadan önce paketin sayfasını kendin aç. |
 | <span id="slsa"></span>**SLSA** (Supply-chain Levels for Software Artifacts) | Yazılım Tedarik Zinciri Seviyeleri | Yazılım tedarik zinciri güvenlik seviyeleri. Seviye 1-4 arası, build sürecinin güvenliğini sertleştirir. |
 | <span id="smartcard"></span>**Smartcard** | Akıllı kart | Üzerinde çip taşıyan kart: kimlik, anahtar ve cüzdan olabilir. |
@@ -4710,7 +4753,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="soft-token"></span>**Soft token** | Yazılım belirteci | Telefonda ya da bilgisayarda yaşayan kimlik kanıtı; donanım belirtecin yazılımlı kardeşi. |
 | <span id="softphone"></span>**Softphone** | Yazılım telefon | Uç birim olarak çalışan arama yazılımı; VoIP’nin ucuz yüzü. |
 | <span id="software"></span>**Software** | Yazılım | Komutların toplamı; hatası da kurtarışı da buradan gelir. |
-| <span id="software-as-a-service"></span>**Software as a service** | Hizmet olarak yazılım | SaaS: yazılımın buluttan abonelikle tüketilmesi; Gmail ve Office 365 bu modeldedir. |
+| <span id="software-as-a-service"></span>**Software as a service** (SaaS) | Hizmet olarak yazılım | SaaS: yazılımın buluttan abonelikle tüketilmesi; Gmail ve Office 365 bu modeldedir. |
 | <span id="software-assurance"></span>**Software assurance** | Yazılım güvencesi | Yazılımın güvenilir olduğuna dair kanıt üretme disiplini. |
 | <span id="software-assurance-and-security-engineering"></span>**Software assurance and security engineering** | Yazılım güvencesi ve güvenlik mühendisliği | Yazılım güvence ve güvenlik mühendisliği: kanıt ve tasarım el ele. |
 | <span id="software-patch"></span>**Software patch** | Yazılım yaması | Hatayı düzelten kod parçası; gecikmesi davettir. |
@@ -4724,7 +4767,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="spdx"></span>**SPDX / CycloneDX** (System Package Data Exchange) | — | Yazılım bileşen listesi (SBOM) yazmak için kullanılan iki yaygın biçim. |
 | <span id="spear-phishing"></span>**Spear Phishing** | Hedefli oltalama | Sana özel hazırlanan oltalama. Saldırgan senin hakkında bilgi toplamış, mesajı inandırıcı kılmış; siyasetçi ve üst düzey yöneticiler birinci hedeftir. |
 | <span id="spear-phishing-attack"></span>**Spear phishing attack** | Hedefli oltalama saldırısı | Mızrak oltalama: kişiye özel dolandırıcılık. |
-| <span id="ozel-nitelikli-veri"></span>**Special Category Data** | Özel Nitelikli Kişisel Veri | Sızarsa ayrımcılığa yol açabilecek veri: sağlık, din, siyasi düşünce, parmak izi gibi. KVKK madde 6 daha sıkı korur. |
+| <span id="ozel-nitelikli-veri"></span>**Special Category Data** (Special Categories) | Özel Nitelikli Kişisel Veri / Özel Nitelikli Veri | Sızarsa ayrımcılığa yol açabilecek veri: sağlık, din, siyasi düşünce, parmak izi gibi. KVKK madde 6 daha sıkı korur. |
 | <span id="special-publication"></span>**Special publication** | Özel yayın | NIST SP: zorunlu olmayan ama herkesin uyduğu yayın serisi; SP 800-53 onun yıldızı. |
 | <span id="spf"></span>**SPF** (Sender Policy Framework) | Gönderen Politika Çerçevesi | "Benim domainimden sadece şu IP'ler mail atabilir" DNS kaydı. |
 | <span id="spiffe"></span>**SPIFFE / SPIRE** | — | Sunucu programlarına otomatik kimlik veren açık kaynak araç. Servisler birbirini bununla tanır. |
@@ -4756,7 +4799,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="stack-smashing-attack"></span>**Stack smashing attack** | Yığın çökertme saldırısı | Yığın kırma saldırısı. |
 | <span id="stack-trace"></span>**Stack Trace** | Hata Dökümü | Programın hata anında nerede olduğunu gösteren ayrıntılı çıktı. Kullanıcıya gösterilirse saldırgana ipucu verir. |
 | <span id="stalkerware"></span>**Stalkerware** | Takip Yazılımı | Eş, eski sevgili gibi yakın birinin telefonuna gizlice kurduğu izleme uygulaması. Silmeden önce güvenliğini düşün: silindiğini fark edebilir. |
-| <span id="stalking"></span>**Stalking** | Takip | Kişiyi izleyerek sindirme; dijital ayağı da suç kapsamındadır. |
+| <span id="stalking"></span>**Stalking** | Takip / Israrlı Takip | Kişiyi izleyerek sindirme; dijital ayağı da suç kapsamındadır. |
 | <span id="standard-access-control-lists"></span>**Standard access control lists** | Standart erişim kontrol listeleri | Standart ACL: yalnız kaynak adrese bakan basit erişim listesi. |
 | <span id="standart-sozlesme"></span>**Standard Contractual Clauses** | Standart Sözleşme | Kişisel veriyi yurt dışına aktarırken imzalanan, metni Kurul'ca belirlenmiş sözleşme. İmzadan sonra Kurum'a bildirilir. |
 | <span id="standard-operating-environment"></span>**Standard operating environment** | Standart çalışma ortamı | SOE: standartlaştırılmış çalışma ortamı; herkesin aynı gemide olması. |
@@ -4787,14 +4830,16 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="stride"></span>**STRIDE** (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) | Kimlik Sahteciliği, Kurcalama, İnkâr, Bilgi İfşası, Hizmet Reddi, Yetki Yükseltme | Microsoft tarafından geliştirilen tehdit modelleme çerçevesi. Altı tehdit kategorisini tanımlar. |
 | <span id="strong-authentication"></span>**Strong authentication** | Güçlü kimlik doğrulama | Çoklu ve güçlü etkenle doğrulama; zayıf halkası olmayan. |
 | <span id="strong-star-property"></span>**Strong star property** | Güçlü yıldız özelliği | Güçlü yıldız kuralı. |
-| <span id="structured-query-language"></span>**Structured query language** | Yapılandırılmış sorgu dili | SQL: ilişkisel veritabanının sorgu dili; enjeksiyonun da hedef tahtası. |
+| <span id="structured-query-language"></span>**Structured query language** (SQL) | Yapılandırılmış sorgu dili | SQL: ilişkisel veritabanının sorgu dili; enjeksiyonun da hedef tahtası. |
 | <span id="sts"></span>**STS** (Security Token Service) | Güvenlik Jetonu Servisi | AWS'nin kısa süre geçerli erişim bilgisi veren servisi. Çalınsa bile kısa sürede geçersiz olur. |
 | <span id="stuxnet"></span>**Stuxnet** | — | İran'ın nükleer santrifüjlerini yok eden, air gap'i USB ile aşan tarihi zararlı. Birden çok zero-day kullandı ve yıllarca yakalanmadı; modern APT'lerin babası sayılır. |
+| <span id="subdomain-takeover"></span>**Subdomain Takeover** | Alt Alan Adı Ele Geçirme | Unuttuğun bir alt alan adının gösterdiği, artık sana ait olmayan yeri saldırganın sahiplenmesi. Sahte sayfa senin adresinde yayınlanır. |
+| <span id="subnet"></span>**Subnet** | Alt Ağ | Büyük bir ağın bölünmüş parçası. Veritabanı dışarıya kapalı olan bölümde durur. |
 | <span id="sub-network"></span>**Sub network** | Alt ağ | Büyük ağın dilimi: yayın alanını küçültür, sızıntı yarıçapını daraltır. |
 | <span id="subdomain"></span>**Subdomain** | Alt Alan Adı | Ana alanın altındaki etiket (mail.example.com'daki "mail"). Keşif hedefi ve sızdırma kanalıdır: uzun, rastgele subdomain'ler tünel imzasıdır. |
 | <span id="subject"></span>**Subject** | Konu | Özne: erişen taraf. |
 | <span id="subnet-mask"></span>**Subnet Mask** | Alt Ağ Maskesi | IP'nin ağ kısmı ile cihaz kısmını ayıran maske (/24 = 255.255.255.0). Cihaz hedefi maskeyle karşılaştırır: aynı ağsa doğrudan gönderir, değilse gateway'e emanet eder. |
-| <span id="subscriber-identity-module"></span>**Subscriber identity module** | Abone kimlik modülü | SIM kart. |
+| <span id="subscriber-identity-module"></span>**Subscriber identity module** (SIM) | Abone kimlik modülü | SIM kart. |
 | <span id="suid"></span>**SUID** (Set User ID) | — | Linux'ta bir programın sahibinin yetkisiyle çalışmasını sağlayan izin. Yanlış verilirse yetki yükseltmeye yol açar. |
 | <span id="supervisory-control-and-data-acquisition"></span>**Supervisory control and data acquisition** | Merkezi denetleme ve veri toplama | SCADA: gözeten denetim ve veri toplama; boru hattından şebekeye uzanan göz. |
 | <span id="supply-chain"></span>**Supply chain** | Tedarik zinciri | Üretimden kullanıcıya uzanan halkalar; en zayıf halka hepsinin güvenliğidir. |
@@ -4810,9 +4855,11 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="switch"></span>**Switch** | Anahtarlayıcı | MAC adresine göre çerçeveyi doğru porta götüren aygıt. |
 | <span id="switched-network"></span>**Switched network** | Anahtarlı ağ | Anahtarlamalı ağ. |
 | <span id="switched-virtual-circuit"></span>**Switched virtual circuit** | Anahtarlı sanal devre | SVC: aramayla kurulan sanal devre; PVC’nin esnek kardeşi. |
+| <span id="swot"></span>**SWOT** (Strengths, Weaknesses, Opportunities, Threats) | Güçlü Yanlar, Zayıf Yanlar, Fırsatlar, Tehditler | Güçlü yanları, zayıf yanları, fırsatları ve tehditleri tek tabloda toplayan analiz. |
 | <span id="symbolic-links"></span>**Symbolic links** | Simgesel bağlantılar | Sembolik bağlantılar: dosyaya giden yol işaretleri; iz takibini şaşırtabilir. |
 | <span id="simetrik"></span>**Symmetric / Asymmetric Encryption** | Simetrik / Asimetrik Şifreleme | Simetrikte aynı anahtar hem kilitler hem açar, hızlıdır. Asimetrikte iki anahtar vardır: açık anahtar kilitler, özel anahtar açar. |
 | <span id="symmetric-cryptography"></span>**Symmetric cryptography** | Bakışımlı şifreleme | Simetrik kriptografi: tek anahtar iki taraf; dağıtım sorun dışında hızlı ve sağlam. |
+| <span id="symmetric-encryption"></span>**Symmetric Encryption** | Simetrik Şifreleme | Tek anahtarla hem şifreleyip hem açan yöntem; hızlıdır. Zor tarafı, o anahtarı karşı tarafa güvenle ulaştırmaktır. |
 | <span id="symmetric-encryption-algorithm"></span>**Symmetric encryption algorithm** | Bakışımlı şifreleme algoritması | Simetrik şifre algoritması: AES ailesi gibi tek anahtarlı şifreler. |
 | <span id="symmetric-key"></span>**Symmetric key** | Bakışımlı anahtar | Simetrik anahtar: iki tarafın ortak sırrı; nasılsa dağıtımı halledersem kraliyet yolu. |
 | <span id="syn-cookie"></span>**SYN Cookie** | SYN Çerezi | SYN flood'a karşı savunma: sunucu bağlantı tablosu tutmadan yanıta şifreli bilgi gömer; meşru istemci ACK ile dönerse bağlantı o an kurulur. Sahte SYN'ler tablo yemek yerine boşa düşer. |
@@ -4848,7 +4895,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | Terim/Deyim | Karşılık | Açıklama |
 |---|---|---|
 | <span id="tabletop"></span>**Tabletop Exercise** | Masa Başı Tatbikatı | IR ekibinin bir senaryo üzerinden sözlü olarak müdahale tatbikatı. Yılda en az 2 önerilir. |
-| <span id="tag"></span>**Tag** | Etiket | Kod sürümüne, imaja veya bulut kaynağına verilen ad. Başka bir koda taşınabildiği için tek başına güvence değildir. |
+| <span id="tag"></span>**Tag** (Version Tag / Release Tag) | Etiket | Kod sürümüne, imaja veya bulut kaynağına verilen ad. Başka bir koda taşınabildiği için tek başına güvence değildir. |
 | <span id="tailgating"></span>**Tailgating** | Arkaya Takılma | Arkana takılma. Fiziksel güvenliği aşmak için yetkisiz kişinin senin peşinden geçmesi. |
 | <span id="tailored-trustworthy-space"></span>**Tailored trustworthy space** | Uyarlanmış güvenilir alan | İhtiyaca göre kurulmuş güvenilir ortam; genel çözümün özelleştirilmiş hâli. |
 | <span id="tails"></span>**Tails** | — | USB'ye kurulan ve bilgisayarda hiç iz bırakmayan işletim sistemi. USB'yi çıkarınca ne yaptığın unutulur; gazeteci ve aktivistlerin yüksek riskli aracı. |
@@ -4920,6 +4967,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="top-secret-area"></span>**Top secret area** | Çok gizli bölge | ÇOK GİZLİ düzeyinin işlendiği oda; hem siber hem fiziksel kuşatma ister. |
 | <span id="topology"></span>**Topology** | Topoloji | Ağın şekli: haritası olmayanın yönü de yoktur. |
 | <span id="tor"></span>**Tor** | — | İnternet trafiğini dünyadaki birçok bilgisayardan geçirip kimliğini gizleyen tarayıcı ve ağ. Yavaştır; günlük değil, kaynak koruma gibi özel durumlar içindir. |
+| <span id="tor-bridge"></span>**Tor Bridge** | Tor Köprüsü | Tor'un engellendiği yerlerde kullanılan, adresi herkese açık listede olmayan giriş noktası. |
 | <span id="totp"></span>**TOTP** (Time-based One-Time Password) | Zamana Bağlı Tek Kullanımlık Parola | Zamana bağlı tek kullanımlık parola. Google Authenticator gibi uygulamaların ürettiği 6 haneli koddur; 30 saniyede bir değişir. |
 | <span id="traceroute"></span>**traceroute** | İz yolu | Paketin yoldaki router'ları adım adım listeyen araç; TTL'i kasten 1, 2, 3... gönderip dönen ICMP Time Exceeded'lerden yol haritası çıkarır. `tracert` ve `traceroute -I` ICMP sorgu paketi (probe) kullanır. |
 | <span id="tracking-cookie"></span>**Tracking cookie** | İzleme çerezi | Gezinti boyunca seni tanıyan küçük dosya; gizlilik tartışmasının maskotu. |
@@ -4946,7 +4994,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="trust-boundary"></span>**Trust Boundary** | Güven Sınırı | Verinin güvenilen bir alandan güvenilmeyene geçtiği çizgi. Kontrolü tam orada yaparsın. |
 | <span id="trusted-certificate"></span>**Trusted certificate** | Güvenilir sertifika | Zinciri sağlam CA’dan gelen, iptal edilmemiş sertifika. |
 | <span id="trusted-execution-environment"></span>**Trusted execution environment** | Güvenilir yürütme ortamı | TEE: işlemcinin içindeki güvenli oda; parmak izi ve anahtar burada yaşar. |
-| <span id="trusted-platform-module"></span>**Trusted platform module** | Güvenilir ortam birimi | TPM: anakart üzerinde kripto yongası; disk şifreleme ve ölçülen önyükleme. |
+| <span id="trusted-platform-module"></span>**Trusted platform module** (TPM) | Güvenilir ortam birimi | TPM: anakart üzerinde kripto yongası; disk şifreleme ve ölçülen önyükleme. |
 | <span id="trusted-ports"></span>**Trusted ports** | Güvenilir bağlantı noktaları | Trusted ports: 1024 altı; ayrıcalık dünyasına açılan klasik kapılar. |
 | <span id="trusted-source"></span>**Trusted source** | Güvenilir kaynak | Doğruluğundan emin olunan kaynak; emin değilsen doğrula. |
 | <span id="tshark"></span>**tshark** | — | Wireshark'ın komut satırı kardeşi; pcap'ı filtrelerle, alan bazında ve betiklerle işler. GUI'de manuel öğrenilenin otomasyona çevrildiği kapıdır. |
@@ -5070,7 +5118,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="weakness"></span>**Weakness** | Zayıflık | Zaaf: denetimsiz zaaf, yarının ihlalidir. |
 | <span id="wear-levelling"></span>**Wear levelling** | Aşınma dengeleme | Wear levelling: hücreleri eşit yıpratma; ömrü uzatır, silmeyi karmaşıklaştırır. |
 | <span id="web-activism"></span>**Web activism** | Web aktivizmi | Web üzerinden yürütülen toplumsal eylem. |
-| <span id="web-application-firewall"></span>**Web application firewall** | Bilgiağı uygulaması güvenlik duvarı | WAF: uygulama katmanını koruyan duvar; SQLi ve XSS’yi web önünde yakalar. |
+| <span id="web-application-firewall"></span>**Web application firewall** (WAF) | Bilgiağı uygulaması güvenlik duvarı | WAF: uygulama katmanını koruyan duvar; SQLi ve XSS’yi web önünde yakalar. |
 | <span id="web-bug"></span>**Web bug** | Web böceği | Web bug: 1x1 resim; yüklenince sana okundu bilgisi uçar. |
 | <span id="web-content-filtering-software"></span>**Web content filtering software** | Bilgiağı içerik filtreleme yazılımı | İçerik süzgeci. |
 | <span id="web-cryptography"></span>**Web cryptography** | Bilgiağı şifrelemesi | Web kriptografisi. |
@@ -5085,6 +5133,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="islak-imza"></span>**Wet Signature** | Islak İmza | Kâğıda elle atılan imza. Seçimde ıslak imzalı tutanak, sonucun asıl kanıtıdır. |
 | <span id="whaling"></span>**Whaling** (Balina Avlama) | Seçkinlere yönelik oltalama | Üst düzey yöneticilere (CEO, bakan, genel müdür) yapılan hedefli oltalama. Spear phishing'in en üstü; inandırıcılığı ve hasarı daha büyüktür. |
 | <span id="whaling-attack"></span>**Whaling attack** | Seçkinlere yönelik oltalama saldırısı | Balina avı: üst düzey yöneticiye oltalama. |
+| <span id="black-white-box"></span>**White Box** | Beyaz Kutu | Sistemin içini baştan bilerek yapılan test. Kara kutuda ise dışarıdan, hiçbir şey bilmeyen bir saldırgan gibi bakılır. |
 | <span id="white-hat"></span>**White hat** | Beyaz şapka | Beyaz şapka: izinli sızmacı. |
 | <span id="white-team"></span>**White Team** | Beyaz Takım | Tatbikatın hakem ve kontrol kulesi: kuralları koyar, skorları tutar, kurguyu yönetir. Red saldırır, Blue savunur, Purple öğretir, White izler. |
 | <span id="whitehat-hacker"></span>**Whitehat hacker** | Beyaz şapkalı siber güvenlik uzmanı | Beyaz şapkalı hacker. |
@@ -5093,7 +5142,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="wi-fi"></span>**Wi-fi** | Kablosuz | Wi-Fi: kablosuz yerel ağın halk adı; 802.11 ailesinin markası. |
 | <span id="wildcard"></span>**Wildcard** | Joker Karakter | "Hepsi" anlamına gelen yıldız işareti (*). İzinlerde kullanılırsa gereğinden fazla kapı açar. |
 | <span id="windowing"></span>**Windowing** | Pencereleme | TCP’nin alıcı kapasitesine göre gönderim penceresi ayarı. |
-| <span id="wired-equivalent-privacy"></span>**Wired equivalent privacy** | Kabloluya eşdeğer gizlilik | WEP: kırılmış kablosuz şifreleme. |
+| <span id="wired-equivalent-privacy"></span>**Wired equivalent privacy** (WEP) | Kabloluya eşdeğer gizlilik | WEP: kırılmış kablosuz şifreleme. |
 | <span id="wireguard"></span>**WireGuard / OpenVPN** | — | VPN bağlantısı kuran iki yaygın açık kaynak yöntem. |
 | <span id="wireless-access-point"></span>**Wireless access point** | Kablosuz erişim noktası | Radyonun ağa bağlandığı kapı; parolası değişmemişse davetiyedir. |
 | <span id="wireless-application-protocol"></span>**Wireless application protocol** | Kablosuz uygulama kuralı | WAP: mobil internetin WML dönemi; 2G çağının mini web’i. |
@@ -5105,7 +5154,7 @@ Proje sabit değil! Zamanla yeni terim ve deyimlerle genişlemeye devam edecek! 
 | <span id="wiretapping"></span>**Wiretapping** | Telefon dinleme | Wiretapping: fiziksel ya da sanal hat dinleme; sebep protokolün şifresizliğidir. |
 | <span id="wmi"></span>**WMI** (Windows Management Instrumentation) | Windows Yönetim Araçları | Windows'un yönetim ve otomasyon altyapısı; PowerShell ile birlikte LotL saldırılarının iki kolundan biridir. Süreç başlatma ve bilgi toplama "meşru yönetim" kılığında yapılır. |
 | <span id="work-factor"></span>**Work factor** | İş çarpanı | Work factor: şifreyi kırmanın bedeli; yıllarla ölçülür, umutla değil. |
-| <span id="workflow"></span>**Workflow** | İş Akışı | GitHub Actions gibi araçlarda, bir olay olunca kendiliğinden çalışan adımlar. |
+| <span id="workflow"></span>**Workflow** (GitHub Actions) | İş Akışı | GitHub Actions gibi araçlarda, bir olay olunca kendiliğinden çalışan adımlar. |
 | <span id="workstation"></span>**Workstation** | İş istasyonu | Analistin ve kullanıcının masasındaki makine. |
 | <span id="world-wide-web"></span>**World wide web** | Dünya çapında bilgiağı | WWW: web; internetin en görünür yüzü ama tamamı değil. |
 | <span id="worm"></span>**Worm** | Solucan | Kendi kendine ağda yayılan zararlı; tıklamaya ihtiyaç duymaz. Morris Worm'dan beri internetin bağımsız gezginidir. |
