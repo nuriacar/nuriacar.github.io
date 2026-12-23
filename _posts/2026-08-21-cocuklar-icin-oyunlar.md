@@ -409,8 +409,6 @@ Aklıma püsküllü deli Tim Burton'ın The Nightmare Before Christmas'ı ve rah
 
 Her şey [bu karşılaşma](/muucit/2020/09/28/muucit.html) ile başladı! Bu da matematiği: [Tetris & Nebula](/muucit/2020/09/29/tetris-nebula.html)!..
 
-Burada da satın alacağınız link (umarım kalmıştır, ara sıra kontrol edin; yoksa seslenin, size özel yapayım): [Nebula'yı edinin - insert coin to play](/store/)!
-
 [END OF LINE](https://en.wikipedia.org/wiki/Newline). ([Tron](https://en.wikipedia.org/wiki/Tron))
 
 ![Tron Bit Yes](/assets/img/tron-bit-yes.png "Tron Bit Yes")

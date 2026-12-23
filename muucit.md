@@ -12,20 +12,19 @@ eyebrow: girişim
 </figure>
 
 <figure>
-  <a href="/store/"><img src="/assets/img/nebula-afis-01.jpg" alt="Nebula" title="Nebula"></a>
+  <img src="/assets/img/nebula-afis-01.jpg" alt="Nebula" title="Nebula">
 </figure>
 
 <figure>
-  <a href="/store/"><img src="/assets/img/qb-15-afis-01.jpg" alt="QB 15" title="qb 15"></a>
+  <img src="/assets/img/qb-15-afis-01.jpg" alt="QB 15" title="qb 15">
 </figure>
 
 <figure>
-  <a href="/store/"><img src="/assets/img/qb-50-afis-01.jpg" alt="QB 50" title="qb 50"></a>
+  <img src="/assets/img/qb-50-afis-01.jpg" alt="QB 50" title="qb 50">
 </figure>
 
 <figure>
   <a href="https://www.youtube.com/channel/UCzAo3peHOsI10nQeO_nmg6Q"><img src="/assets/img/youtube-icon.png" alt="Youtube" title="Youtube"></a>
-  <a href="/store/"><img src="/assets/img/cart-icon.png" alt="Shopier" title="Shopier"></a>
 </figure>
 
 <section class="card" markdown="1">

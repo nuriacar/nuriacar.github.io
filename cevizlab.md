@@ -17,7 +17,6 @@ eyebrow: siber sanatlar
 
 <figure>
   <a href="https://www.youtube.com/channel/UCdr-_dvdG8W1piZWRUUMWrw"><img src="/assets/img/youtube-icon.png" alt="Youtube" title="Youtube"></a>
-  <a href="/store/"><img src="/assets/img/cart-icon.png" alt="Shopier" title="Shopier"></a>
 </figure>
 
 <article class="card" markdown="1">

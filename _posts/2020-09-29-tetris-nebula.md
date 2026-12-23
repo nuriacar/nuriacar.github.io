@@ -7,7 +7,6 @@ tags: [girisim]
 ---
 
 [![Youtube Icon](/assets/img/youtube-icon.png "Youtube")](https://www.youtube.com/channel/UCzAo3peHOsI10nQeO_nmg6Q)
-[![Cart Icon](/assets/img/cart-icon.png "Shopier")](/store/)
 
 ---
 
@@ -15,7 +14,7 @@ tags: [girisim]
 
 ![Tetris Nebula Flat](/assets/img/tetris-nebula-flat.png "Tetris & Nebula")
 
-Pek kıymetli "Boyut Gezginleri", bu yazıyla huzurlarınızda olmanın tarifsiz hissiyatını şu anki bilinç düzeyimle tarif edemeyeceğimi bilmenizi isterim. Bu yazı, uzun yıllar önce çıktığım bilinmeze yolculuğumda keşfettiğim [Nebula](/store/)'yı ve içinde bulunduğu feza alt kümesini anlatmayı istediğim hikayelerin ilki... Okurken size eşlik etmesi için tam da buraya bir video bırakmakta fayda görüyorum zira gençlik hülyalarımın yansımalarına farklı boyutlarda dokunasınız isterim:
+Pek kıymetli "Boyut Gezginleri", bu yazıyla huzurlarınızda olmanın tarifsiz hissiyatını şu anki bilinç düzeyimle tarif edemeyeceğimi bilmenizi isterim. Bu yazı, uzun yıllar önce çıktığım bilinmeze yolculuğumda keşfettiğim Nebula'yı ve içinde bulunduğu feza alt kümesini anlatmayı istediğim hikayelerin ilki... Okurken size eşlik etmesi için tam da buraya bir video bırakmakta fayda görüyorum zira gençlik hülyalarımın yansımalarına farklı boyutlarda dokunasınız isterim:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/o3KN1bktV2U" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -44,11 +43,11 @@ Dünyanın en çok oynanan oyunu olan [Tetris](https://tr.wikipedia.org/wiki/Tet
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/omXjhq7DqQY" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## 3. [Tetris](https://tr.wikipedia.org/wiki/Tetris) ile [Nebula](/store/) arasındaki benzerliği bulunuz? (25 Puan)
+## 3. [Tetris](https://tr.wikipedia.org/wiki/Tetris) ile Nebula arasındaki benzerliği bulunuz? (25 Puan)
 
-[![Nebula](/assets/img/nebula-afis-01.jpg "Nebula")](/store/)
+![Nebula](/assets/img/nebula-afis-01.jpg "Nebula")
 
-[Tetris](https://tr.wikipedia.org/wiki/Tetris), 4'lü [polyomino](https://mathworld.wolfram.com/Polyomino.html)nun (tetromino) türevi. [Nebula](/store/) ise; 12'li [polyomino](https://mathworld.wolfram.com/Polyomino.html)nun (iki boyutlu, düzlem), üçüncü boyuta taşınmış, nesnel hale bürünmüş ve bağlantı elemanı ile sınırlandırılmış türevidir.
+[Tetris](https://tr.wikipedia.org/wiki/Tetris), 4'lü [polyomino](https://mathworld.wolfram.com/Polyomino.html)nun (tetromino) türevi. Nebula ise; 12'li [polyomino](https://mathworld.wolfram.com/Polyomino.html)nun (iki boyutlu, düzlem), üçüncü boyuta taşınmış, nesnel hale bürünmüş ve bağlantı elemanı ile sınırlandırılmış türevidir.
 
 > Sonra vay ben duymadım, yok ben işitmedim demeyin...
 >> [Belediye](https://tr.wikipedia.org/wiki/Vizontele)
@@ -74,7 +73,7 @@ Ayrıca şuraya resmi sitesi üzerinden [Tetris oynama linki](https://tetris.com
 
 ![Tetris Nebula Isometric](/assets/img/tetris-nebula-isometric.png "Tetris & Nebula")
 
-Dear "Dimension Travelers", I would like you to know that I cannot describe the indescribable feeling of being in your presence with my present level of consciousness. This article is the first of the stories I want to tell you about the [Nebula](/store/) and its subset of universe, which I discovered on my journey into darkness that I went out many years ago:
+Dear "Dimension Travelers", I would like you to know that I cannot describe the indescribable feeling of being in your presence with my present level of consciousness. This article is the first of the stories I want to tell you about the Nebula and its subset of universe, which I discovered on my journey into darkness that I went out many years ago:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/o3KN1bktV2U" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -103,11 +102,11 @@ Attention! The first of tearful questions comes:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/omXjhq7DqQY" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## 3. Find the similarity between [Tetris](https://en.wikipedia.org/wiki/Tetris) and [Nebula](/store/)? (25 Points)
+## 3. Find the similarity between [Tetris](https://en.wikipedia.org/wiki/Tetris) and Nebula? (25 Points)
 
-[![Nebula](/assets/img/nebula-afis-01.jpg "Nebula")](/store/)
+![Nebula](/assets/img/nebula-afis-01.jpg "Nebula")
 
-[Tetris](https://en.wikipedia.org/wiki/Tetris), derivative of 4-membered [polyomino](https://mathworld.wolfram.com/Polyomino.html) (tetromino). [Nebula](/store/); it is a derivative of the duodecimal (12) [polyomino](https://mathworld.wolfram.com/Polyomino.html) (two dimensional, plane), which has been moved to the third dimension, has been made tangible and limited by the connecting element.
+[Tetris](https://en.wikipedia.org/wiki/Tetris), derivative of 4-membered [polyomino](https://mathworld.wolfram.com/Polyomino.html) (tetromino). Nebula; it is a derivative of the duodecimal (12) [polyomino](https://mathworld.wolfram.com/Polyomino.html) (two dimensional, plane), which has been moved to the third dimension, has been made tangible and limited by the connecting element.
 
 > Then don't say: Oh, I didn't hear, oh, I didn't learn...
 >> [Municipality](https://en.wikipedia.org/wiki/Vizontele)
