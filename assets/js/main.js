@@ -328,8 +328,7 @@
  * birleşik, yorum (#) satırları hariç, satır başı $ prompt'u kopyaya girmez
  * ($ + boşluk soyulur; $env:/$f gibi PowerShell $'ları boşluksuz olduğundan
  * dokunulmaz). Diğer diller: blok başına tek düğme, birebir kopya.
- * Butonlar .highlight katmanında satır hizalı;
- * konum CSSOM ile (inline style attr CSP'ye takılır). */
+ * Butonlar komutun ilk satırının içinde durur. */
 
 (function () {
   'use strict';
@@ -428,14 +427,64 @@
 
   var PS_FAM = /^(powershell|pwsh|cmd)$/;
 
+  /* Çerçeve/ağaç çizimleri bölünürse bozulur; onlar kendi içinde kayar */
+  var ART = /[\u2500-\u259F]|\+-{3,}\+|-{3,}>|<-{3,}/;
+
+  /* Kodu satırlara ayırır: sığmayan satır alta iner, devamı kendi
+     girintisinden başlar. Metin (satır sonları dahil) aynen korunur. */
+  function splitLines(pre) {
+    var code = pre.querySelector('code') || pre;
+    if (ART.test(code.textContent)) pre.classList.add('is-art');
+    var rows = [];
+    var row = null;
+    function open() {
+      row = document.createElement('span');
+      row.className = 'code-line';
+      rows.push(row);
+    }
+    function add(text, path) {
+      var host = row;
+      path.forEach(function (el) {
+        var last = host.lastChild;
+        if (!last || last.srcNode !== el) {
+          last = el.cloneNode(false);
+          last.srcNode = el;
+          host.appendChild(last);
+        }
+        host = last;
+      });
+      /* Kelime ortasından değil; parantez, nokta, eğik çizgiden bölünsün */
+      text.split(/(?<=[(\[\/\\,=&|])(?=\S)|(?=\.[A-Za-z])/).forEach(function (part, k) {
+        if (k) host.appendChild(document.createElement('wbr'));
+        host.appendChild(document.createTextNode(part));
+      });
+    }
+    (function walk(node, path) {
+      Array.prototype.forEach.call(node.childNodes, function (n) {
+        if (n.nodeType === 1) { walk(n, path.concat(n)); return; }
+        if (n.nodeType !== 3) return;
+        n.data.split(/(?<=\n)/).forEach(function (piece) {
+          if (!row) open();
+          add(piece, path);
+          if (piece.slice(-1) === '\n') row = null;
+        });
+      });
+    })(code, []);
+    code.textContent = '';
+    rows.forEach(function (el) {
+      var indent = Math.min(el.textContent.match(/^ */)[0].length, 16) + 2;
+      if (!pre.classList.contains('is-art')) {
+        el.style.paddingLeft = indent + 'ch';
+        el.style.textIndent = -indent + 'ch';
+      }
+      code.appendChild(el);
+    });
+    return rows;
+  }
+
   function shellButtons(pre, lang) {
     var code = pre.querySelector('code') || pre;
-    var host = pre.closest('.highlight') || pre;
-    var cs = getComputedStyle(pre);
-    var lineH = parseFloat(cs.lineHeight) || 28;
-    var padTop = parseFloat(cs.paddingTop) || 0;
-    var preTop = pre.offsetTop;
-    var btnH = 24;
+    var rows = splitLines(pre);
     /* content-visibility: ekran dışı blokta innerText BOŞ döner
        (Chrome) — textContent düzen-bağımsızdır, hep doğrudur */
     var units = commandUnits(code.textContent, !PS_FAM.test(lang));
@@ -447,9 +496,7 @@
       btn.title = 'Komutu kopyala';
       btn.innerHTML = COPY;
       btn.dataset.cmd = u.text;
-      var y = preTop + padTop + u.line * lineH + (lineH - btnH) / 2;
-      btn.style.top = y + 'px';
-      host.appendChild(btn);
+      (rows[u.line] || pre).appendChild(btn);
       arm(btn, function () { return u.text; });
     });
     return units.length;
@@ -470,6 +517,7 @@
       if (n === 0) return;
       return;
     }
+    splitLines(pre);
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'btn--copy';
@@ -1184,6 +1232,7 @@
       var b = boxes[i];
       for (var j = 0; j < b.rows.length; j++) b.rows[j].style.display = '';
       b.d.open = false;
+      b.d.hidden = false;
       if (b.badge) { b.badge.remove(); b.badge = null; }
     }
     if (count) count.hidden = true;
@@ -1202,6 +1251,7 @@
         if (ok) n++;
       }
       b.d.open = n > 0;
+      b.d.hidden = n === 0;
       if (n) secs++;
       hits += n;
       if (n && b.sum) {

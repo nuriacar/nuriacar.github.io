@@ -168,9 +168,13 @@ main pre {
   font-size: var(--fs-body);
   line-height: var(--lh-body);
   color: var(--accent-bright);
-  overflow-x: auto;
-  white-space: pre;
+  /* Kod yana kaymaz: sığmayan satır alta iner (bölmesi: main.js) */
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
+main pre.is-art { white-space: pre; overflow-x: auto; }
+main pre .code-line { display: block; position: relative; }
+main pre .code-line:has(> .btn--copy) { padding-right: calc(var(--sp-5) + var(--sp-2)); }
 
 main pre code {
   background: transparent;
@@ -214,6 +218,12 @@ main .highlight .btn--copy {
   height: var(--sp-5);
   background: var(--bg-deep);
   z-index: 1;
+}
+
+main pre .code-line > .btn--copy {
+  top: 0;
+  right: calc(-1 * var(--sp-2));
+  text-indent: 0;
 }
 
 /* ---------- Rouge sözdizimi (dark — Jekyll .highlight sınıfları) ---------- */
